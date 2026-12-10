@@ -10,7 +10,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-patrickiben-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/patrickiben)
 [![Resume PDF](https://img.shields.io/badge/Resume-2--page%20PDF-1F2937?style=flat-square)](https://github.com/patrickiben/patrickiben/blob/main/careers/Patrick_Iben_Resume.pdf)
 [![Full CV PDF](https://img.shields.io/badge/Full%20CV-4--page%20PDF-1F2937?style=flat-square)](https://github.com/patrickiben/patrickiben/blob/main/careers/Patrick_Iben_CV.pdf)
-[![Research Map](https://img.shields.io/badge/Research%20Map-11%20Studies-2563EB?style=flat-square)](RESEARCH_MAP.md)
+[![Research Map](https://img.shields.io/badge/Research%20Map-12%20Studies-2563EB?style=flat-square)](RESEARCH_MAP.md)
 [![Email](https://img.shields.io/badge/Email-patrickiben%40gmail.com-4B5563?style=flat-square&logo=gmail&logoColor=white)](mailto:patrickiben@gmail.com)
 
 <sub>Editable Word copies in [`careers/`](https://github.com/patrickiben/patrickiben/tree/main/careers)</sub>
@@ -47,6 +47,10 @@ Self-contained verification architectures combining pure exact-$\mathbb{Q}$ Pyth
 - **[`joyce-g2-a250`](https://github.com/patrickiben/joyce-g2-a250)** · *A computer-assisted existence proof for a metric of full $G_2$ holonomy on a closed Joyce manifold at $a = 1/250$* (Paper 1 v2, Dec 2026; [Zenodo `10.5281/zenodo.24940466`](https://doi.org/10.5281/zenodo.24940466))
   Initial fixed-scale Joyce $G_2$ existence proof ($s = 1/10000$, $r = 0.001573667$, $\kappa = 180.164563$, contraction slope $< 0.985163 < 1$) resting on frozen archive edition `1ab3381d` and two stated trial-form regularity premises (superseded in self-containedness by `joyce-g2-a300`). Includes the 35-page v2 manuscript and the byte-identical 29-file Tier 1 four-track kit (~17s end-to-end replay).
   [Manuscript (35 pp)](https://github.com/patrickiben/joyce-g2-a250/blob/main/manuscript/paper1_v2.pdf) · [Tier 1 Kit](https://github.com/patrickiben/joyce-g2-a250/tree/main/public_kit)
+
+- **[`joyce-g2-mtheory`](https://github.com/patrickiben/joyce-g2-mtheory)** · *Exact topology, generalized symmetries, Kaluza-Klein spectrum, and Swampland structure of M-theory on a Joyce $G_2$-manifold at $a = 1/250$* (Paper 2 v6, Dec 2026; [Zenodo `10.5281/zenodo.24955849`](https://doi.org/10.5281/zenodo.24955849))
+  Exact integer Smith normal form across `18,304` CW cells and a `13,744`-cell diagonal proving $w(TM_7) = 1$, $\lambda_{\mathrm{tor}} = p_{1,\mathrm{tor}} = 0$, $L(\sigma_0) = 48$, dual $[12,5]/[12,7]$ gauge codes, degree-5 SymTFT, isolated spin-2 KK cluster $[39.03, 39.65]$, `72`-vertex Distance Conjecture polytope, 14-scale ladder, 4 moduli obstructions, and an audit of `217` symmetry-fixed associatives and `54` cosmic-string species (with quarantined Tier 2 NANOGrav 15-year PTA audit). Ships a pure exact-$\mathbb{Q}/\mathbb{Z}/\mathbb{F}_2$ verification kit with `18/18` negative controls and live manuscript claim checks.
+  [Manuscript (26 pp)](https://github.com/patrickiben/joyce-g2-mtheory/blob/main/manuscript/paper2_v6.pdf) · [Verification Kit](https://github.com/patrickiben/joyce-g2-mtheory/tree/main/public_kit)
 
 - **[`stellarator-mhd-cap`](https://github.com/patrickiben/stellarator-mhd-cap)** · *Computer-Assisted Existence and Local Uniqueness of Explicit Three-Dimensional Sharp-Boundary MHD Equilibria* (Dec 2026; [Zenodo `10.5281/zenodo.24992541`](https://doi.org/10.5281/zenodo.24992541))
   Certifies explicit non-asymptotic existence, local uniqueness, positive pressure jump ($\Delta p^* \ge 0.124998$), and nonzero 3D harmonics in energy-adapted Wiener-Sobolev space $E \hookrightarrow C^{1,1/2}(\mathbb{T}^2)$ for perturbative net-current straight-cylinder and weakly curved toroidal shell equilibria, plus global spectral coercivity at 4 parameter configurations. Explicit scope boundaries (perturbative wall modulation, net current sheet, single-period Kruskal-Shafranov cutoff) are stated upfront.
@@ -98,7 +102,7 @@ Tools, packages, and methodological studies grounded in early-phase clinical pha
 
 ### Empirical & Methodological Manuscripts
 
-Every study below ships code/data provenance and a paired plain-language **Study Guide + Complete Companion** (see the full **[11-Study Manuscript -> Code -> Demo Map](RESEARCH_MAP.md)** for versions, DOIs, and teaching suites):
+Every study below ships code/data provenance and a paired plain-language **Study Guide + Complete Companion** (see the full **[12-Study Manuscript -> Code -> Demo Map](RESEARCH_MAP.md)** for versions, DOIs, and teaching suites):
 
 | Study | Status | Links |
 | :--- | :--- | :--- |
