@@ -1,0 +1,340 @@
+WEBVTT
+
+00:00:00.111 --> 00:00:03.802
+Pick two dots on this
+diagram, say three and five.
+
+00:00:03.898 --> 00:00:08.221
+There's only one way to complete that
+pair, and it's hiding on the circle.
+
+00:00:08.317 --> 00:00:12.020
+That little puzzle gives us a
+way into a much harder question.
+
+00:00:12.116 --> 00:00:17.095
+How can you prove that a particular
+geometry exists in seven dimensions?
+
+00:00:17.966 --> 00:00:19.578
+Watch the left edge first.
+
+00:00:19.686 --> 00:00:22.758
+One, two and three light up together.
+
+00:00:22.854 --> 00:00:25.753
+Now I'll select the last
+term, and there's our circle,
+
+00:00:25.763 --> 00:00:28.191
+through three, five and six.
+
+00:00:28.275 --> 00:00:30.678
+Try another pair, like three and four,
+
+00:00:30.688 --> 00:00:34.627
+and you get a line through the middle,
+with seven as the missing point.
+
+00:00:35.532 --> 00:00:38.035
+Each dot stands for a
+coordinate direction.
+
+00:00:38.131 --> 00:00:41.241
+The seven triples tell us
+which directions go together,
+
+00:00:41.362 --> 00:00:45.127
+and the formula supplies a plus
+or a minus sign for each one.
+
+00:00:45.211 --> 00:00:49.223
+Together they define what
+mathematicians call a three-form.
+
+00:00:49.319 --> 00:00:53.394
+You can feed it three vectors, and it
+gives you a signed measure of volume.
+
+00:00:54.278 --> 00:00:55.506
+Here's the surprise.
+
+00:00:55.615 --> 00:01:00.358
+This particular rule for volume also tells
+you how to measure lengths and angles.
+
+00:01:00.441 --> 00:01:04.157
+The rotations that preserve the
+rule form a group called G₂.
+
+00:01:04.253 --> 00:01:07.053
+So far we've drawn a
+pattern for flat space.
+
+00:01:07.162 --> 00:01:10.952
+What would it take to keep that
+rule intact on a curved space?
+
+00:01:11.820 --> 00:01:15.449
+Imagine carrying an arrow
+around a triangle on the Earth.
+
+00:01:15.558 --> 00:01:18.221
+Head north from the
+equator, turn at the pole,
+
+00:01:18.355 --> 00:01:22.219
+then come back down a different
+meridian and follow the equator home.
+
+00:01:22.315 --> 00:01:25.771
+Keep the arrow as straight
+as the surface allows.
+
+00:01:25.867 --> 00:01:27.714
+It can end up pointing sideways,
+
+00:01:27.810 --> 00:01:29.719
+even though you're right
+back where you started.
+
+00:01:30.566 --> 00:01:33.538
+Now imagine carrying a
+whole frame of arrows
+
+00:01:33.548 --> 00:01:36.534
+around every possible loop from one point.
+
+00:01:36.642 --> 00:01:40.036
+The rotations you can get that
+way form the holonomy group.
+
+00:01:40.120 --> 00:01:44.900
+On the seven-dimensional space
+we're after, we want exactly G₂.
+
+00:01:44.996 --> 00:01:47.338
+Every trip preserves the rule,
+
+00:01:47.472 --> 00:01:51.101
+and together the trips give every
+rotation that preserves it.
+
+00:01:51.999 --> 00:01:55.034
+Dominic Joyce found a way
+to build spaces like this.
+
+00:01:55.118 --> 00:02:00.170
+Start with seven directions that wrap
+around, then identify points by symmetry.
+
+00:02:00.254 --> 00:02:03.512
+That creates twelve places
+where the space pinches,
+
+00:02:03.633 --> 00:02:06.581
+each extending along three directions.
+
+00:02:06.677 --> 00:02:10.690
+In a slice across one of them, the
+problem sits at the tip of a cone.
+
+00:02:11.599 --> 00:02:14.436
+The repair replaces that
+tip with a tiny sphere.
+
+00:02:14.532 --> 00:02:18.137
+You can blend the curved piece
+into its surroundings smoothly,
+
+00:02:18.233 --> 00:02:21.503
+but the volume rule can still
+change as you carry it around.
+
+00:02:21.599 --> 00:02:23.817
+That defect is called torsion.
+
+00:02:23.926 --> 00:02:26.292
+Joyce's construction lets
+you correct it when the
+
+00:02:26.302 --> 00:02:29.226
+scale of the repair is sufficiently small.
+
+00:02:30.145 --> 00:02:32.573
+How small is sufficiently small?
+
+00:02:32.694 --> 00:02:37.153
+The paper we'll explore today takes the
+period of the original space as one,
+
+00:02:37.286 --> 00:02:41.039
+and sets the repair scale to
+one part in three hundred.
+
+00:02:41.147 --> 00:02:44.949
+At that specific scale, the paper
+gives a bound on how far you
+
+00:02:44.959 --> 00:02:48.749
+need to move from the starting
+three-form to reach a solution.
+
+00:02:49.715 --> 00:02:53.010
+Think of each dot here as
+a possible correction.
+
+00:02:53.119 --> 00:02:56.649
+The circle marks a limit on how
+big a correction we'll allow.
+
+00:02:56.732 --> 00:03:01.166
+We need a rule that sends every
+dot inside that limit back inside,
+
+00:03:01.237 --> 00:03:04.297
+and brings any two dots
+closer by a uniform factor.
+
+00:03:04.393 --> 00:03:07.070
+Then repeating the rule
+leads to a fixed point.
+
+00:03:07.999 --> 00:03:10.700
+You can pull those two
+requirements apart in the lab.
+
+00:03:10.796 --> 00:03:15.044
+The margin tells you how much room
+the estimate leaves inside the limit.
+
+00:03:15.152 --> 00:03:17.618
+The slope tells you how much
+of the distance between two
+
+00:03:17.628 --> 00:03:20.589
+guesses could remain after one step.
+
+00:03:20.722 --> 00:03:25.069
+Here it's just under 92%, so
+even the worst case gets closer.
+
+00:03:25.932 --> 00:03:29.005
+Let's make the starting defect 10% larger.
+
+00:03:29.101 --> 00:03:30.614
+There's still a sliver of room.
+
+00:03:30.710 --> 00:03:35.316
+One more click brings us to 15%,
+and the margin turns negative.
+
+00:03:35.400 --> 00:03:37.469
+The slope is still below one,
+
+00:03:37.479 --> 00:03:41.022
+but we can no longer guarantee that
+the next correction stays inside.
+
+00:03:41.920 --> 00:03:44.695
+Reset, and this time move the top slider.
+
+00:03:44.791 --> 00:03:47.430
+We're increasing the allowance
+for how strongly the
+
+00:03:47.440 --> 00:03:50.339
+correction responds to
+changes in its input.
+
+00:03:50.447 --> 00:03:53.011
+At 362, there's still room
+
+00:03:53.021 --> 00:03:56.106
+inside the limit, but the
+slope has crossed one.
+
+00:03:56.215 --> 00:03:59.472
+Now we've lost the guarantee
+that distances shrink.
+
+00:04:00.341 --> 00:04:02.757
+In both experiments we
+changed an estimate.
+
+00:04:02.841 --> 00:04:06.099
+Neither one shows that
+the geometry disappears.
+
+00:04:06.220 --> 00:04:10.418
+Back at the original settings, the paper
+checks both inequalities with exact
+
+00:04:10.428 --> 00:04:15.109
+fractions, along with a third check
+that keeps the calculation in range.
+
+00:04:15.205 --> 00:04:18.636
+The lab rounds its numbers so you
+can see how those tests work.
+
+00:04:19.508 --> 00:04:21.912
+Even a fixed point leaves work to do.
+
+00:04:22.020 --> 00:04:25.525
+The paper uses analysis to
+show the correction is smooth
+
+00:04:25.646 --> 00:04:29.758
+and to remove an extra condition
+introduced to solve the equations.
+
+00:04:29.842 --> 00:04:31.936
+That gives a torsion-free structure.
+
+00:04:32.032 --> 00:04:35.154
+A separate argument about the
+topology of the space is what
+
+00:04:35.164 --> 00:04:38.669
+lets the paper conclude full G₂ holonomy.
+
+00:04:39.566 --> 00:04:41.140
+If you'd like to check the numbers,
+
+00:04:41.150 --> 00:04:43.888
+there's a distinction worth
+knowing before you start.
+
+00:04:43.996 --> 00:04:46.845
+The default replay runs
+one of the 21 jobs in
+
+00:04:46.855 --> 00:04:50.138
+Step 7 and uses stored
+results for the rest.
+
+00:04:50.246 --> 00:04:53.170
+The longer command rebuilds all 21.
+
+00:04:53.291 --> 00:04:57.155
+The kit also includes formal
+proofs of selected steps in Lean.
+
+00:04:58.066 --> 00:05:00.061
+Try tracing one number yourself.
+
+00:05:00.170 --> 00:05:04.083
+Start with the margin in the lab,
+find the fraction in Section 5,
+
+00:05:04.155 --> 00:05:07.239
+and ask where the bound on the
+starting defect came from.
+
+00:05:07.348 --> 00:05:11.014
+That takes you from a few digits
+on a screen back to the geometry
+
+00:05:11.024 --> 00:05:13.972
+of the repair, at one specific scale.
