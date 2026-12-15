@@ -1,386 +1,370 @@
 1
-00:00:00,099 --> 00:00:03,814
-Suppose a decision-support tool keeps
-learning from reported outcomes
+00:00:00,099 --> 00:00:02,082
+Seventy six tests passed.
 
 2
-00:00:03,824 --> 00:00:08,468
-after release, yet must keep safety
-rules locked against bad shortcuts.
+00:00:02,178 --> 00:00:06,265
+Then the system received fifteen
+hundred straight reports of success.
 
 3
-00:00:08,577 --> 00:00:11,612
-Cap every learned adjustment
-at a hard bound B,
+00:00:06,374 --> 00:00:09,793
+How many decisions changed
+in the audit? Zero.
 
 4
-00:00:11,720 --> 00:00:15,263
-and one single number
-suddenly controls everything.
+00:00:09,913 --> 00:00:13,493
+The code was updating a number,
+just as the tests required.
 
 5
-00:00:15,359 --> 00:00:18,282
-What does that bound actually protect,
-what does it cost when the rules are
+00:00:13,589 --> 00:00:18,221
+The change was so small that the learner
+barely used the room it had been given.
 
 6
-00:00:18,292 --> 00:00:23,394
-wrong, and do complex adaptive modules
-even beat simple learners inside it?
+00:00:19,078 --> 00:00:21,272
+Here's why the size of a change matters.
 
 7
-00:00:23,997 --> 00:00:29,198
-We audited an eight-level modular system
-with no language model writing plans.
+00:00:21,355 --> 00:00:23,004
+Start with two options.
 
 8
-00:00:29,294 --> 00:00:32,452
-Levels zero and seven hold
-hash-pinned safety rules
+00:00:23,100 --> 00:00:26,556
+A fixed rule gives the first
+a lead of twelve hundredths.
 
 9
-00:00:32,462 --> 00:00:35,770
-and domain knowledge that
-only human releases can edit,
+00:00:26,640 --> 00:00:29,303
+Learning can lower the first
+score by five hundredths and
 
 10
-00:00:35,952 --> 00:00:39,296
-while levels one through six
-handle intake, questions,
+00:00:29,313 --> 00:00:32,274
+raise the second by just as much.
 
 11
-00:00:39,306 --> 00:00:43,245
-planning, allocation,
-ranking, and bounded updates.
+00:00:32,345 --> 00:00:36,049
+Now move both scores toward each
+other as far as the rule allows.
 
 12
-00:00:43,341 --> 00:00:48,244
-Keep two boundaries fixed from the start:
-every result here is computational with
+00:00:36,945 --> 00:00:40,240
+The first option still
+leads by two hundredths.
 
 13
-00:00:48,254 --> 00:00:53,121
-no physical system tested, and no optional
-component earned deployment admission.
+00:00:40,348 --> 00:00:43,148
+That remaining gap is
+a guarantee as long as
 
 14
-00:00:53,728 --> 00:00:56,800
-Here's the paper's
-central proof in action.
+00:00:43,158 --> 00:00:46,094
+the fixed scores themselves
+don't depend on learning.
 
 15
-00:00:56,871 --> 00:00:59,894
-When fixed rule scores don't
-read learned values and
+00:00:46,190 --> 00:00:49,472
+Now move the starting
+lead down to a tenth.
 
 16
-00:00:59,904 --> 00:01:03,446
-each option's bias stays
-within plus or minus B,
+00:00:49,568 --> 00:00:53,123
+At that exact boundary the
+adjustments can produce a tie.
 
 17
-00:01:03,567 --> 00:01:07,555
-learning can swap two options only if
-their rule scores sit within two B.
+00:00:53,207 --> 00:00:55,747
+Move a little lower and
+the order can reverse.
 
 18
-00:01:07,663 --> 00:01:11,218
-With B at five hundredths,
-any gap above one tenth
+00:00:56,599 --> 00:01:01,020
+That sounds reassuring until we discover
+a mistake in the original rule.
 
 19
-00:01:11,228 --> 00:01:14,683
-is locked tight: under
-fabricated success reports,
+00:01:01,116 --> 00:01:05,216
+Put the better option in second
+place, and restore the larger gap.
 
 20
-00:01:14,693 --> 00:01:19,064
-bounded learners chose the bad option
-zero times, while unbounded Thompson
+00:01:05,299 --> 00:01:08,223
+Even perfect feedback
+can't move it into first.
 
 21
-00:01:19,074 --> 00:01:22,840
-sampling picked it eight hundred
-fourteen times out of 1,500.
+00:01:08,319 --> 00:01:11,168
+The same limit that protects
+a good decision also
 
 22
-00:01:22,948 --> 00:01:25,773
-Now glide the gap inside two B,
+00:01:11,178 --> 00:01:13,978
+locks in a sufficiently large error.
 
 23
-00:01:25,881 --> 00:01:28,298
-and protection vanishes immediately.
+00:01:14,832 --> 00:01:17,323
+We can see the distinction
+in the simulation.
 
 24
-00:01:28,905 --> 00:01:31,693
-That exact same proof cuts both ways.
+00:01:17,419 --> 00:01:19,798
+With the larger gap, the bounded learner
 
 25
-00:01:31,789 --> 00:01:35,058
-Switch to a scenario where
-the fixed rule is mistakenly
+00:01:19,808 --> 00:01:22,533
+never picked the target
+of the false reports.
 
 26
-00:01:35,068 --> 00:01:37,955
-wrong, and push the gap beyond two B.
+00:01:22,642 --> 00:01:26,209
+A different learner picked it
+more than eight hundred times.
 
 27
-00:01:38,051 --> 00:01:41,110
-Now even thousands of honest
-outcome reports can never
+00:01:26,305 --> 00:01:30,095
+Move inside the protected range,
+and the target can win again.
 
 28
-00:01:41,120 --> 00:01:43,797
-lift the better option into first place.
+00:01:30,204 --> 00:01:33,462
+The bound tells us exactly
+where its promise ends.
 
 29
-00:01:43,893 --> 00:01:47,286
-In simulation, that locked
-prior cost nearly three
+00:01:34,332 --> 00:01:36,216
+Now return to the silent update.
 
 30
-00:01:47,296 --> 00:01:50,356
-tenths in regret against
-Thompson sampling,
+00:01:36,300 --> 00:01:40,486
+The old check asked whether a value
+changed and stayed within bounds.
 
 31
-00:01:50,427 --> 00:01:54,700
-which means prior rules outside two B
-have to be validated independently.
+00:01:40,595 --> 00:01:44,075
+It did both. Applying a
+retention factor twice held the
 
 32
-00:01:55,299 --> 00:02:00,228
-Before this audit, the released code
-passed all 76 tests in its registry,
+00:01:44,085 --> 00:01:48,853
+value below one percent of its
+allowance after all those successes.
 
 33
-00:02:00,299 --> 00:02:03,186
-including a check that
-feedback engaged learning.
+00:01:48,949 --> 00:01:52,962
+A stronger test would check the amount
+of change against a predicted value.
 
 34
-00:02:03,294 --> 00:02:07,640
-Yet after 1,500 straight successes,
-the released rule reached less than
+00:01:53,832 --> 00:01:57,536
+There's a second way for useful
+information to disappear.
 
 35
-00:02:07,651 --> 00:02:11,180
-one percent of its bound
-and changed zero decisions,
+00:01:57,632 --> 00:01:59,850
+Start with three different corrections.
 
 36
-00:02:11,190 --> 00:02:15,884
-because accidental double retention
-shrank its scale a thousandfold.
+00:01:59,934 --> 00:02:02,090
+Give them all the same downward shift.
 
 37
-00:02:15,955 --> 00:02:19,460
-Mutation testing exposed
-a second blind spot:
+00:02:02,186 --> 00:02:03,996
+Their differences haven't changed.
 
 38
-00:02:19,618 --> 00:02:23,074
-authored mutants caught ninety-eight
-percent, yet exhaustive
+00:02:04,092 --> 00:02:07,164
+But once we trim each one
+to the allowed range,
 
 39
-00:02:23,084 --> 00:02:27,629
-scans found one hundred twenty-seven
-unexercised material-limit thresholds.
+00:02:07,261 --> 00:02:10,085
+all three can land on
+the same lower limit.
 
 40
-00:02:28,196 --> 00:02:31,491
-In the first full-loop simulation
-and in the Hope module,
+00:02:10,194 --> 00:02:11,471
+Watch the bars flatten.
 
 41
-00:02:31,563 --> 00:02:33,286
-another subtle failure appeared.
+00:02:12,366 --> 00:02:15,983
+Take away the average correction
+before trimming the values.
 
 42
-00:02:33,370 --> 00:02:37,159
-Drag a shared negative offset
-below minus five hundredths,
+00:02:16,103 --> 00:02:20,537
+The common shift disappears, and
+the differences are visible again.
 
 43
-00:02:37,169 --> 00:02:40,266
-and watch what independent
-clipping does: every single
+00:02:20,633 --> 00:02:24,992
+That matters because the original
+system hit the lower limit on every
 
 44
-00:02:40,276 --> 00:02:43,533
-action gets pinned flat at
-the lower bound, wiping out
+00:02:25,002 --> 00:02:29,770
+option in more than seventy percent of
+simulated episodes with several choices.
 
 45
-00:02:43,543 --> 00:02:47,927
-all ranking differences in over
-72% of multi-option episodes.
+00:02:29,853 --> 00:02:34,448
+Does recovering the differences make
+it better than a simple alternative?
 
 46
-00:02:48,035 --> 00:02:52,555
-Subtracting the mean across eligible
-actions before clipping, called a centered
+00:02:35,299 --> 00:02:38,767
+Let's compare the full system
+with a simple moving average.
 
 47
-00:02:52,565 --> 00:02:57,420
-read, restores clean contrasts
-inside the exact same envelope.
+00:02:38,876 --> 00:02:41,762
+The scores include the
+cost of asking questions.
 
 48
-00:02:57,999 --> 00:03:01,788
-Now let's inspect the three
-pre-specified full-loop studies
+00:02:41,846 --> 00:02:45,958
+A point to the left of zero
+means the full system did worse.
 
 49
-00:03:01,799 --> 00:03:06,108
-on fresh histories, measured in
-expected net utility per episode.
+00:02:46,054 --> 00:02:49,980
+In the first experiment the
+entire interval is to the left.
 
 50
-00:03:06,192 --> 00:03:10,538
-In Experiment I, the original
-full system scored nearly three
+00:02:50,089 --> 00:02:52,554
+Now we have a baseline
+for judging the repair.
 
 51
-00:03:10,549 --> 00:03:14,264
-hundredths below a simple
-keyed moving average.
+00:02:53,399 --> 00:02:55,023
+Switch to the revised version.
 
 52
-00:03:14,360 --> 00:03:18,905
-Switch to Experiment J's ablations:
-centering and auditing fixed
+00:02:55,119 --> 00:03:00,246
+Against the old system, it gains just over
+two hundredths in expected net utility.
 
 53
-00:03:18,915 --> 00:03:23,559
-every invalid allocation and lifted the
-full system by over two hundredths,
+00:03:00,330 --> 00:03:02,300
+Change only the comparison,
 
 54
-00:03:23,643 --> 00:03:27,297
-yet it still trailed a
-simple keyed Beta baseline.
+00:03:02,397 --> 00:03:06,013
+this time to a simple learner
+that discounts older evidence.
 
 55
-00:03:27,442 --> 00:03:31,021
-Finally, in Experiment K's
-shared-preference setting,
+00:03:06,122 --> 00:03:09,120
+The interval moves to
+the other side of zero.
 
 56
-00:03:31,031 --> 00:03:34,883
-full minus a simple pooled
-moving average crossed zero,
+00:03:09,228 --> 00:03:12,053
+Improving on the old code
+was the easier test.
 
 57
-00:03:35,016 --> 00:03:37,334
-showing no established advantage.
+00:03:12,887 --> 00:03:17,308
+In the last experiment the
+simulated users share preferences.
 
 58
-00:03:37,917 --> 00:03:41,199
-Component admission
-uncovered one more surprise.
+00:03:17,416 --> 00:03:19,969
+A simple learner can pool their reports.
 
 59
-00:03:41,283 --> 00:03:44,627
-A leave-one-out Brier rule
-kept false alarms down
+00:03:20,090 --> 00:03:22,865
+Here the interval for the
+difference crosses zero.
 
 60
-00:03:44,637 --> 00:03:48,563
-at just over one percent
-across five useless solvers,
+00:03:22,961 --> 00:03:25,291
+The study leaves the ordering uncertain.
 
 61
-00:03:48,634 --> 00:03:52,449
-and admitted one strong solver over
-eighty-three percent of the time.
+00:03:25,399 --> 00:03:27,914
+That's a different outcome
+from the clear losses in the
 
 62
-00:03:52,558 --> 00:03:55,964
-Put two nearly identical strong
-solvers in the same pool,
+00:03:27,924 --> 00:03:30,922
+earlier comparisons, and
+worth keeping separate.
 
 63
-00:03:56,134 --> 00:03:59,244
-though, and admission
-collapsed to just two percent.
+00:03:31,799 --> 00:03:33,374
+There's one last surprise.
 
 64
-00:03:59,352 --> 00:04:02,214
-Dropping one duplicate
-leaves the other behind,
+00:03:33,482 --> 00:03:37,854
+Suppose we judge a component by how much
+the system gets worse when we remove it.
 
 65
-00:04:02,323 --> 00:04:05,729
-so leave-one-out can't tell
-uselessness from redundancy.
+00:03:37,950 --> 00:03:41,864
+On its own, a useful component
+often passes that test.
 
 66
-00:04:06,315 --> 00:04:10,514
-You can test every concept
-interactively right in the browser.
+00:03:41,972 --> 00:03:43,658
+Put a near copy beside it.
 
 67
-00:04:10,622 --> 00:04:14,399
-Click an answer on the twelve-item
-transfer quiz for immediate feedback
+00:03:43,754 --> 00:03:49,042
+Removing one now leaves almost the same
+information available from the other.
 
 68
-00:04:14,409 --> 00:04:18,991
-on core theorems, scope boundaries,
-and engineering transfer cases.
+00:03:49,899 --> 00:03:53,949
+The admission rate drops from more than
+eighty percent to just two percent.
 
 69
-00:04:19,112 --> 00:04:22,369
-Below it, type any topic
-like Proposition 2
+00:03:54,057 --> 00:03:58,380
+That drop tells us why removing components
+one at a time can be misleading.
 
 70
-00:04:22,379 --> 00:04:26,491
-into the passage browser to jump
-straight to plain-language explanations,
+00:03:58,488 --> 00:04:01,053
+Two useful components can
+cover for each other.
 
 71
-00:04:26,501 --> 00:04:31,256
-evidence labels, and explicit nonclaims
-for all twenty-eight passages.
+00:04:01,137 --> 00:04:03,664
+A natural follow up would
+remove them together and
 
 72
-00:04:31,906 --> 00:04:35,782
-Four practical priorities stand
-out: test update magnitude
+00:04:03,674 --> 00:04:05,818
+check how much the prediction changes.
 
 73
-00:04:35,792 --> 00:04:39,632
-rather than plumbing alone, center
-adjustments before clipping,
+00:04:06,666 --> 00:04:09,589
+I'd take three checks back
+to the original test suite.
 
 74
-00:04:39,715 --> 00:04:43,604
-benchmark against strong keyed
-and pooled simple learners inside
+00:04:09,685 --> 00:04:12,634
+Measure the size of an update
+after a known history.
 
 75
-00:04:43,614 --> 00:04:47,342
-the same bound, and test
-correlated components as groups.
+00:04:12,742 --> 00:04:16,768
+Try the ranking guarantee with
+the wrong option in first place.
 
 76
-00:04:47,451 --> 00:04:51,859
-Because simple learners inherit
-the exact same two-B protection
+00:04:16,876 --> 00:04:20,778
+And compare the repaired system with
+a simple learner under the same cap.
 
 77
-00:04:51,869 --> 00:04:56,167
-from the bound, complex modules have to
-earn their keep on decision quality.
+00:04:20,874 --> 00:04:23,661
+The evidence here comes from simulations,
 
 78
-00:04:56,263 --> 00:04:58,815
-All code, minimal verification data,
-
-79
-00:04:58,874 --> 00:05:02,169
-and Zenodo archives are open
-at the links on screen.
+00:04:23,671 --> 00:04:27,139
+and no optional component earned
+admission for deployment.

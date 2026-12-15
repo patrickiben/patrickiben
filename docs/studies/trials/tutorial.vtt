@@ -1,258 +1,345 @@
 WEBVTT
 
-00:00:04.744 --> 00:00:07.259
-Imagine a program offered at one clinic
+00:00:00.087 --> 00:00:04.867
+Can a treatment look harmful in a trial,
+even when the model says it helps?
 
-00:00:07.269 --> 00:00:10.217
-that also helps people who
-live near another clinic.
+00:00:04.975 --> 00:00:06.401
+Watch the sign on the right.
 
-00:00:10.313 --> 00:00:13.075
-If that second clinic is
-in the comparison group,
+00:00:06.498 --> 00:00:10.523
+We’ll keep the treatment effect
+fixed and change just one thing.
 
-00:00:13.085 --> 00:00:15.997
-the difference between groups
-can start to disappear.
+00:00:10.619 --> 00:00:14.236
+How much of the program reaches
+people across the trial boundary?
 
-00:00:16.080 --> 00:00:21.319
-Let's use six imaginary sites to see
-how that changes the design of a trial.
+00:00:14.987 --> 00:00:18.665
+As I move this slider, watch
+the weight in the second box.
 
-00:00:23.316 --> 00:00:26.277
+00:00:18.761 --> 00:00:22.576
+When it reaches one half,
+the contrast disappears.
+
+00:00:22.685 --> 00:00:25.373
+A little farther, and the sign flips.
+
+00:00:25.469 --> 00:00:29.111
+That reversal comes from how we
+mixed the groups in this simulation.
+
+00:00:29.232 --> 00:00:31.722
+The treatment itself hasn’t changed.
+
+00:00:32.532 --> 00:00:34.701
+That slider describes a single site.
+
+00:00:34.797 --> 00:00:39.701
+To see what determines its exposure,
+imagine six clinics along a road.
+
+00:00:39.797 --> 00:00:42.597
+Each clinic belongs to one of two groups.
+
+00:00:42.693 --> 00:00:45.827
+People can visit a neighbor,
+so a program that starts
+
+00:00:45.837 --> 00:00:49.466
+in one group can reach the other.
+Where would you put the boundary?
+
+00:00:50.266 --> 00:00:53.227
 Start with the site as
 the unit of assignment.
 
-00:00:26.385 --> 00:00:29.940
+00:00:53.335 --> 00:00:56.890
 Select the mixed layout and follow
 the line from left to right.
 
-00:00:30.036 --> 00:00:31.684
+00:00:56.986 --> 00:00:58.634
 Every time the letter changes,
 
-00:00:31.694 --> 00:00:35.348
+00:00:58.644 --> 00:01:02.298
 there’s a chance for a benefit to
 cross from one arm to the other.
 
-00:00:35.432 --> 00:00:39.556
+00:01:02.382 --> 00:01:06.506
 In this little example, three of
 the five links cross that boundary.
 
-00:00:41.549 --> 00:00:43.433
+00:01:07.299 --> 00:01:09.183
 Now move neighbors together.
 
-00:00:43.542 --> 00:00:48.433
+00:01:09.292 --> 00:01:14.183
 We still have three sites in each arm,
 and only one link crosses between them.
 
-00:00:48.529 --> 00:00:50.895
+00:01:14.279 --> 00:01:16.645
 That looks appealing until you ask how
 
-00:00:50.905 --> 00:00:53.780
+00:01:16.655 --> 00:01:19.530
 many independent choices
 we've left ourselves.
 
-00:00:53.876 --> 00:00:57.616
+00:01:19.626 --> 00:01:23.366
 Giving a whole group one
 assignment can cost us precision,
 
-00:00:57.787 --> 00:01:00.339
+00:01:23.537 --> 00:01:26.089
 even if we measure lots
 of people at each site.
 
-00:01:06.423 --> 00:01:08.233
+00:01:26.866 --> 00:01:30.730
+Here’s a check I like. Switch
+the labels of all six clinics.
+
+00:01:30.826 --> 00:01:35.334
+The treated clinics become controls,
+and the controls get the program.
+
+00:01:35.418 --> 00:01:40.371
+Giving the two layouts equal chances
+removes a preference for one label.
+
+00:01:40.480 --> 00:01:44.752
+But look at the road. The very same
+link still crosses the boundary.
+
+00:01:45.532 --> 00:01:47.342
 Let's turn to the actual study.
 
-00:01:08.341 --> 00:01:11.524
-It used the locations
-of fifty-seven archived
+00:01:47.451 --> 00:01:50.634
+It used the locations of 57 archived
 
-00:01:11.534 --> 00:01:15.795
+00:01:50.644 --> 00:01:54.904
 survey sites in Uganda and
 simulated trial outcomes.
 
-00:01:15.915 --> 00:01:20.176
+00:01:55.025 --> 00:01:59.285
 The target was a treatment contrast
 at zero exposure from the other arm.
 
-00:01:20.259 --> 00:01:23.690
+00:01:59.369 --> 00:02:02.800
 With contamination switched
 off, assigning individual
 
-00:01:23.700 --> 00:01:28.431
+00:02:02.810 --> 00:02:07.540
 sites did better on the combined
 measure of bias and variability.
 
-00:01:30.449 --> 00:01:33.076
+00:02:08.332 --> 00:02:10.959
 Turn up contamination to
 the moderate setting.
 
-00:01:33.184 --> 00:01:36.961
+00:02:11.067 --> 00:02:14.845
 Grouping sites now wins
 on both bias and overall
 
-00:01:36.971 --> 00:01:40.341
+00:02:14.855 --> 00:02:18.224
 estimation error against
 the original site designs.
 
-00:01:40.437 --> 00:01:43.076
+00:02:18.320 --> 00:02:20.959
 That change in ordering
 is the interesting part.
 
-00:01:43.159 --> 00:01:46.367
+00:02:21.043 --> 00:02:24.251
 An allocation that looks
 wasteful under one model
 
-00:01:46.377 --> 00:01:50.105
+00:02:24.261 --> 00:02:27.989
 of how benefits travel can
 become attractive under another.
 
-00:01:52.103 --> 00:01:56.327
+00:02:28.753 --> 00:02:32.977
 A crossover is where the estimated
 errors of two strategies match.
 
-00:01:56.410 --> 00:02:00.918
+00:02:33.060 --> 00:02:37.568
 In the comparison with fair arm labels
 and paired measurements counted once,
 
-00:02:00.928 --> 00:02:04.606
+00:02:37.578 --> 00:02:41.256
 the crossings ranged from about
 a tenth to just over a quarter.
 
-00:02:04.702 --> 00:02:07.812
+00:02:41.352 --> 00:02:44.462
 These are interpolations
 between simulation settings.
 
-00:02:07.908 --> 00:02:10.893
+00:02:44.558 --> 00:02:47.543
 There's no universal rule
 that says every trial
 
-00:02:10.903 --> 00:02:13.740
+00:02:47.553 --> 00:02:50.390
 should switch designs at
 one particular number.
 
-00:02:19.890 --> 00:02:21.353
+00:02:51.199 --> 00:02:52.662
 Here's a tougher challenge.
 
-00:02:21.449 --> 00:02:24.348
+00:02:52.758 --> 00:02:55.657
 Instead of starting with just
 the original site assignments,
 
-00:02:24.432 --> 00:02:28.915
+00:02:55.741 --> 00:03:00.224
 search among balanced layouts for
 ones that also keep exposure low.
 
-00:02:28.986 --> 00:02:32.008
+00:03:00.296 --> 00:03:03.318
 You're trying to buy some of the
 protection of grouping while keeping
 
-00:02:32.018 --> 00:02:34.620
+00:03:03.328 --> 00:03:05.930
 individual sites as the units.
 
-00:02:34.716 --> 00:02:39.930
+00:03:06.026 --> 00:03:11.239
 This comparison came after the original
 analysis, so treat it as exploratory.
 
-00:02:41.949 --> 00:02:44.860
+00:03:12.032 --> 00:03:14.944
 Put the new interval
 alongside the old one.
 
-00:02:44.969 --> 00:02:48.078
+00:03:15.052 --> 00:03:18.161
 The crossover has moved to
 the right, which means site
 
-00:02:48.088 --> 00:02:51.618
+00:03:18.171 --> 00:03:21.701
 assignment can stay competitive
 under stronger contamination.
 
-00:02:51.714 --> 00:02:55.021
+00:03:21.797 --> 00:03:25.105
 This is why it's useful to ask
 what each method had to beat.
 
-00:02:55.130 --> 00:02:59.526
+00:03:25.213 --> 00:03:29.610
 Changing the alternative changed the
 practical answer to the design question.
 
-00:03:01.516 --> 00:03:04.600
+00:03:30.399 --> 00:03:33.484
 Try a different collection
 of candidate assignments.
 
-00:03:04.684 --> 00:03:07.025
+00:03:33.567 --> 00:03:35.909
 At the moderate setting with shared risk,
 
-00:03:07.035 --> 00:03:11.456
+00:03:35.919 --> 00:03:40.340
 the search had slightly lower estimated
 error than all nine cluster pools in six
 
-00:03:11.466 --> 00:03:16.234
+00:03:40.350 --> 00:03:45.117
 of eight sets at the shorter distance,
 and all eight at the longer distance.
 
-00:03:16.342 --> 00:03:18.771
+00:03:45.226 --> 00:03:47.654
 These are comparisons across search sets.
 
-00:03:18.867 --> 00:03:21.457
+00:03:47.751 --> 00:03:50.340
 They aren't eight
 independent field trials.
 
-00:03:27.577 --> 00:03:31.800
+00:03:51.132 --> 00:03:54.526
+How often do two nearby
+sites get assigned together?
+
+00:03:54.684 --> 00:03:59.675
+For pairs within five kilometers,
+the average is about 95%.
+
+00:03:59.771 --> 00:04:02.856
+Neighbors can also share
+the same underlying risk,
+
+00:04:02.927 --> 00:04:04.972
+so their outcomes can move together.
+
+00:04:05.068 --> 00:04:09.464
+If we count them as independent, we can
+be much too confident in our estimate.
+
+00:04:10.253 --> 00:04:14.477
 Now test the analysis when the
 intervention changes nobody's outcome.
 
-00:03:31.884 --> 00:03:35.191
+00:04:14.560 --> 00:04:17.867
 A test designed to raise a
 false alarm about five times
 
-00:03:35.201 --> 00:03:38.892
+00:04:17.877 --> 00:04:21.568
 in a hundred did so almost twice
 as often at the shorter distance.
 
-00:03:38.988 --> 00:03:42.246
+00:04:21.664 --> 00:04:24.922
 At the longer distance it was
 more than twice as often.
 
-00:03:42.367 --> 00:03:45.130
+00:04:25.043 --> 00:04:27.806
 The point estimate alone hid that problem.
 
-00:03:47.182 --> 00:03:48.361
+00:04:28.632 --> 00:04:29.811
 Try the other check.
 
-00:03:48.469 --> 00:03:53.621
+00:04:29.919 --> 00:04:35.071
 How often do the intervals actually cover
 the target when contamination is moderate?
 
-00:03:53.717 --> 00:03:57.173
+00:04:35.167 --> 00:04:38.623
 The answer here is roughly
 three quarters of the time,
 
-00:03:57.306 --> 00:04:00.242
-well short of the advertised
-ninety-five percent.
+00:04:38.756 --> 00:04:41.692
+well short of the advertised 95%.
 
-00:04:00.338 --> 00:04:03.682
+00:04:41.788 --> 00:04:45.132
 Lower average error doesn't
 automatically give the uncertainty
 
-00:04:03.692 --> 00:04:07.062
+00:04:45.142 --> 00:04:48.512
 statements that we'd want to
 report alongside an estimate.
 
-00:04:09.082 --> 00:04:12.575
-Before picking a design, write down
-the effect you want to estimate,
+00:04:49.332 --> 00:04:52.281
+Go back to the false alarms
+and change the test.
 
-00:04:12.585 --> 00:04:16.041
-the way exposure could spread,
-and the test you plan to use.
+00:04:52.389 --> 00:04:56.934
+This time, compare the result with the
+assignments the design actually allowed.
 
-00:04:16.149 --> 00:04:20.682
-Ask which comparison changes the winner
-and whether the intervals still work.
+00:04:57.043 --> 00:05:00.264
+The false alarm rate comes
+back to about five percent.
 
-00:04:20.790 --> 00:04:23.640
-If you can explain why the
-last two checks matter,
+00:05:00.360 --> 00:05:02.962
+That's a useful repair for
+this particular question.
 
-00:04:23.736 --> 00:04:25.744
-you've got the central
-lesson from this study.
+00:05:03.070 --> 00:05:07.578
+It still leaves us without a reliable
+interval for the size of the effect.
+
+00:05:08.366 --> 00:05:10.077
+Suppose you're planning this trial.
+
+00:05:10.185 --> 00:05:15.262
+Before you choose a design, try two ways
+that exposure might fall with distance.
+
+00:05:15.371 --> 00:05:18.442
+Here, switching to exponential decay puts
+
+00:05:18.452 --> 00:05:22.317
+all nine cluster designs ahead of the
+search at the shorter risk scale.
+
+00:05:22.413 --> 00:05:25.349
+Then run the false alarm
+and coverage checks.
+
+00:05:25.432 --> 00:05:29.260
+Those are the numbers I'd want
+alongside any estimate of precision.

@@ -1,266 +1,329 @@
 WEBVTT
 
-00:00:03.892 --> 00:00:08.549
+00:00:00.099 --> 00:00:01.748
+Which measurement would you trust?
+
+00:00:01.844 --> 00:00:05.708
+One gives a group an average
+similarity of eight tenths.
+
+00:00:05.804 --> 00:00:07.577
+The other gives it nine tenths.
+
+00:00:07.673 --> 00:00:10.114
+It sounds as though the second
+measurement should win.
+
+00:00:10.186 --> 00:00:14.112
+In the example we're about to
+build, it loses by a wide margin.
+
+00:00:14.220 --> 00:00:16.983
+The reason is in the
+items outside the group.
+
+00:00:17.866 --> 00:00:22.522
 Suppose a colleague hands you six items
 and says three of them belong together.
 
-00:00:08.657 --> 00:00:11.247
+00:00:22.631 --> 00:00:25.220
 You have several ways
 to compare those items.
 
-00:00:11.343 --> 00:00:14.972
+00:00:25.316 --> 00:00:28.945
 One describes their shapes,
 another records where they appear,
 
-00:00:15.130 --> 00:00:17.732
+00:00:29.103 --> 00:00:31.705
 and a third says which items interact.
 
-00:00:17.853 --> 00:00:20.863
+00:00:31.826 --> 00:00:34.836
 How would you decide which
 measurement best picks out the group?
 
-00:00:22.882 --> 00:00:25.237
+00:00:35.699 --> 00:00:38.053
 Start inside the highlighted group.
 
-00:00:25.333 --> 00:00:28.330
+00:00:38.150 --> 00:00:41.147
 We have three different pairs,
 since we count each pair
 
-00:00:28.340 --> 00:00:31.413
+00:00:41.157 --> 00:00:44.229
 once and never compare
 an item with itself.
 
-00:00:31.533 --> 00:00:34.519
+00:00:44.350 --> 00:00:47.336
 Here the average similarity
 is eight tenths.
 
-00:00:34.627 --> 00:00:37.947
+00:00:47.444 --> 00:00:50.764
 It sounds impressive, but there's
 something we can't tell from that number.
 
-00:00:38.056 --> 00:00:40.769
+00:00:50.872 --> 00:00:53.586
 Maybe everything in the
 catalogue looks alike.
 
-00:00:42.770 --> 00:00:45.050
+00:00:54.420 --> 00:00:56.700
 Now bring back the rest of the catalogue.
 
-00:00:45.146 --> 00:00:49.221
+00:00:56.796 --> 00:01:00.871
 Each of the three members has three
 possible partners outside the group,
 
-00:00:49.292 --> 00:00:52.117
+00:01:00.942 --> 00:01:03.767
 so we have nine comparisons
 across the boundary.
 
-00:00:52.225 --> 00:00:56.251
+00:01:03.875 --> 00:01:07.901
 Take the average of those nine and
 subtract it from the internal average.
 
-00:00:56.371 --> 00:01:00.966
+00:01:08.021 --> 00:01:12.616
 The difference measures how much the group
 stands out against its surroundings.
 
-00:01:06.226 --> 00:01:07.998
+00:01:13.499 --> 00:01:15.272
 Select the first measurement.
 
-00:01:08.082 --> 00:01:10.486
+00:01:15.355 --> 00:01:17.759
 Links inside the group are strong,
 
-00:01:10.582 --> 00:01:13.518
+00:01:17.855 --> 00:01:20.792
 while links across the
 boundary are much weaker.
 
-00:01:13.627 --> 00:01:18.691
+00:01:20.900 --> 00:01:25.965
 Subtracting two tenths from eight tenths
 leaves a separation of six tenths.
 
-00:01:18.800 --> 00:01:21.933
+00:01:26.073 --> 00:01:29.207
 This is the kind of pattern
 we'd expect if this measurement
 
-00:01:21.943 --> 00:01:25.857
+00:01:29.217 --> 00:01:33.131
 were particularly good at recovering
 the group we started with.
 
-00:01:27.870 --> 00:01:31.450
+00:01:33.987 --> 00:01:37.566
 Now try a measurement that makes
 nearly everything look alike.
 
-00:01:31.546 --> 00:01:36.029
+00:01:37.662 --> 00:01:42.146
 The internal score actually went up,
 and yet the separation almost vanished.
 
-00:01:36.113 --> 00:01:39.630
+00:01:42.229 --> 00:01:45.747
 If we'd ranked the measurements
 using only the first average,
 
-00:01:39.702 --> 00:01:41.883
+00:01:45.818 --> 00:01:47.999
 we'd have picked the less informative one.
 
-00:01:41.979 --> 00:01:45.695
+00:01:48.096 --> 00:01:51.811
 This is why the second term in
 the calculation earns its place.
 
-00:01:47.703 --> 00:01:51.902
+00:01:52.629 --> 00:01:55.614
+Leave the three members
+exactly where they are.
+
+00:01:55.710 --> 00:02:00.107
+Now raise the background similarity
+until it matches the internal average.
+
+00:02:00.215 --> 00:02:02.310
+The separation falls to zero,
+
+00:02:02.492 --> 00:02:06.035
+even though the members still look
+just as similar to one another.
+
+00:02:06.143 --> 00:02:10.540
+So the list of possible outsiders belongs
+in the description of the measurement.
+
+00:02:11.387 --> 00:02:15.585
 Raw differences can also have
 different scales across measurements.
 
-00:01:51.973 --> 00:01:55.131
-In the study, the researchers drew 2,000
+00:02:15.656 --> 00:02:18.815
+In the study, the researchers
+drew two thousand
 
-00:01:55.141 --> 00:01:58.746
+00:02:18.825 --> 00:02:22.429
 random groups of matching size
 from the same collection.
 
-00:01:58.842 --> 00:02:03.683
+00:02:22.525 --> 00:02:27.020
 They could then ask how far the observed
-separation stood above a typical random
+separation stood above a typical
 
-00:02:03.693 --> 00:02:08.189
-result, measured in units of the
+00:02:27.030 --> 00:02:31.872
+random result, measured in units of the
 variation among those random groups.
 
-00:02:13.459 --> 00:02:16.766
+00:02:32.766 --> 00:02:36.073
 The paper applies that
 idea to groups of genes.
 
-00:02:16.862 --> 00:02:20.306
+00:02:36.169 --> 00:02:39.613
 The four views describe
 shared protein domains,
 
-00:02:20.390 --> 00:02:23.498
+00:02:39.696 --> 00:02:42.805
 expression across cell
 types, interactions,
 
-00:02:23.508 --> 00:02:26.420
+00:02:42.815 --> 00:02:45.727
 and annotations about
 biological processes.
 
-00:02:26.528 --> 00:02:29.872
+00:02:45.835 --> 00:02:49.179
 Keeping them separate lets us
 ask a question that gets lost
 
-00:02:29.882 --> 00:02:32.670
+00:02:49.189 --> 00:02:51.977
 if we blend everything immediately.
 
-00:02:32.766 --> 00:02:36.803
+00:02:52.073 --> 00:02:56.110
 Which view carries the strongest
 evidence for a particular grouping?
 
-00:02:38.803 --> 00:02:40.960
+00:02:56.966 --> 00:02:58.330
+Take the word structure.
+
+00:02:58.438 --> 00:03:02.092
+Here it means overlap in the
+annotated parts of proteins.
+
+00:03:02.188 --> 00:03:05.781
+It doesn't mean that anyone
+measured a three dimensional fold.
+
+00:03:05.889 --> 00:03:10.743
+And an interaction score can summarize
+several kinds of evidence for association.
+
+00:03:10.839 --> 00:03:14.246
+That distinction matters if we want
+to decide what to measure next.
+
+00:03:15.087 --> 00:03:17.243
 Look at the broad pattern in the paper.
 
-00:02:41.056 --> 00:02:43.917
+00:03:17.339 --> 00:03:20.200
 Expression often picked out cell types,
 
-00:02:43.927 --> 00:02:46.677
+00:03:20.210 --> 00:03:22.960
 shared structure picked
 out molecular families,
 
-00:02:46.687 --> 00:02:50.019
+00:03:22.970 --> 00:03:26.302
 and interactions helped
 identify functional groups.
 
-00:02:50.128 --> 00:02:53.757
+00:03:26.411 --> 00:03:30.040
 That's an empirical summary
 of these curated collections.
 
-00:02:53.865 --> 00:02:56.170
+00:03:30.148 --> 00:03:32.453
 It doesn't tell us in
 advance which view will win
 
-00:02:56.180 --> 00:02:59.004
+00:03:32.463 --> 00:03:35.288
 for every group a reader
 might bring along.
 
-00:03:00.991 --> 00:03:04.558
+00:03:36.108 --> 00:03:39.675
 Open the exceptions before
 trying to summarize the result.
 
-00:03:04.630 --> 00:03:07.503
+00:03:39.746 --> 00:03:42.620
 One group of nerve cells
 favored interaction where a
 
-00:03:07.513 --> 00:03:10.524
+00:03:42.630 --> 00:03:45.640
 simple rule might have
 predicted expression.
 
-00:03:10.632 --> 00:03:13.283
+00:03:45.749 --> 00:03:48.400
 Another had a signal in
 expression but fell just
 
-00:03:13.293 --> 00:03:16.068
+00:03:48.410 --> 00:03:51.185
 short of the study's
 stronger pattern threshold.
 
-00:03:16.164 --> 00:03:21.328
+00:03:51.281 --> 00:03:56.445
 A result can pass a statistical test and
 still miss a separate descriptive cutoff.
 
-00:03:26.605 --> 00:03:27.895
+00:03:57.345 --> 00:03:58.635
 Here's a second question.
 
-00:03:27.991 --> 00:03:31.087
+00:03:58.731 --> 00:04:01.827
 If we hide the class labels
 and group similar score
 
-00:03:31.097 --> 00:03:34.417
+00:04:01.837 --> 00:04:05.157
 profiles together, do we get
 the original classes back?
 
-00:03:34.501 --> 00:03:36.273
+00:04:05.241 --> 00:04:07.014
 Notice exactly what's hidden.
 
-00:03:36.357 --> 00:03:40.147
+00:04:07.097 --> 00:04:10.887
 The analysis still starts from
 supplied groups of genes.
 
-00:03:40.256 --> 00:03:42.845
+00:04:10.996 --> 00:04:13.585
 What's withheld from the
 clustering step is the description
 
-00:03:42.855 --> 00:03:45.160
+00:04:13.595 --> 00:04:15.900
 of what kind of group each one is.
 
-00:03:47.182 --> 00:03:50.502
+00:04:16.766 --> 00:04:20.085
 The adjusted Rand index
 compares two ways of grouping
 
-00:03:50.512 --> 00:03:54.834
+00:04:20.095 --> 00:04:24.417
 the same items and accounts for
 agreement expected by chance.
 
-00:03:54.942 --> 00:03:56.777
+00:04:24.526 --> 00:04:26.360
 Perfect agreement scores one.
 
-00:03:56.861 --> 00:03:59.240
+00:04:26.444 --> 00:04:28.823
 The nervous system result
 is about a quarter,
 
-00:03:59.373 --> 00:04:02.123
+00:04:28.956 --> 00:04:31.707
 while the immune result is just over half.
 
-00:04:02.219 --> 00:04:06.406
+00:04:31.803 --> 00:04:35.989
 Both are above chance in the paper,
 and neither gives perfect recovery.
 
-00:04:08.416 --> 00:04:13.419
-Try making the case for the measurement
-that won on internal similarity alone.
+00:04:36.866 --> 00:04:38.676
+Let's go back to our two measurements.
 
-00:04:13.515 --> 00:04:16.253
-What happens when you restore
-the background comparison?
+00:04:38.772 --> 00:04:42.376
+Keep the higher internal score
+fixed and lower its background.
 
-00:04:16.349 --> 00:04:20.807
-Now ask how the answer might change if you
-changed the catalogue of outside items.
+00:04:42.472 --> 00:04:47.896
+The second measurement ties the first when
+its outside average reaches three tenths.
 
-00:04:20.916 --> 00:04:23.678
-Those two checks will help
-you read a separation score
+00:04:48.004 --> 00:04:49.505
+Below that, it wins.
 
-00:04:23.688 --> 00:04:26.636
-without treating it as an
-intrinsic property of a group.
+00:04:49.576 --> 00:04:52.462
+A useful report gives the
+comparison group and the reference
+
+00:04:52.472 --> 00:04:55.755
+calculation alongside
+the winning measurement.

@@ -1,67 +1,398 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Spatial trials | Patrick Iben</title><style>*{box-sizing:border-box}body{margin:0;background:#0f1e33;color:#f4f7fc;font:19px/1.5 'Avenir Next',Arial,sans-serif;--accent:#bddfff}a{color:var(--accent);text-underline-offset:4px}button,summary,a{cursor:pointer}button{font:inherit;text-align:left;background:transparent;color:inherit;border:0;padding:9px 13px}button:hover,a:hover,summary:hover{color:white;background:#304661}button[aria-pressed=true]{color:#0d1929;background:var(--accent);font-weight:600}:focus-visible{outline:3px solid orange;outline-offset:3px}header,nav,.foot{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between;align-items:center}header{padding:16px 0;border-bottom:1px solid #4e627b}header a{text-decoration:none}main{max-width:1520px;padding:0 4% 5%;margin:auto}h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,4vw,65px);line-height:1.12;letter-spacing:-.035em;font-weight:500;margin:28px 0}h2{font-size:clamp(26px,2.5vw,38px);font-weight:500;line-height:1.18}h3{font-size:21px;color:var(--accent)}.workspace{display:grid;grid-template-columns:minmax(240px,1fr) 3fr;gap:3.5vw;align-items:start}.case{display:flex;align-items:center;min-height:42px;width:100%;padding:6px 15px;font-size:18px;line-height:1.18}.case:nth-child(3n+1){border-top:1px solid #526785}.case span{width:44px;font-variant-numeric:tabular-nums}.case:nth-child(3n+1) span{font-weight:bold}figure{margin:0;min-width:0}svg{width:100%;display:block;max-height:332px;background:#172c47;margin:15px 0}#scope{color:var(--accent);font-size:19px;margin-bottom:7px}#read{font-size:23px;line-height:1.35;min-height:3em;max-width:74ch}.foot{padding-top:12px}section,details{margin-top:30px;padding:22px 0;border-top:1px solid #526785}details p,section p{max-width:75ch;margin:10px 0}#check button,.foot button{border:1px solid #6f869e;margin:6px 0}#check button{display:block}#result{color:var(--accent)}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:#0f1e33;padding:10px}.print{display:none}.catalog{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:36px 0}.catalog a{display:block;text-decoration:none}.catalog img{display:block;width:100%;margin-bottom:12px}.catalog p{margin:6px 0}.catalog h2{font-size:27px}.catalog a:hover h2{text-decoration:underline}@media(max-width:900px){.workspace,.catalog{display:block}.catalog a{margin:26px 0}.case{width:auto;white-space:nowrap;min-height:44px;border:0!important}#choices{display:flex;overflow:auto;margin-bottom:18px;padding:6px}#read{font-size:20px}body{font-size:17px}nav,header{gap:12px}svg{margin:12px 0}h1{margin:20px 0}}@media print{body{background:white;color:black;font-size:13pt;--accent:black}main{display:none}.print{display:block}h1{font-size:28pt}h2{font-size:16pt;margin:1em 0 .3em}p{line-height:1.35}a{color:black;font-size:11pt}.print div{break-inside:avoid}.deck main{display:block}.deck header,.deck .foot,.deck #choices,.deck section,.deck details,.deck .print,.deck h1{display:none}.deck .workspace{display:block}.deck{background:#0f1e33;color:white;--accent:#d6e8ff}.deck figure{padding:45px 65px}.deck svg{max-height:390px}.deck #read{font-size:24px}}</style><body style="--accent:#90cef9"><a class="skip" href="#lesson">Skip to lesson</a><main><header><a href="../index.html">Patrick Iben / Research lessons</a><nav aria-label="Lesson resources"><a href="transcript.html">Reading guide</a><a href="summary.pdf">One page</a><a href="slides.pdf">Slides</a><a href="#check">Practice</a></nav></header>
-<h1>Spillover in randomized trials</h1><div class="workspace" id="lesson" tabindex="-1"><div id="choices" role="group" aria-label="Examples"><button class="case" id="case0" aria-pressed="false"><span>01</span>Nearby sites</button><button class="case" id="case1" aria-pressed="false"><span>02</span>Mixed layout</button><button class="case" id="case2" aria-pressed="false"><span>03</span>Group sites</button><button class="case" id="case3" aria-pressed="false"><span>04</span>No spillover</button><button class="case" id="case4" aria-pressed="false"><span>05</span>Moderate</button><button class="case" id="case5" aria-pressed="false"><span>06</span>Crossovers</button><button class="case" id="case6" aria-pressed="false"><span>07</span>Search</button><button class="case" id="case7" aria-pressed="false"><span>08</span>Compare</button><button class="case" id="case8" aria-pressed="false"><span>09</span>Candidate sets</button><button class="case" id="case9" aria-pressed="false"><span>10</span>False alarms</button><button class="case" id="case10" aria-pressed="false"><span>11</span>Coverage</button><button class="case" id="case11" aria-pressed="false"><span>12</span>Decide</button></div>
-<figure aria-live="polite"><div id="scope"></div><h2 id="headline"></h2><svg role="img" aria-labelledby="headline" aria-describedby="read" viewBox="0 0 820 307"></svg><figcaption id="read"></figcaption><div class="foot"><button id="prev">Previous</button><span id="counter"></span><button id="next">Next</button></div></figure></div>
-<details><summary>Explain this example</summary><p id="explain"></p></details>
-<section id="check"><h2>Check your reasoning</h2><p>Why check the false alarm rate after a search lowers estimation error?</p><button id="pick0">The comparison with lower error must also give better confidence intervals.</button><button id="pick1">The search can improve the estimate while the ordinary test rejects too often.</button><p id="result" role="status"></p></section>
-<section><h2>Follow the evidence</h2><p>Abstract and main results, spatial trials manuscript. The diagrams use teaching examples or reported summaries. The original analysis is documented separately.</p><nav aria-label="Sources"><a href="https://patrickiben.github.io/crt-design-demo/education/CRT_HSORM_Interactive_Lab.html">Original lab</a> <a href="https://github.com/patrickiben/crt-design-demo/blob/main/manuscript/CRT_HSORM_manuscript_sn.pdf">Paper</a> <a href="https://github.com/patrickiben/crt-design-demo/tree/main/education">Full companion</a> <a href="https://github.com/patrickiben/crt-design-demo/blob/main/education/STUDY_GUIDE.pdf">Study guide</a> <a href="https://github.com/patrickiben/crt-design-demo">Repository</a></nav></section></main>
-<article class="print">Patrick Iben / Research lessons<h1>Spillover in randomized trials</h1><div><h2>Count the links between arms</h2><p>Assign six sites in order A B B A A B. Three of five adjacent pairs cross arms. Grouping A A A B B B leaves one.</p></div><div><h2>The ordering changes at c = 0.35</h2><p>In simulations on 57 archived locations, whole clusters beat the original site designs on bias and root mean square error at c = 0.35.</p></div><div><h2>A new range of crossovers</h2><p>The original interpolated range was 0.10 to 0.26. A post hoc site search shifted it to 0.35 to 0.57.</p></div><div><h2>Do the intervals keep their promise?</h2><p>Coverage fell to 75.7% and 71.7% at moderate contamination. Sharp-null rejection rates were 9.5% and 13.1% for a 5% test.</p></div><h2>Practice</h2><p>Why check the false alarm rate after a search lowers estimation error?</p><h2>Answer</h2><p>Search changes which assignments can occur. The ordinary test may use the wrong reference distribution. Here the rejection rate exceeded its nominal level.</p><h2>Source</h2><a href="https://github.com/patrickiben/crt-design-demo/blob/main/manuscript/CRT_HSORM_manuscript_sn.pdf">Abstract and main results, spatial trials manuscript</a> &nbsp; <a href="https://github.com/patrickiben/crt-design-demo/tree/main/education">Full companion</a> &nbsp; <a href="https://patrickiben.github.io/patrickiben/studies/trials/">Explore online</a></article><script>const id="trials",rows=[{"id": "trials0", "button": "Nearby sites", "title": "What if the benefit crosses a boundary?", "caption": "A synthetic neighborhood of six sites. Letters show assignment. Lines connect neighbors.", "narration": "Imagine a program offered at one clinic that also helps people who live near another clinic. If that second clinic is in the comparison group, the difference between groups can start to disappear. Let's use six imaginary sites to see how that changes the design of a trial.", "chapter": "How sites share exposure", "chapter_start": true, "pause_after": 1.3, "action": "click #case0", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Teaching example"}, {"id": "trials1", "button": "Mixed layout", "title": "Count the links between arms", "caption": "Three of the five links cross arms in this example. Count the highlighted links.", "narration": "Start with the site as the unit of assignment. Select the mixed layout and follow the line from left to right. Every time the letter changes, there\u2019s a chance for a benefit to cross from one arm to the other. In this little example, three of the five links cross that boundary.", "chapter": "How sites share exposure", "chapter_start": false, "pause_after": 1.3, "action": "click #case1", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Teaching example"}, {"id": "trials2", "button": "Group sites", "title": "One boundary remains", "caption": "One of five links crosses arms. The two groups now move as units.", "narration": "Now move neighbors together. We still have three sites in each arm, and only one link crosses between them. That looks appealing until you ask how many independent choices we've left ourselves. Giving a whole group one assignment can cost us precision, even if we measure lots of people at each site.", "chapter": "How sites share exposure", "chapter_start": false, "pause_after": 1.3, "action": "click #case2", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Teaching example"}, {"id": "trials3", "button": "No spillover", "title": "Precision matters when exposure is absent", "caption": "In the simulations, the original site strategies had lower root mean square error here.", "narration": "Let's turn to the actual study. It used the locations of fifty seven archived survey sites in Uganda and simulated trial outcomes. The target was a treatment contrast at zero exposure from the other arm. With contamination switched off, assigning individual sites did better on the combined measure of bias and variability.", "chapter": "What changes the winner?", "chapter_start": true, "pause_after": 1.3, "action": "click #case3", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "trials4", "button": "Moderate", "title": "The ordering changes at c = 0.35", "caption": "Whole clusters beat the original site strategies on bias and root mean square error.", "narration": "Turn up contamination to the moderate setting. Grouping sites now wins on both bias and overall estimation error against the original site designs. That change in ordering is the interesting part. An allocation that looks wasteful under one model of how benefits travel can become attractive under another.", "chapter": "What changes the winner?", "chapter_start": false, "pause_after": 1.3, "action": "click #case4", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "trials5", "button": "Crossovers", "title": "Where do the error curves meet?", "caption": "Original comparisons with fair arm labels and corrected outcome counts. Interpolated range 0.10 to 0.26.", "narration": "A crossover is where the estimated errors of two strategies match. In the comparison with fair arm labels and paired measurements counted once, the crossings ranged from about a tenth to just over a quarter. These are interpolations between simulation settings. There's no universal rule that says every trial should switch designs at one particular number.", "chapter": "What changes the winner?", "chapter_start": false, "pause_after": 1.3, "action": "click #case5", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "trials6", "button": "Search", "title": "Can a better site design compete?", "caption": "Post hoc search for balanced assignments with less cross-arm exposure.", "narration": "Here's a tougher challenge. Instead of starting with just the original site assignments, search among balanced layouts for ones that also keep exposure low. You're trying to buy some of the protection of grouping while keeping individual sites as the units. This comparison came after the original analysis, so treat it as exploratory.", "chapter": "A tougher comparison", "chapter_start": true, "pause_after": 1.3, "action": "click #case6", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "trials7", "button": "Compare", "title": "A new range of crossovers", "caption": "Post hoc search crossovers ranged from 0.35 to 0.57. The original range was 0.10 to 0.26.", "narration": "Put the new interval alongside the old one. The crossover has moved to the right, which means site assignment can stay competitive under stronger contamination. This is why it's useful to ask what each method had to beat. Changing the alternative changed the practical answer to the design question.", "chapter": "A tougher comparison", "chapter_start": false, "pause_after": 1.3, "action": "click #case7", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "trials8", "button": "Candidate sets", "title": "How stable was the search?", "caption": "At c = 0.35 under shared risk, the search beat all nine pools in 6 of 8 sets at 10 km and 8 of 8 at 50 km.", "narration": "Try a different collection of candidate assignments. At the moderate setting with shared risk, the search had slightly lower estimated error than all nine cluster pools in six of eight sets at the shorter distance, and all eight at the longer distance. These are comparisons across search sets. They aren't eight independent field trials.", "chapter": "A tougher comparison", "chapter_start": false, "pause_after": 1.3, "action": "click #case8", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "trials9", "button": "False alarms", "title": "What happens when the effect is zero?", "caption": "Nominal 5% test. Observed sharp-null rejections of 9.5% and 13.1% for the search.", "narration": "Now test the analysis when the intervention changes nobody's outcome. A test designed to raise a false alarm about five times in a hundred did so almost twice as often at the shorter distance. At the longer distance it was more than twice as often. The point estimate alone hid that problem.", "chapter": "Check the inference", "chapter_start": true, "pause_after": 1.3, "action": "click #case9", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "trials10", "button": "Coverage", "title": "Do the intervals keep their promise?", "caption": "At moderate contamination the nominal 95% intervals covered in 75.7% and 71.7% of simulations.", "narration": "Try the other check. How often do the intervals actually cover the target when contamination is moderate? The answer here is roughly three quarters of the time, well short of the advertised ninety five percent. Lower average error doesn't automatically give the uncertainty statements that we'd want to report alongside an estimate.", "chapter": "Check the inference", "chapter_start": false, "pause_after": 1.3, "action": "click #case10", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "trials11", "button": "Decide", "title": "Choose an allocation and an analysis together", "caption": "Simulation evidence for the stated target. The study did not assign treatments at these sites.", "narration": "Before picking a design, write down the effect you want to estimate, the way exposure could spread, and the test you plan to use. Ask which comparison changes the winner and whether the intervals still work. If you can explain why the last two checks matter, you've got the central lesson from this study.", "chapter": "Check the inference", "chapter_start": false, "pause_after": 1.3, "action": "click #case11", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Interpretation"}],answer="Search changes which assignments can occur. The ordinary test may use the wrong reference distribution. Here the rejection rate exceeded its nominal level.",key=1;
-function draw(i){
- const c='var(--accent)',w='#f6f7fc',p='#ffcc84',t='#b7cae0',dim='#405570';
- let out='';
- const text=(x,y,s,z=27,fill=w,anchor='middle')=>out+='<text x="'+x+'" y="'+y+'" font-size="'+z+'" fill="'+fill+'" text-anchor="'+anchor+'">'+s+'</text>';
- const line=(a,b,x,y,color=dim,q=3)=>out+='<path d="M'+a+' '+b+'L'+x+' '+y+'" stroke="'+color+'" stroke-width="'+q+'"/>';
- const rect=(x,y,width,height,col)=>out+='<rect x="'+x+'" y="'+y+'" width="'+width+'" height="'+height+'" fill="'+col+'"/>';
- const circ=(x,y,r,fill)=>out+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'"/>';
- function stack(head,labels){text(410,45,head,29,c);labels.forEach((v,n)=>{let y=106+n*75;line(50,y+20,770,y+20);text(55,y,v[0],26,t,'start');text(765,y,v[1],30,w,'end')})}
- function bars(head,items,max,suffix=''){text(410,45,head,29,t);items.forEach(([lab,num,show],k)=>{let y=104+k*81;text(35,y,lab,25,w,'start');rect(285,y-20,370,20,dim);rect(285,y-20,370*num/max,20,k?c:w);text(785,y,show??num+suffix,28,w,'end')})}
- if(id==='trials'){
- if(i<=2){let a=[...['ABBAAB','ABBAAB','AAABBB'][i]],n=0;text(410,43,'Six sites in a line',27,t);a.forEach((v,j)=>{let x=85+j*130;if(j){let cross=v!=a[j-1];n+=cross;line(x-95,145,x-35,145,i&&cross?p:dim,i&&cross?10:5)}circ(x,145,36,v=='A'?c:w);text(x,156,v,31,'#102238')});text(410,258,i?n+' of 5 links cross arms':'How many links cross arms?',33,i?p:w)}
- else if(i==3||i==4)stack('Lower overall estimation error',[['Contamination',i==3?'0':'0.35'],['Preferred design',i==3?'Original sites':'Whole clusters'],['Target exposure','Zero across arms']])
- else if([5,7].includes(i)){text(410,40,'Crossover range in contamination strength',28,t);for(let j=0;j<=(i===7?1:0);j++){let [a,b]=[[.10,.26],[.35,.57]][j],y=106+j*82;text(34,y+8,j?'Search':'Original',26,w,'start');line(190,y,730,y);line(190+a*900,y,190+b*900,y,c,12);[a,b].forEach(k=>text(190+k*900,y-18,k.toFixed(2),24))}for(let j=0;j<=6;j++)text(190+j*90,265,(j/10).toFixed(1),24,t)}
- else if(i==6)stack('Search among site assignments',[['1','Balance the arms'],['2','Limit exposure'],['3','Check performance']])
- else if(i===8)bars('Candidate sets with lower estimated error',[['10 km',6,'6 of 8'],['50 km',8,'8 of 8']],8)
- else if(i==9||i==10)bars(i==9?'Sharp-null rejection':'Interval coverage',[['Nominal',i==9?5:95],['10 km',i==9?9.5:75.7],['50 km',i==9?13.1:71.7]],i==9?15:100,'%')
- else stack('Three design questions',[['Target','Which effect?'],['Allocation','Where can benefits travel?'],['Inference','Does coverage hold?']])
- }
- if(id==='floor'){
- if(i<3){text(410,40,['Original tiles','Outline only','Mark only'][i],27,t);for(let j=0;j<4;j++){let x=119+j*194;if(i!=2){if(j<2)circ(x,145,62,dim);else rect(x-59,86,118,118,dim)}if(i!=1){line(x-25,145,x+25,145,w,9);if(j%2)line(x,120,x,170,w,9)}text(x,260,'Class '+(1+j%2),26,c)}}
- else if(i<10){if(i===3)stack('Original comparison',[['Observed count','7 of 81'],['Limit used','One-sided lower'],['Benchmark','4.13%']]);else{let n=i==4?30:150,m=[1,1,6,15,30,1][i-4],u=i===9?4.14:100*(1-Math.pow(.05/m,1/n));let scale=610/10;text(410,40,'One-sided 95% bounds',27,t);text(80,94,i===9?'2 / 150, original pair':('0 / '+n+'     ·     '+m+(m==1?' comparison':' comparisons')),26,w,'start');line(80,157,690,157,dim,6);line(80,157,80+scale*u,157,c,12);line(80+scale*4.13,127,80+scale*4.13,200,w);text(80+scale*4.13,232,'Benchmark 4.13%',25);text(410,282,'Upper limit   '+u.toFixed(2)+'%',29,c)}}
- else if(i===10)stack('Overlapping test sets',[['Resampled splits','10'],['Independent sets of 150','Cannot assume 10'],['Target yield','80%']])
- else stack('Before calling it a limit',[['Input','What was observable?'],['Representation','Which clues survived?'],['Selection','How many comparisons?']])
- }
- if(id==='arrows'){
- if(i<6){let r=[1,1,1,-1,.5,0][i],a=5+3*r,b=5-3*r;for(let j=0;j<2;j++){let x=132+285*j;for(let k=0;k<2;k++){let y=115+k*70,v=j?3:(k?b:a),s=k?-1:1,start=x+(k?216:53),end=x+(k?53:216);line(start,y,end,y,c,v*1.6);line(end,y,end-16*s,y-12,c,5);line(end,y,end-16*s,y+12,c,5);text(x+135,y+(k?39:-19),v,28)}};[2,8,4].forEach((v,j)=>{let x=125+285*j;circ(x,150,48,i===1&&j===1?p:w);text(x,160,v,31,'#102238');let z=[a-b,b-a,0][j];text(x,270,i<2?'Load '+v:'Net '+(z>0?'+':'')+z,28,c)});text(410,39,'Directed weights add up to '+(a+b+6),26,t)}
- else if(i==6)stack('From time series to a ranking',[['Observe','Changes over time'],['Fit','Predictive dynamics'],['Rank','Net transmission']])
- else if(i==7)stack('Simulated responses',[['Reaction','Current damage'],['Anticipation','Estimated transmitter'],['Comparison','Modeled performance']])
- else if(i==8)stack('Symmetry test',[['1','Average opposite entries'],['2','Move toward that matrix'],['3','Recompute both policies']])
- else if(i==9)bars('Five outside predictions',[['Confirmed',2],['Refined',1],['Falsified',2]],5)
- else if(i==10)bars('Different questions',[['Origins found',5,'5 of 7'],['Confirmed',2,'2 of 5']],7)
- else stack('Would your choice change?',[['Burden','Who needs relief?'],['Direction','Who exports the shock?'],['Control','Balance the arrows']])
- }
- if(id==='lenses'){
- if(i<5){let nodes=[[130,70],[65,210],[245,209],[563,70],[510,210],[735,210]],a=i==4?.90:.8,b=i==4?.85:.2;for(let j=0;j<3;j++)for(let k=j+1;k<6;k++)if(i!=1||k<3)line(...nodes[j],...nodes[k],k<3?c:t,10*(k<3?a:b));nodes.forEach(([x,y],k)=>{circ(x,y,23,k<3?c:w);text(x,y+8,k+1,23,'#112238')});text(410,283,['Which pairs count?','3 pairs inside the group','3 inside   /   9 across'][i]??(a.toFixed(2)+' − '+b.toFixed(2)+' = '+(a-b).toFixed(2)),30)}
- else if(i==5)stack('A size-matched comparison',[['Observed','Within minus across'],['Reference','2,000 random groups'],['Standardize','Center and scale']])
- else if(i===6)stack('Four independent scoring passes',[['Properties','Structure and expression'],['Relationships','Interaction'],['Annotations','Biological process']])
- else if(i===7)stack('Patterns in the study',[['Cell types','Often expression'],['Molecular families','Structure'],['Functional groups','Interaction']])
- else if(i===8)stack('Exceptions in the nervous system',[['Spinal motor','Interaction'],['Cerebellar','Below pattern cutoff'],['Pattern cutoff','z ≥ 4']])
- else if(i==9)stack('Cluster by score profile',[['Given','Gene groups'],['Hidden','Class names'],['Compare','Clusters with classes']])
- else if(i==10)bars('Adjusted Rand index',[['Nervous system',.25],['Immune system',.55],['Perfect agreement',1]],1)
- else bars('Separation in the teaching example',[['Distinct',.60,'0.60'],['Crowded',.05,'0.05']],1)
- }
- if(id==='signal'){
- if(i===0)stack('One prediction, several explanations',[['Faces','What is visible?'],['Movement','What changes?'],['Emotion','Which cues matter?']])
- else if(i<3)stack('Two requirements',[['Reference','Object model'],['Increment','Does affect add anything?'],['Agreement','Does it generalize?']])
- else if(i===3||i===4)bars('Extra explained variation   ΔR²',[['Left amygdala',.0009],...(i===4?[['Fusiform',.0105]]:[])],.011)
- else if(i===5)stack('Within a region',[['Model 1','Contribution per viewer'],['Model 2','Contribution per viewer'],['Compare','Correlation across people']])
- else if(i<=9){let d=[['Fusiform',.79,.39,.97],['Left',-.28,-.74,.10],['Right',0,-.63,.59]];text(410,35,'Correlation and 95% bootstrap interval',27,t);line(464,55,464,245);d.forEach(([n,v,a,b],j)=>{let y=85+65*j,col=i===j+6||i===9?c:t;text(20,y+8,n,25,col,'start');line(464+a*250,y,464+b*250,y,col,5);circ(464+v*250,y,10,col);text(775,y+8,v.toFixed(2),22,col)});[-1,0,1].forEach(v=>text(464+v*250,282,v,25))}
- else if(i===10)stack('Keep the studies distinct',[['Movie','Prediction across viewers'],['Faces and neurons','Response similarity'],['Sound','Audio contributions']])
- else stack('Explain the result',[['First model','Small improvement'],['Second check','Uncertain convergence'],['Inference','Specificity remains open']])
- }
- if(id==='frozen'){let gap=[.12,.10,.08][i],left=gap-.10;bars('Score gap before and after correction',[['Starting gap',gap,gap.toFixed(2)],['Maximal shift',.10,'0.10']],.12);text(410,260,'Remaining gap   '+left.toFixed(2),31,c)}
- if(id==='contact'){let a=[0,1,2][i];text(410,44,'Intervals under translation',28,t);[1,1+a].forEach((v,j)=>{text(45,120+j*80,j?'Alternate':'Reference',26,w,'start');line(185,112+j*80,715,112+j*80);line(185+v*70,112+j*80,185+(v+4)*70,112+j*80,j?c:w,12)});text(410,276,'Both lifetimes = 4     /     shift = '+a,28)}
- document.querySelector('svg').innerHTML=out
-}
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>When spillover changes the result of a randomized trial</title><style>
+  :root {
+    --navy: #1f2a44;
+    --navy-dark: #151e33;
+    --teal: #2b6e6a;
+    --teal-bg: #eef7f6;
+    --gold: #9a7b2b;
+    --gold-light: #e2c574;
+    --gold-bg: #fbf5e9;
+    --gold-border: #e7d4a5;
+    --slate: #54607a;
+    --bg: #f4f6fa;
+    --card: #ffffff;
+    --border: #d5dde8;
+    --good: #1d6b3c;
+    --good-bg: #eaf6ee;
+    --bad: #b42318;
+    --bad-bg: #fdeeed;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--navy);
+    line-height: 1.58;
+  }
+  header {
+    background: var(--navy);
+    color: #ffffff;
+    padding: 1.05rem 1.75rem 0.9rem;
+    border-bottom: 3px solid var(--gold);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+  .head-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .brand-kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    font-weight: 700;
+  }
+  header h1 {
+    margin: 0.15rem 0 0;
+    font-size: 1.24rem;
+    letter-spacing: -0.01em;
+  }
+  .hash-pill {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.74rem;
+    background: rgba(255, 255, 255, 0.10);
+    color: #dce3ee;
+    padding: 0.32rem 0.65rem;
+    border-radius: 6px;
+  }
+  .tabs {
+    max-width: 1180px;
+    margin: 0.8rem auto 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    padding: 0;
+    background: transparent;
+    border-bottom: none;
+  }
+  .tab-btn {
+    appearance: none;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    background: rgba(255, 255, 255, 0.11);
+    color: #e5ebf5;
+    font-weight: 600;
+    font-size: 0.86rem;
+    padding: 0.48rem 0.9rem;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .tab-btn:hover:not([aria-selected="true"]) { background: rgba(255, 255, 255, 0.20); }
+  .tab-btn[aria-selected="true"] {
+    background: var(--teal);
+    color: #ffffff;
+    border-color: var(--teal);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 0.85rem;
+    margin-bottom: 1.05rem;
+  }
+  .kpi-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--navy);
+    border-radius: 8px;
+    padding: 0.85rem 1rem;
+  }
+  .kpi-card.teal { border-top-color: var(--teal); }
+  .kpi-card.gold { border-top-color: var(--gold); }
+  .kpi-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--slate);
+  }
+  .kpi-val {
+    font-size: 1.65rem;
+    font-weight: 800;
+    margin: 0.2rem 0 0.1rem;
+    color: var(--navy);
+  }
+  .kpi-sub {
+    font-size: 0.8rem;
+    color: var(--slate);
+  }
+  main {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 1.35rem 1.75rem 3rem;
+  }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 1.2rem;
+    align-items: start;
+  }
+  @media (max-width: 900px) {
+    .grid-2 { grid-template-columns: 1fr; }
+  }
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  }
+  .panel h2 {
+    margin: 0 0 0.65rem;
+    font-size: 1.16rem;
+    color: var(--navy);
+  }
+  .panel h3 {
+    margin: 0.65rem 0 0.4rem;
+    font-size: 1.02rem;
+    color: var(--navy);
+  }
+  .control-row {
+    margin-bottom: 0.85rem;
+  }
+  .control-row label {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    font-size: 0.88rem;
+    margin-bottom: 0.25rem;
+    color: #1e293b;
+  }
+  input[type="range"] {
+    width: 100%;
+    accent-color: var(--navy);
+  }
+  select, input[type="search"], textarea {
+    width: 100%;
+    padding: 0.48rem 0.65rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 0.92rem;
+    font-family: inherit;
+    background: #ffffff;
+    color: #0f172a;
+  }
+  .preset-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.55rem 0 0.95rem;
+  }
+  .preset-btn, .action-btn {
+    appearance: none;
+    border: 1px solid #bfd0e2;
+    background: #f3f7fb;
+    color: var(--navy);
+    padding: 0.38rem 0.7rem;
+    border-radius: 5px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .preset-btn:hover, .action-btn:hover { background: #e3edf7; }
+  .action-btn.primary {
+    background: var(--navy);
+    color: #ffffff;
+    border-color: var(--navy);
+  }
+  .metric-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+    gap: 0.65rem;
+    margin: 0.75rem 0;
+  }
+  .metric-box {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.6rem 0.75rem;
+    background: #fafcfe;
+  }
+  .metric-box .m-label {
+    font-size: 0.79rem;
+    color: var(--slate);
+    letter-spacing: 0.01em;
+    font-weight: 600;
+  }
+  .metric-box .m-val {
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin-top: 0.15rem;
+    font-variant-numeric: tabular-nums;
+  }
 
-const el=s=>document.getElementById(s);let at=0;
-function show(k){at=(k+rows.length)%rows.length;const r=rows[at];rows.forEach((v,j)=>el('case'+j).setAttribute('aria-pressed',j===at));el('headline').textContent=r.title;el('scope').textContent=r.kind+'   /   '+r.chapter;el('read').textContent=r.caption;el('counter').textContent=(at+1)+' of '+rows.length;el('explain').textContent=r.narration;draw(at);if(innerWidth<901)el('choices').scrollLeft=el('case'+at).offsetLeft-el('choices').offsetLeft}
-rows.forEach((v,j)=>el('case'+j).onclick=()=>show(j));el('prev').onclick=()=>show(at-1);el('next').onclick=()=>show(at+1);[0,1].forEach(j=>el('pick'+j).onclick=()=>el('result').textContent=(j===key?'Correct. ':'Try again. ')+answer);show(0);</script></body></html>
+ body{font-size:17px} .panel h2{font-size:21px} .tab-btn,.preset-btn{font-size:16px}.preset-btn[aria-pressed=true]{background:var(--navy);color:white} #copy{margin:.6rem 0 1.25rem}
+ #regimeNote{background:var(--teal-bg);padding:12px 15px;border-left:4px solid var(--teal);font-weight:550}
+ .metric-box .m-label{font-size:15px}.metric-box .m-val{font-size:21px}.metric-grid{grid-template-columns:1fr 1fr}
+ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px}
+ td,th{text-align:right;padding:6px 2px;border-bottom:1px solid var(--border)}th:first-child{text-align:left}
+ #headline{color:#205d57;font-weight:650;font-size:19px}#headline strong{font-size:23px;color:var(--navy);padding-right:8px}
+ #art svg{display:block;width:96%;margin:8px auto 10px}#src{color:var(--slate);font-size:14px;margin:16px 0 0}
+ a{color:#1c4c77}footer{margin:140px auto 36px;max-width:1140px;padding:20px}
+ @media(max-width:900px){header{position:static;padding:14px}main{padding:12px}.panel{padding:14px}.metric-grid{grid-template-columns:1fr}.grid-2>*{min-width:0}td,th{font-size:13px}}
+ </style><header><div class="head-inner"><div><div class="brand-kicker">Trial design  ·  Spatial spillover  ·  Patrick Iben</div><h1>When spillover changes the result of a randomized trial</h1></div><nav aria-label="Study resources" style="display:flex;gap:.55rem 1rem;flex-wrap:wrap;font-size:1rem"><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="transcript.html">Watch</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="summary.pdf">One page</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="slides.pdf">Slides</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="route.html">Sources</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="practice.html">Practice</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="../index.html">All studies</a></nav></div>
+ <div class="tabs" role="tablist" aria-label="Experiments"><button class="tab-btn" role="tab" id="t0">1. Mixing experiment</button><button class="tab-btn" role="tab" id="t1">2. Six clinics</button><button class="tab-btn" role="tab" id="t2">3. Survey sites</button><button class="tab-btn" role="tab" id="t3">4. Site search</button><button class="tab-btn" role="tab" id="t4">5. Test calibration</button></div></header>
+ <main><div class="grid-2"><section class="panel"><h2 id="title"></h2><p id="copy"></p><div id="controls"><div class="control-row"><label for="cSlider">Mixing strength  c <span id="cVal"></span></label><input id="cSlider" type="range" min="0" max="1" step="any" value=".35"><input id="rhoSlider" type="hidden" value="1"><span hidden id="rhoVal"></span></div></div>
+ <div class="preset-bar" id="picker"></div><div class="metric-grid" id="numbers"></div><div id="regimeNote" role="status"></div><p id="src"></p></section>
+ <section class="panel"><h2 id="rs"></h2><div id="headline"></div><div id="art"></div><table id="rows"></table></section></div></main>
+ <footer>The slider uses Equation (3) at a fixed exposure ratio of 1. The other tabs use a six-site illustration and reported simulations on 57 archived locations. <a href="https://github.com/patrickiben/crt-design-demo">Study and code</a> · <a href="https://patrickiben.github.io/crt-design-demo/">Design engine</a> · <a href="https://github.com/patrickiben/crt-design-demo/tree/main/education">Guide and supplements</a></footer><script>const N=57,lat=[-0.0413, -0.04463, -0.07065, -0.14604, -0.15057, -0.16578, -0.17634, -0.2833, -0.33807, -0.75086, 0.00128, 0.00576, 0.03039, 0.05809, 0.09282, 0.10955, 0.13539, 0.14092, 0.1432, 0.17887, 0.17908, 0.31024, 0.31106, 0.333, 0.41518, 0.42778, 0.43551, 0.44256, 0.5644, 0.651, 0.69742, 0.76961, 0.7758, 0.78134, 0.79117, 0.96832, 1.00962, 1.01061, 1.04806, 1.1059, 1.11613, 1.15833, 1.30949, 1.73047, 1.73483, 1.7586, 1.8195, 1.835, 1.83872, 1.8417, 1.851, 1.9, 1.90007, 1.92406, 1.968, 1.984, 2.05549],lon=[32.23084, 33.61676, 32.18673, 33.8709, 33.71632, 33.91528, 33.94035, 30.6, 32.37603, 29.701, 33.65782, 32.20431, 33.64631, 33.60687, 33.86567, 33.6031, 33.80256, 33.55024, 33.82052, 33.69974, 33.76696, 33.49415, 33.4924, 33.616, 33.26598, 33.26641, 33.25517, 33.22564, 33.32982, 33.683, 34.00395, 34.02614, 34.0147, 33.2328, 33.15033, 33.22781, 33.55158, 33.53557, 33.7987, 33.93633, 33.55673, 33.77128, 33.27754, 31.31005, 31.44758, 31.4206, 31.32818, 31.382, 31.379, 31.3788, 33.333, 31.404, 31.4125, 33.50432, 32.484, 32.533, 32.41189];
+function updateSim() {
+  const c = parseFloat(document.getElementById('cSlider').value);
+  const rho = parseFloat(document.getElementById('rhoSlider').value);
+  const s = 1 - Math.exp(-rho);
+  const cs = c * s;
+  const mult = 1 - 2 * cs;
+  const eff = Math.log(0.5) * mult;
+  document.getElementById('cVal').textContent = c.toFixed(2);
+  document.getElementById('rhoVal').textContent = rho.toFixed(2);
+  document.getElementById('sOut').textContent = s.toFixed(3);
+  document.getElementById('csOut').textContent = cs.toFixed(3);
+  document.getElementById('multOut').textContent = mult.toFixed(3);
+  document.getElementById('effOut').textContent = eff.toFixed(3);
+  const note = document.getElementById('regimeNote');
+  if (mult < 0) note.innerHTML = '<span class="warn">CONTRAST REVERSED (c*s_i &gt; 0.5)</span>';
+  else if (c === 0) note.textContent = 'No contamination (exact target)';
+  else note.textContent = 'Attenuated toward zero';
+}
+const $=s=>document.querySelector(s)
+const blue='#1f3552',green='#226861',gold='#a5650a', grey='#556780'
+const txt=(x,y,t,a='start',col=blue,size=17)=>'<text x="'+x+'" y="'+y+'" fill="'+col+'" font-size="'+size+'" text-anchor="'+a+'" font-weight="600">'+t+'</text>'
+const line=(x,y,u,v,k='#cfdae6',w=2,d='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+k+'" stroke-width="'+w+'" stroke-dasharray="'+d+'"/>'
+const dot=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="white" stroke-width="2"/>'
+const mp=()=>{let a=0.5/(1-Math.exp(-1));return a}
+function picture(g,h=220){$('#art').innerHTML='<svg viewBox="0 0 500 '+h+'" aria-hidden="true">'+g+'</svg>'}
+function table(rows){$('#rows').innerHTML=rows.map((r,i)=>'<tr id="row'+i+'">'+r.map((z,j)=>i&&j?'<td>'+z+'</td>':'<th scope="'+(i?'row':'col')+'">'+z+'</th>').join('')+'</tr>').join('')}
+function show(k){return n=>$('#'+k).innerHTML=n}
+function setup(heading,body,actions,labels,right,ref){
+ show('title')(heading);show('copy')(body);show('rs')(right);show('src')(ref)
+ show('picker')(actions.map(([k,t])=>'<button type="button" class="preset-btn" id="'+k+'">'+t+'</button>').join(''))
+ show('numbers')(labels.map(([id,t],i)=>'<div class="metric-box" id="box'+i+'"><div class="m-label">'+t+'</div><div class="m-val" id="'+id+'"></div></div>').join(''))
+ $('#controls').hidden=true
+}
+function pick(id){document.querySelectorAll('.preset-btn').forEach(b=>b.setAttribute('aria-pressed',b.id===id))}
+function intro(){
+ setup('When the contrast changes sign','Compare one site under opposite assignments. Keep its exposure fixed and increase the mixing strength. The unmixed treatment halves the odds of the outcome.',[['none','No mixing'],['moderate','Moderate'],['threshold','Find zero'],['strong','Stronger']],[['sOut','Saturated exposure  s'],['csOut','Mixing weight  c × s'],['multOut','Remaining fraction  1 − 2cs'],['base','Unmixed log odds ratio']],'Site contrast on the log odds scale','Equation (3)  ·  Complementary assignments  ·  Illustrative site')
+ $('#controls').hidden=false;show('base')('−0.693')
+ $('#none').onclick=()=>set(0);$('#moderate').onclick=()=>set(.35);$('#threshold').onclick=()=>set(mp());$('#strong').onclick=()=>set(.95)
+ set(.35)
+}
+function set(c){$('#cSlider').value=c;update()}
+function update(){show("headline")('<strong id="effOut"></strong>');
+ updateSim()
+ const c=+$('#cSlider').value, s=1-Math.exp(-1), val=Math.log(.5)*(1-2*s*c), x=57+416*c, y=v=>68-202*v
+ let zero=Math.abs(val)<1e-9
+ pick(zero?'threshold':c===0?'none':c===.35?'moderate':c===.95?'strong':'')
+ show('cVal')(c.toFixed(4))
+ let g=''
+ for(let j of [0.2,0,-.3,-.6])g+=line(57,y(j),473,y(j),j?'#dce3ea':grey,j?1:2)+txt(46,y(j)+6,j.toFixed(1),'end',grey,15)
+ g+=line(57,y(Math.log(.5)),473,y(Math.log(.5)*(1-2*s)),green,4)+line(57+416*mp(),17,57+416*mp(),213,gold,1.7,'4 4')
+ for(let j=0;j<=4;j++)g+=txt(57+104*j,237,(j/4).toFixed(2),'middle',grey,14)
+ g+=txt(265,266,'Mixing strength  c','middle',blue,16)+dot(x,y(val),9,gold)
+ picture(g,275)
+ show('headline')('<strong id="effOut">'+(zero?'0.000':val.toFixed(3))+'</strong>  '+(zero?'No contrast':val<0?'Lower odds':'Higher odds'))
+ table([['Position','Weight','Sign'],['Before crossing','Below ½','Negative'],['At crossing','½','Zero'],['Beyond crossing','Above ½','Positive']])
+ show('regimeNote')(zero?'At equal weights, the two assignments give the same contrast of zero.':val>0?'The sign has reversed. The unmixed treatment effect is unchanged.':c?'The contrast shrinks as the two groups become more alike.':'All of the unmixed contrast remains.')
+}
+function road(){
+ setup('Six clinics along one road','Each letter gives a clinic’s assignment. Gold links connect opposite arms. Start with three clinics in each arm and keep that balance as you change the layout.',[['mixed','Mixed'],['group','Group neighbors'],['flip','Swap every label']],[['countA','Clinics in arm A'],['countB','Clinics in arm B'],['cross','Links across arms'],['same','Links within arms']],'Which neighbors cross the boundary?','Six-site teaching example  ·  Online Resource 1, §5  ·  S04')
+ let order='ABBAAB'
+ function layout(id){
+  pick(id);let n=0,g=''
+  for(let i=0;i<5;i++){let b=order[i]!=order[i+1];n+=b;g+=line(40+84*i,100,124+84*i,100,b?gold:'#b9c9d9',b?7:4);if(b)g+=txt(82+84*i,67,'×','middle',gold,23)}
+  for(let i=0;i<6;i++)g+=dot(40+84*i,100,25,order[i]=='A'?blue:green)+txt(40+84*i,107,order[i],'middle','white',21)+txt(40+84*i,151,i+1,'middle',grey,15)
+  picture(g,185)
+  show('countA')('3');show('countB')('3');show('cross')(n+' of 5');show('same')((5-n)+' of 5')
+  show('headline')(n===1?'One link crosses between arms':'Three links cross between arms')
+  show('regimeNote')(id==='flip'?'The labels reverse. The same links still cross between arms.':n===3?'Equal arm sizes still allow three crossings.':'Assigning two blocks together leaves fewer independent choices.')
+  table([['Layout','Order','Crossings'],['Mixed','A B B A A B','3'],['Grouped','A A A B B B','1'],['Current',order.split('').join(' '),n]])
+ }
+ $('#mixed').onclick=()=>{order='ABBAAB';layout('mixed')};$('#group').onclick=()=>{order='AAABBB';layout('group')};$('#flip').onclick=()=>{order=[...order].map(x=>x=='A'?'B':'A').join('');layout('flip')}
+ layout('mixed')
+}
+function field(){
+ setup('57 survey locations in Uganda','The locations come from archived surveys. The trial assignments and outcomes were simulated. The target is the mean within-site log odds ratio without cross-arm exposure.',[['zero','No mixing'],['mid','Moderate mixing'],['range','Crossovers']],[['ct','Mixing strength  c'],['win','Lower root mean square error'],['site','Mean exposure · random sites'],['cluster','Mean exposure · whole clusters']],'Archived survey geography','Direct simulations  ·  E38 to E43 and E47  ·  54 comparisons')
+ const lo=Math.min(...lat),le=Math.min(...lon),scale=Math.min(390/(Math.max(...lon)-le),195/(Math.max(...lat)-lo))
+ let g=txt(456,43,'N ↑','end',blue)+txt(28,242,'57 archived survey locations','start',grey,14)
+ for(let j=0;j<N;j++)g+=dot(65+(lon[j]-le)*scale,215-(lat[j]-lo)*scale,5.6,green)
+ let chart=''
+ function draw(id){
+ pick(id);let r=id==='range',m=id==='mid'
+ show('ct')(r?'0.102 to 0.257':m?'0.35':'0');show('win')(r?'Ordering changes':m?'Whole clusters':'Sites');show('site')('0.570');show('cluster')('0.185 to 0.222')
+ show('rs')(r?'Where the error rankings switch':'Archived survey geography')
+ show('regimeNote')(r?'These crossing points interpolate between tested strengths. The design and risk model matter.':m?'At moderate mixing, grouping also reduces contamination bias.':'With no mixing, assigning sites separately preserves precision.')
+ show('headline')(r?'Fair labels, paired samples counted once':m?'Whole clusters lead in 54 of 54':'Sites lead in 54 of 54')
+ if(r)ranges(false);else{picture(g,253);table([['Original comparison','Count'],['Site designs','2'],['Cluster pools','9'],['Risk structures','3']])}
+ }
+ for(let id of ['zero','mid','range'])$('#'+id).onclick=()=>draw(id);draw('zero')
+}
+function ranges(added){
+ let g='',rows=[['Risk model','Original sites',...(added?['Searched sites']:[])]]
+ for(let [j,[name,a,b,c,d]] of [['Independent',.102,.162,.354,.502],['10 km',.148,.207,.371,.531],['50 km',.179,.257,.418,.568]].entries()){
+  const X=v=>126+v*560,y=30+j*69
+  g+=txt(2,y+7,name,'start',grey,16)+line(126,y,462,y)+line(X(a),y,X(b),y,green,12)
+  if(added)g+=line(X(c),y+15,X(d),y+15,gold,12)
+  rows.push([name,a.toFixed(3)+' to '+b.toFixed(3),...(added?[c.toFixed(3)+' to '+d.toFixed(3)]:[])])
+ }
+ for(let i=0;i<=6;i++)g+=txt(126+i*56,218,(i/10).toFixed(1),'middle',grey,14)
+ picture(g,227);table(rows)
+}
+function search(){
+ setup('Can sites compete with clusters?','The exploratory search swaps sites within strata to keep assignments balanced and reduce mixing. Compare it with the original site designs on the same geography.',[['swap','Swap sites'],['compare','Compare ranges'],['sets','Candidate sets'],['pairs','Shared risk']],[['q0','Original mean weight'],['q1','After search'],['q2','Pairs always together'],['q3','Co-assignment within 5 km']],'Where do designs trade places?','Post hoc search  ·  Inverse-square exposure  ·  E49 to E53')
+ ;['0.200','0.101','11','95.2%'].forEach((x,j)=>show('q'+j)(x))
+ function draw(id){
+ pick(id)
+ show('rs')('Error crossover ranges')
+ show('headline')(id==='swap'?'Original sites in teal':'Original in teal, search in gold')
+ show('regimeNote')(id==='swap'?'The search cuts the mean mixing weight at c = 0.35.':'Farther right means sites remain competitive at higher mixing strengths.')
+ ranges(id!=='swap')
+ if(id==='sets'||id==='pairs'){
+  let q=id==='sets'
+  show('rs')(q?'Lower error than all nine pools':'How much variance did the test miss?')
+  show('headline')(q?'Candidate sets at c = 0.35':'Latent logit variance ÷ ordinary estimate')
+  show('regimeNote')(q?'These are estimated rankings across candidate sets on one geography.':'Nearby sites often move together. The ordinary test treats too much information as independent.')
+  if(q){let g='';[6,8].forEach((n,j)=>{g+=txt(3,66+j*84,j?'50 km':'10 km');for(let i=0;i<8;i++)g+='<rect x="'+(87+i*51)+'" y="'+(37+j*84)+'" width="41" height="41" fill="'+(i<n?green:'#d9e3ed')+'"/>'});picture(g,210);table([['Shared risk','Sets below all nine'],['10 km','6 of 8'],['50 km','8 of 8']])}
+  else {bars([1.54,2.04],1,2.5,'×');table([['Risk range','Variance ratio'],['10 km','1.54×'],['50 km','2.04×']])}
+ }
+ }
+ for(let id of ['swap','compare','sets','pairs'])$('#'+id).onclick=()=>draw(id);draw('swap')
+}
+function bars(vals,base,top,unit){
+ let g='',x=v=>89+327*v/top
+ vals.forEach((v,j)=>{let y=76+j*91;g+=txt(3,y+5,j?'50 km':'10 km')+line(89,y,x(v),y,j?green:blue,25)+txt(x(v)+9,y+6,v+unit)})
+ g+=line(x(base),32,x(base),203,gold,3,'6 4')+txt(x(base),21,'Reference '+base+unit,'middle',gold,15)
+ picture(g,220)
+}
+function inference(){
+ setup('Does the analysis keep its promise?','Use the searched pool from the original candidate set. The sharp null holds every outcome fixed. Coverage instead uses a nonzero treatment effect at moderate mixing.',[['nulltest','False alarms'],['cover','Coverage'],['exact','Exact test'],['kernel','Change decay']],[['q0','Target'],['q1','Procedure'],['q2','10 km risk range'],['q3','50 km risk range']],'False alarm rate','Simulation only  ·  E52, E53  ·  Online Resource 1')
+ function draw(id){
+ pick(id);let c=id==='cover',k=id==='kernel',e=id==='exact'
+ let vals=c?[75.7,71.7]:[9.5,13.1]
+ ;[k?'Lower error':c?'95%':'5%',k?'RMSE':e?'Exact':'Ordinary',k?'9 of 9 pools':e?'Within 5.0% to 5.1%':vals[0]+'%',k?'Mixed ordering':e?'Within 5.0% to 5.1%':vals[1]+'%'].forEach((x,j)=>show('q'+j)(x))
+ show('rs')(c?'Intervals containing the true effect':k?'Which exposure model did we assume?':e?'Same assignments, different test':'False alarms under the sharp null')
+ show('headline')(c?'Nominal coverage of 95%':k?'Compare at 10 km of shared risk':e?'Exact test across three risk models':'Nominal rejection rate of 5%')
+ show('regimeNote')(k?'At 10 km, all nine pools had lower estimated error under exponential decay. Eight differences excluded zero simultaneously.':e?'This checks the sharp null. The study did not validate effect intervals with this test.':c?'The ordinary intervals miss too often when sites share risk.':'More shared risk can make an ordinary test too optimistic.')
+ if(k){
+ let g=''
+ for(let j=0;j<9;j++)g+='<rect x="'+(37+48*j)+'" y="88" width="39" height="53" fill="'+(j<8?green:'#e2be72')+'"/>'
+ picture(txt(36,52,'Lower estimated error with whole clusters')+g+txt(36,180,'8 supported together, 1 uncertain','start',grey),210)
+ table([['Exponential exposure','Whole clusters'],['Estimated lower RMSE','9 / 9'],['Simultaneous support','8 / 9']])
+ }else if(e){
+ picture(txt(10,46,'Ordinary','start',blue,19)+txt(490,46,'5.1% to 13.1%','end',blue,19)+line(10,75,490,75,'#d4dee7',10)+line(15.333,75,442,75,blue,10)+txt(10,136,'Exact','start',green,19)+txt(490,136,'5.0% to 5.1%','end',green,19)+line(10,164,490,164,'#d4dee7',10)+line(10,164,15.333,164,green,10)+txt(10,198,'5%','start',grey)+txt(490,198,'14%','end',grey),215)
+ table([['Sharp null','Observed range'],['Ordinary test','5.1% to 13.1%'],['Exact test','5.0% to 5.1%']])
+ }else{bars(vals,c?95:5,c?100:16,'%');table([['Shared risk','Observed','Target'],['10 km',vals[0]+'%',c?'95%':'5%'],['50 km',vals[1]+'%',c?'95%':'5%']])}
+ }
+ for(let id of ['nulltest','cover','exact','kernel'])$('#'+id).onclick=()=>draw(id);draw('nulltest')
+}
+function change(j){document.querySelectorAll('.tab-btn').forEach((b,i)=>b.setAttribute('aria-selected',i===j));[intro,road,field,search,inference][j]()}
+document.querySelectorAll('.tab-btn').forEach((b,i)=>b.onclick=()=>change(i))
+$('#cSlider').oninput=update
+change(0)
+</script></html>

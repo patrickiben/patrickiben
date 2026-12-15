@@ -1,304 +1,361 @@
 1
-00:00:05,901 --> 00:00:10,347
-Imagine a model trained to
-recognize emotion in pictures.
+00:00:00,099 --> 00:00:02,651
+Imagine watching the same shot twice.
 
 2
-00:00:10,443 --> 00:00:15,310
-It predicts some of the activity measured
-in a viewer's brain as they watch a movie.
+00:00:02,760 --> 00:00:06,562
+A face turns toward the camera,
+and the expression changes.
 
 3
-00:00:15,406 --> 00:00:18,762
-What did we just learn? It might be
-tempting to answer immediately, but
+00:00:06,646 --> 00:00:10,498
+A model that predicts your brain
+response could be using the face,
 
 4
-00:00:18,772 --> 00:00:23,069
-think about all the other visual clues the
-model could have picked up along the way.
+00:00:10,606 --> 00:00:12,887
+its motion, or its expression.
 
 5
-00:00:25,037 --> 00:00:28,926
+00:00:12,983 --> 00:00:15,894
+How could we tell which
+explanation is doing the work?
+
+6
+00:00:16,002 --> 00:00:17,924
+Start by keeping the movie fixed.
+
+7
+00:00:18,787 --> 00:00:22,676
 Bring in a second model
 trained to recognize objects.
 
-6
-00:00:29,047 --> 00:00:32,243
+8
+00:00:22,797 --> 00:00:25,993
 Both models have seen a
 lot of visual structure.
 
-7
-00:00:32,351 --> 00:00:36,636
+9
+00:00:26,101 --> 00:00:30,386
 If they make equally good predictions,
 the success of the first model
 
-8
-00:00:36,646 --> 00:00:41,525
+10
+00:00:30,396 --> 00:00:35,275
 alone gives us little reason to single
 out emotion as the explanation.
 
-9
-00:00:41,633 --> 00:00:43,839
+11
+00:00:35,383 --> 00:00:37,589
 We need to measure what that model adds.
 
-10
-00:00:45,861 --> 00:00:47,832
+12
+00:00:38,478 --> 00:00:40,449
 The study asks for two things.
 
-11
-00:00:47,965 --> 00:00:53,463
+13
+00:00:40,582 --> 00:00:46,080
 First, can a model trained on emotion
 improve on the matched visual comparison?
 
-12
-00:00:53,559 --> 00:00:56,359
+14
+00:00:46,176 --> 00:00:48,975
 Second, does the pattern
 hold up when we use a
 
-13
-00:00:56,369 --> 00:00:59,342
+15
+00:00:48,985 --> 00:00:51,959
 different model trained
 to recognize emotion?
 
-14
-00:00:59,450 --> 00:01:00,851
+16
+00:00:52,067 --> 00:00:53,468
 The point of that second check
 
-15
-00:01:00,861 --> 00:01:03,649
+17
+00:00:53,478 --> 00:00:56,266
 is to find out how much depends
 on our choice of model.
 
-16
-00:01:10,913 --> 00:01:12,636
+18
+00:00:57,099 --> 00:00:58,822
 Start with the movie experiment.
 
-17
-00:01:12,720 --> 00:01:16,472
+19
+00:00:58,906 --> 00:01:02,658
 In the left amygdala, the
 first model added a small but
 
-18
-00:01:16,482 --> 00:01:19,777
+20
+00:01:02,668 --> 00:01:05,963
 statistically significant
 amount of explained variation.
 
-19
-00:01:19,886 --> 00:01:21,535
+21
+00:01:06,072 --> 00:01:07,721
 That's a result worth keeping.
 
-20
-00:01:21,631 --> 00:01:25,470
+22
+00:01:07,817 --> 00:01:11,656
 The question now is whether we can
 safely carry the interpretation from
 
-21
-00:01:25,480 --> 00:01:30,248
+23
+00:01:11,666 --> 00:01:16,434
 this particular model over to the broader
 idea it was trained to recognize.
 
-22
-00:01:32,282 --> 00:01:37,050
+24
+00:01:17,299 --> 00:01:22,067
 Place that gain next to the one in a
 visual region called the fusiform cortex.
 
-23
-00:01:37,146 --> 00:01:41,295
+25
+00:01:22,163 --> 00:01:26,312
 Using the same scale for both bars
 makes the difference easy to see.
 
-24
-00:01:41,391 --> 00:01:44,860
+26
+00:01:26,408 --> 00:01:29,876
 The visual region has
 roughly ten times the gain.
 
-25
-00:01:44,968 --> 00:01:47,805
+27
+00:01:29,985 --> 00:01:32,822
 A result can be detectable
 in a statistical test
 
-26
-00:01:47,914 --> 00:01:50,676
+28
+00:01:32,930 --> 00:01:35,693
 and still be small on the
 scale of the comparison.
 
-27
-00:01:52,703 --> 00:01:55,788
+29
+00:01:36,566 --> 00:01:39,019
+Maybe the first comparison was too easy.
+
+30
+00:01:39,115 --> 00:01:42,967
+Replace the object model with
+another general visual model.
+
+31
+00:01:43,076 --> 00:01:46,791
+The small advantage for the scene
+model survives that change.
+
+32
+00:01:46,900 --> 00:01:51,210
+Now keep the original comparison and
+change the emotion model instead.
+
+33
+00:01:51,331 --> 00:01:55,814
+The second model, trained on faces,
+doesn't reproduce the advantage.
+
+34
+00:01:56,653 --> 00:01:59,738
 Now switch to the second
 check. For each person,
 
-28
-00:01:55,921 --> 00:02:00,392
+35
+00:01:59,871 --> 00:02:04,342
 ask how much each of the two emotion
 models contributes beyond the comparison.
 
-29
-00:02:00,488 --> 00:02:03,399
+36
+00:02:04,438 --> 00:02:07,349
 Do the people with a larger
 contribution from one model
 
-30
-00:02:03,409 --> 00:02:06,716
+37
+00:02:07,359 --> 00:02:10,666
 also tend to show a larger
 contribution from the other?
 
-31
-00:02:06,837 --> 00:02:10,454
+38
+00:02:10,787 --> 00:02:14,404
 That's an agreement question, and
 it uses a different statistic.
 
-32
-00:02:17,734 --> 00:02:19,606
+39
+00:02:15,287 --> 00:02:17,158
 Start with the positive control.
 
-33
-00:02:19,702 --> 00:02:24,321
+40
+00:02:17,254 --> 00:02:21,874
 The dot gives the estimated correlation,
 and the line shows its uncertainty.
 
-34
-00:02:24,392 --> 00:02:28,665
+41
+00:02:21,945 --> 00:02:26,218
 In the visual region, that entire
 line falls to the right of zero.
 
-35
-00:02:28,736 --> 00:02:33,158
+42
+00:02:26,289 --> 00:02:30,710
 This tells us that the comparison can
 detect agreement somewhere in these data.
 
-36
-00:02:33,254 --> 00:02:36,314
+43
+00:02:30,806 --> 00:02:33,866
 It doesn't promise the
 same precision everywhere.
 
-37
-00:02:38,349 --> 00:02:40,246
+44
+00:02:34,732 --> 00:02:36,629
 Select the left amygdala.
 
-38
-00:02:40,342 --> 00:02:45,134
+45
+00:02:36,725 --> 00:02:41,517
 The dot has moved to the negative side,
 but the interval reaches across zero.
 
-39
-00:02:45,243 --> 00:02:48,401
+46
+00:02:41,626 --> 00:02:44,785
 If you covered up the line
 and reported only the dot,
 
-40
-00:02:48,597 --> 00:02:52,065
+47
+00:02:44,980 --> 00:02:48,448
 you might tell a story about
 models that reliably disagree.
 
-41
-00:02:52,173 --> 00:02:56,409
+48
+00:02:48,557 --> 00:02:52,792
 The uncertainty here gives us
 good reason to resist that story.
 
-42
-00:02:58,403 --> 00:03:02,144
+49
+00:02:53,653 --> 00:02:57,394
 Try the right side as well.
 The estimate is close to zero,
 
-43
-00:03:02,265 --> 00:03:06,179
+50
+00:02:57,515 --> 00:03:01,429
 and the interval includes a wide
 range of possibilities on both sides.
 
-44
-00:03:06,312 --> 00:03:09,544
+51
+00:03:01,562 --> 00:03:04,794
 Failure to establish
 reliable agreement leaves
 
-45
-00:03:09,554 --> 00:03:12,837
+52
+00:03:04,804 --> 00:03:08,087
 uncertainty about the
 underlying relationship.
 
-46
-00:03:12,945 --> 00:03:17,404
+53
+00:03:08,195 --> 00:03:12,654
 It doesn't mean we measured an exact
 absence of agreement in the population.
 
-47
-00:03:24,680 --> 00:03:26,589
+54
+00:03:13,499 --> 00:03:16,819
+Try hiding the uncertainty
+intervals for a moment.
+
+55
+00:03:16,902 --> 00:03:19,776
+A negative dot on the left
+and a positive one in the
+
+56
+00:03:19,786 --> 00:03:22,908
+visual region look like
+two opposite stories.
+
+57
+00:03:23,029 --> 00:03:26,199
+Bring the lines back. Only
+one of those estimates stays
+
+58
+00:03:26,209 --> 00:03:29,826
+on the same side of zero
+across its entire interval.
+
+59
+00:03:30,666 --> 00:03:32,575
 Put the two checks side by side.
 
-48
-00:03:26,685 --> 00:03:29,782
+60
+00:03:32,671 --> 00:03:35,768
 The small improvement from the
 first model is still there.
 
-49
-00:03:29,890 --> 00:03:33,964
+61
+00:03:35,876 --> 00:03:39,950
 What's missing is the evidence that
 this improvement reflects a signal
 
-50
-00:03:33,974 --> 00:03:37,492
+62
+00:03:39,960 --> 00:03:43,478
 shared reliably across the
 different models of emotion.
 
-51
-00:03:37,600 --> 00:03:39,744
+63
+00:03:43,586 --> 00:03:45,730
 Those statements fit together because they
 
-52
-00:03:39,754 --> 00:03:42,542
+64
+00:03:45,740 --> 00:03:48,528
 answer different questions
 about the same experiment.
 
-53
-00:03:44,549 --> 00:03:48,847
+65
+00:03:49,366 --> 00:03:53,663
 The paper also looks at faces,
 individual neurons, and sound.
 
-54
-00:03:48,930 --> 00:03:53,017
-Each analysis has its own measurement
-and comparison, so we shouldn't turn
+66
+00:03:53,747 --> 00:03:58,044
+Each analysis has its own measurement and
+comparison, so we shouldn't turn this
 
-55
-00:03:53,027 --> 00:03:57,497
-this one correlation into a claim
-about everything the amygdala does.
+67
+00:03:58,054 --> 00:04:02,314
+one correlation into a claim about
+everything the amygdala does.
 
-56
-00:03:57,581 --> 00:04:00,405
+68
+00:04:02,398 --> 00:04:05,222
 Our question here concerns
 the evidence from
 
-57
-00:04:00,415 --> 00:04:03,748
+69
+00:04:05,232 --> 00:04:08,564
 images and the particular
 models the researchers tested.
 
-58
-00:04:05,782 --> 00:04:08,656
-Try explaining this figure
-to a friend without using
+70
+00:04:09,453 --> 00:04:13,045
+There's a useful next experiment
+hiding in that mismatch.
 
-59
-00:04:08,666 --> 00:04:11,602
-the phrase, the brain reads emotion.
+71
+00:04:13,166 --> 00:04:17,031
+The first model learned from scenes.
+The other learned from faces.
 
-60
-00:04:11,711 --> 00:04:14,176
-Start with the model that
-improved prediction,
+72
+00:04:17,139 --> 00:04:19,901
+A second independent model
+trained on scenes could ask
 
-61
-00:04:14,334 --> 00:04:17,926
-name what it beat, and say what
-happened with the independent check.
+73
+00:04:19,911 --> 00:04:22,785
+whether the result survives
+a change of model without
 
-62
-00:04:18,035 --> 00:04:21,763
-Then point to the interval that kept
-you from drawing a stronger conclusion.
+74
+00:04:22,795 --> 00:04:25,545
+also changing the kind of
+image it learned from.
 
-63
-00:04:21,871 --> 00:04:24,585
-That's a much more useful
-account of the evidence.
+75
+00:04:25,654 --> 00:04:28,342
+That's a narrower question
+we can actually test.

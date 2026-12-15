@@ -1,67 +1,319 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gene sets | Patrick Iben</title><style>*{box-sizing:border-box}body{margin:0;background:#0f1e33;color:#f4f7fc;font:19px/1.5 'Avenir Next',Arial,sans-serif;--accent:#bddfff}a{color:var(--accent);text-underline-offset:4px}button,summary,a{cursor:pointer}button{font:inherit;text-align:left;background:transparent;color:inherit;border:0;padding:9px 13px}button:hover,a:hover,summary:hover{color:white;background:#304661}button[aria-pressed=true]{color:#0d1929;background:var(--accent);font-weight:600}:focus-visible{outline:3px solid orange;outline-offset:3px}header,nav,.foot{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between;align-items:center}header{padding:16px 0;border-bottom:1px solid #4e627b}header a{text-decoration:none}main{max-width:1520px;padding:0 4% 5%;margin:auto}h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,4vw,65px);line-height:1.12;letter-spacing:-.035em;font-weight:500;margin:28px 0}h2{font-size:clamp(26px,2.5vw,38px);font-weight:500;line-height:1.18}h3{font-size:21px;color:var(--accent)}.workspace{display:grid;grid-template-columns:minmax(240px,1fr) 3fr;gap:3.5vw;align-items:start}.case{display:flex;align-items:center;min-height:42px;width:100%;padding:6px 15px;font-size:18px;line-height:1.18}.case:nth-child(3n+1){border-top:1px solid #526785}.case span{width:44px;font-variant-numeric:tabular-nums}.case:nth-child(3n+1) span{font-weight:bold}figure{margin:0;min-width:0}svg{width:100%;display:block;max-height:332px;background:#172c47;margin:15px 0}#scope{color:var(--accent);font-size:19px;margin-bottom:7px}#read{font-size:23px;line-height:1.35;min-height:3em;max-width:74ch}.foot{padding-top:12px}section,details{margin-top:30px;padding:22px 0;border-top:1px solid #526785}details p,section p{max-width:75ch;margin:10px 0}#check button,.foot button{border:1px solid #6f869e;margin:6px 0}#check button{display:block}#result{color:var(--accent)}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:#0f1e33;padding:10px}.print{display:none}.catalog{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:36px 0}.catalog a{display:block;text-decoration:none}.catalog img{display:block;width:100%;margin-bottom:12px}.catalog p{margin:6px 0}.catalog h2{font-size:27px}.catalog a:hover h2{text-decoration:underline}@media(max-width:900px){.workspace,.catalog{display:block}.catalog a{margin:26px 0}.case{width:auto;white-space:nowrap;min-height:44px;border:0!important}#choices{display:flex;overflow:auto;margin-bottom:18px;padding:6px}#read{font-size:20px}body{font-size:17px}nav,header{gap:12px}svg{margin:12px 0}h1{margin:20px 0}}@media print{body{background:white;color:black;font-size:13pt;--accent:black}main{display:none}.print{display:block}h1{font-size:28pt}h2{font-size:16pt;margin:1em 0 .3em}p{line-height:1.35}a{color:black;font-size:11pt}.print div{break-inside:avoid}.deck main{display:block}.deck header,.deck .foot,.deck #choices,.deck section,.deck details,.deck .print,.deck h1{display:none}.deck .workspace{display:block}.deck{background:#0f1e33;color:white;--accent:#d6e8ff}.deck figure{padding:45px 65px}.deck svg{max-height:390px}.deck #read{font-size:24px}}</style><body style="--accent:#cabcff"><a class="skip" href="#lesson">Skip to lesson</a><main><header><a href="../index.html">Patrick Iben / Research lessons</a><nav aria-label="Lesson resources"><a href="transcript.html">Reading guide</a><a href="summary.pdf">One page</a><a href="slides.pdf">Slides</a><a href="#check">Practice</a></nav></header>
-<h1>Reading a similarity graph</h1><div class="workspace" id="lesson" tabindex="-1"><div id="choices" role="group" aria-label="Examples"><button class="case" id="case0" aria-pressed="false"><span>01</span>Groups</button><button class="case" id="case1" aria-pressed="false"><span>02</span>Inside</button><button class="case" id="case2" aria-pressed="false"><span>03</span>Outside</button><button class="case" id="case3" aria-pressed="false"><span>04</span>Distinct</button><button class="case" id="case4" aria-pressed="false"><span>05</span>Crowded</button><button class="case" id="case5" aria-pressed="false"><span>06</span>Null sets</button><button class="case" id="case6" aria-pressed="false"><span>07</span>Four views</button><button class="case" id="case7" aria-pressed="false"><span>08</span>Patterns</button><button class="case" id="case8" aria-pressed="false"><span>09</span>Exceptions</button><button class="case" id="case9" aria-pressed="false"><span>10</span>Hide labels</button><button class="case" id="case10" aria-pressed="false"><span>11</span>Agreement</button><button class="case" id="case11" aria-pressed="false"><span>12</span>Try it</button></div>
-<figure aria-live="polite"><div id="scope"></div><h2 id="headline"></h2><svg role="img" aria-labelledby="headline" aria-describedby="read" viewBox="0 0 820 307"></svg><figcaption id="read"></figcaption><div class="foot"><button id="prev">Previous</button><span id="counter"></span><button id="next">Next</button></div></figure></div>
-<details><summary>Explain this example</summary><p id="explain"></p></details>
-<section id="check"><h2>Check your reasoning</h2><p>Why does the view with lower internal similarity win the example?</p><button id="pick0">Its background similarity is much lower.</button><button id="pick1">It has more group members.</button><p id="result" role="status"></p></section>
-<section><h2>Follow the evidence</h2><p>Methods and results in the PeerJ draft. The diagrams use teaching examples or reported summaries. The original analysis is documented separately.</p><nav aria-label="Sources"><a href="https://github.com/patrickiben/consilience-engine/blob/main/manuscript/consilience_PeerJ_draft.pdf">Paper</a> <a href="https://github.com/patrickiben/consilience-engine/tree/main/education">Full companion</a> <a href="https://github.com/patrickiben/consilience-engine/blob/main/education/STUDY_GUIDE.pdf">Study guide</a> <a href="https://github.com/patrickiben/consilience-engine">Repository</a></nav></section></main>
-<article class="print">Patrick Iben / Research lessons<h1>Reading a similarity graph</h1><div><h2>Look at the three internal pairs</h2><p>Three members give three internal pairs. With three outsiders, there are nine cross-group pairs. Subtract the across mean from the inside mean.</p></div><div><h2>High scores everywhere</h2><p>First view, 0.80 − 0.20 = 0.60. Second view, 0.90 − 0.85 = 0.05. A uniformly high background hides group structure.</p></div><div><h2>Which view stood out?</h2><p>In the study, expression often distinguished cell types and structure distinguished molecular families. There were exceptions.</p></div><div><h2>Compare two maps</h2><p>The adjusted Rand index comparing clustering and class labels was 0.25 for the nervous system map and 0.55 for the immune map.</p></div><h2>Practice</h2><p>Why does the view with lower internal similarity win the example?</p><h2>Answer</h2><p>Subtracting the two means gives 0.60 versus 0.05. A high background makes close internal matches less distinctive. The paper goes on to standardize against random groups.</p><h2>Source</h2><a href="https://github.com/patrickiben/consilience-engine/blob/main/manuscript/consilience_PeerJ_draft.pdf">Methods and results in the PeerJ draft</a> &nbsp; <a href="https://github.com/patrickiben/consilience-engine/tree/main/education">Full companion</a> &nbsp; <a href="https://patrickiben.github.io/patrickiben/studies/lenses/">Explore online</a></article><script>const id="lenses",rows=[{"id": "lenses0", "button": "Groups", "title": "Can one measurement recover a group?", "caption": "A synthetic group of three items sits inside a catalogue of six. Lines show pair similarity.", "narration": "Suppose a colleague hands you six items and says three of them belong together. You have several ways to compare those items. One describes their shapes, another records where they appear, and a third says which items interact. How would you decide which measurement best picks out the group?", "chapter": "What is recognition?", "chapter_start": true, "pause_after": 1.3, "action": "click #case0", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Teaching example"}, {"id": "lenses1", "button": "Inside", "title": "Look at the three internal pairs", "caption": "Three members make three unordered pairs. Their mean similarity is 0.80 in this example.", "narration": "Start inside the highlighted group. We have three different pairs, since we count each pair once and never compare an item with itself. Here the average similarity is eight tenths. It sounds impressive, but there's something we can't tell from that number. Maybe everything in the catalogue looks alike.", "chapter": "What is recognition?", "chapter_start": false, "pause_after": 1.3, "action": "click #case1", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Teaching example"}, {"id": "lenses2", "button": "Outside", "title": "Compare with nine crossing pairs", "caption": "The three members each have three outside partners. Subtract the mean across the boundary.", "narration": "Now bring back the rest of the catalogue. Each of the three members has three possible partners outside the group, so we have nine comparisons across the boundary. Take the average of those nine and subtract it from the internal average. The difference measures how much the group stands out against its surroundings.", "chapter": "What is recognition?", "chapter_start": false, "pause_after": 1.3, "action": "click #case2", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Teaching example"}, {"id": "lenses3", "button": "Distinct", "title": "Strong internal similarity, weak background", "caption": "Inside 0.80 and across 0.20. The separation is 0.60.", "narration": "Select the first measurement. Links inside the group are strong, while links across the boundary are much weaker. Subtracting two tenths from eight tenths leaves a separation of six tenths. This is the kind of pattern we'd expect if this measurement were particularly good at recovering the group we started with.", "chapter": "Change the comparison", "chapter_start": true, "pause_after": 1.3, "action": "click #case3", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Teaching example"}, {"id": "lenses4", "button": "Crowded", "title": "High scores everywhere", "caption": "Inside 0.90 and across 0.85. The separation falls to 0.05.", "narration": "Now try a measurement that makes nearly everything look alike. The internal score actually went up, and yet the separation almost vanished. If we'd ranked the measurements using only the first average, we'd have picked the less informative one. This is why the second term in the calculation earns its place.", "chapter": "Change the comparison", "chapter_start": false, "pause_after": 1.3, "action": "click #case4", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Teaching example"}, {"id": "lenses5", "button": "Null sets", "title": "How unusual is that contrast?", "caption": "The study drew 2,000 random groups of the same size for each comparison. Our six items are illustrative.", "narration": "Raw differences can also have different scales across measurements. In the study, the researchers drew two thousand random groups of matching size from the same collection. They could then ask how far the observed separation stood above a typical random result, measured in units of the variation among those random groups.", "chapter": "Change the comparison", "chapter_start": false, "pause_after": 1.3, "action": "click #case5", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "lenses6", "button": "Four views", "title": "What are the four measurements?", "caption": "Domain structure, expression, interaction and biological process are compared separately.", "narration": "The paper applies that idea to groups of genes. The four views describe shared protein domains, expression across cell types, interactions, and annotations about biological processes. Keeping them separate lets us ask a question that gets lost if we blend everything immediately. Which view carries the strongest evidence for a particular grouping?", "chapter": "Read the study", "chapter_start": true, "pause_after": 1.3, "action": "click #case6", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "lenses7", "button": "Patterns", "title": "Which view stood out?", "caption": "Reported tendencies in the curated maps. The winning view varied with the kind of group.", "narration": "Look at the broad pattern in the paper. Expression often picked out cell types, shared structure picked out molecular families, and interactions helped identify functional groups. That's an empirical summary of these curated collections. It doesn't tell us in advance which view will win for every group a reader might bring along.", "chapter": "Read the study", "chapter_start": false, "pause_after": 1.3, "action": "click #case7", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "lenses8", "button": "Exceptions", "title": "Where does the pattern break?", "caption": "In the nervous system map, the spinal motor group favored interaction. The cerebellar group missed the pattern threshold on expression.", "narration": "Open the exceptions before trying to summarize the result. One group of nerve cells favored interaction where a simple rule might have predicted expression. Another had a signal in expression but fell just short of the study's stronger pattern threshold. A result can pass a statistical test and still miss a separate descriptive cutoff.", "chapter": "Read the study", "chapter_start": false, "pause_after": 1.3, "action": "click #case8", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "lenses9", "button": "Hide labels", "title": "Can the score profiles recover the classes?", "caption": "The clustering step hides class labels. The candidate groups themselves are supplied.", "narration": "Here's a second question. If we hide the class labels and group similar score profiles together, do we get the original classes back? Notice exactly what's hidden. The analysis still starts from supplied groups of genes. What's withheld from the clustering step is the description of what kind of group each one is.", "chapter": "Challenge the pattern", "chapter_start": true, "pause_after": 1.3, "action": "click #case9", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "lenses10", "button": "Agreement", "title": "Compare two maps", "caption": "Adjusted Rand index of 0.25 in the nervous system map and 0.55 in the immune map.", "narration": "The adjusted Rand index compares two ways of grouping the same items and accounts for agreement expected by chance. Perfect agreement scores one. The nervous system result is about a quarter, while the immune result is just over half. Both are above chance in the paper, and neither gives perfect recovery.", "chapter": "Challenge the pattern", "chapter_start": false, "pause_after": 1.3, "action": "click #case10", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "lenses11", "button": "Try it", "title": "Which measurement would you defend?", "caption": "Revisit the two synthetic examples. Ranking by the internal mean alone changes the winner.", "narration": "Try making the case for the measurement that won on internal similarity alone. What happens when you restore the background comparison? Now ask how the answer might change if you changed the catalogue of outside items. Those two checks will help you read a separation score without treating it as an intrinsic property of a group.", "chapter": "Challenge the pattern", "chapter_start": false, "pause_after": 1.3, "action": "click #case11", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Interpretation"}],answer="Subtracting the two means gives 0.60 versus 0.05. A high background makes close internal matches less distinctive. The paper goes on to standardize against random groups.",key=0;
-function draw(i){
- const c='var(--accent)',w='#f6f7fc',p='#ffcc84',t='#b7cae0',dim='#405570';
- let out='';
- const text=(x,y,s,z=27,fill=w,anchor='middle')=>out+='<text x="'+x+'" y="'+y+'" font-size="'+z+'" fill="'+fill+'" text-anchor="'+anchor+'">'+s+'</text>';
- const line=(a,b,x,y,color=dim,q=3)=>out+='<path d="M'+a+' '+b+'L'+x+' '+y+'" stroke="'+color+'" stroke-width="'+q+'"/>';
- const rect=(x,y,width,height,col)=>out+='<rect x="'+x+'" y="'+y+'" width="'+width+'" height="'+height+'" fill="'+col+'"/>';
- const circ=(x,y,r,fill)=>out+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'"/>';
- function stack(head,labels){text(410,45,head,29,c);labels.forEach((v,n)=>{let y=106+n*75;line(50,y+20,770,y+20);text(55,y,v[0],26,t,'start');text(765,y,v[1],30,w,'end')})}
- function bars(head,items,max,suffix=''){text(410,45,head,29,t);items.forEach(([lab,num,show],k)=>{let y=104+k*81;text(35,y,lab,25,w,'start');rect(285,y-20,370,20,dim);rect(285,y-20,370*num/max,20,k?c:w);text(785,y,show??num+suffix,28,w,'end')})}
- if(id==='trials'){
- if(i<=2){let a=[...['ABBAAB','ABBAAB','AAABBB'][i]],n=0;text(410,43,'Six sites in a line',27,t);a.forEach((v,j)=>{let x=85+j*130;if(j){let cross=v!=a[j-1];n+=cross;line(x-95,145,x-35,145,i&&cross?p:dim,i&&cross?10:5)}circ(x,145,36,v=='A'?c:w);text(x,156,v,31,'#102238')});text(410,258,i?n+' of 5 links cross arms':'How many links cross arms?',33,i?p:w)}
- else if(i==3||i==4)stack('Lower overall estimation error',[['Contamination',i==3?'0':'0.35'],['Preferred design',i==3?'Original sites':'Whole clusters'],['Target exposure','Zero across arms']])
- else if([5,7].includes(i)){text(410,40,'Crossover range in contamination strength',28,t);for(let j=0;j<=(i===7?1:0);j++){let [a,b]=[[.10,.26],[.35,.57]][j],y=106+j*82;text(34,y+8,j?'Search':'Original',26,w,'start');line(190,y,730,y);line(190+a*900,y,190+b*900,y,c,12);[a,b].forEach(k=>text(190+k*900,y-18,k.toFixed(2),24))}for(let j=0;j<=6;j++)text(190+j*90,265,(j/10).toFixed(1),24,t)}
- else if(i==6)stack('Search among site assignments',[['1','Balance the arms'],['2','Limit exposure'],['3','Check performance']])
- else if(i===8)bars('Candidate sets with lower estimated error',[['10 km',6,'6 of 8'],['50 km',8,'8 of 8']],8)
- else if(i==9||i==10)bars(i==9?'Sharp-null rejection':'Interval coverage',[['Nominal',i==9?5:95],['10 km',i==9?9.5:75.7],['50 km',i==9?13.1:71.7]],i==9?15:100,'%')
- else stack('Three design questions',[['Target','Which effect?'],['Allocation','Where can benefits travel?'],['Inference','Does coverage hold?']])
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Why does the tighter group lose?</title><style>
+  :root {
+    --navy: #1f2a44;
+    --navy-dark: #151e33;
+    --teal: #2b6e6a;
+    --teal-bg: #eef7f6;
+    --gold: #9a7b2b;
+    --gold-light: #e2c574;
+    --gold-bg: #fbf5e9;
+    --gold-border: #e7d4a5;
+    --slate: #54607a;
+    --bg: #f4f6fa;
+    --card: #ffffff;
+    --border: #d5dde8;
+    --good: #1d6b3c;
+    --good-bg: #eaf6ee;
+    --bad: #b42318;
+    --bad-bg: #fdeeed;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--navy);
+    line-height: 1.58;
+  }
+  header {
+    background: var(--navy);
+    color: #ffffff;
+    padding: 1.05rem 1.75rem 0.9rem;
+    border-bottom: 3px solid var(--gold);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+  .head-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .brand-kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    font-weight: 700;
+  }
+  header h1 {
+    margin: 0.15rem 0 0;
+    font-size: 1.24rem;
+    letter-spacing: -0.01em;
+  }
+  .hash-pill {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.74rem;
+    background: rgba(255, 255, 255, 0.10);
+    color: #dce3ee;
+    padding: 0.32rem 0.65rem;
+    border-radius: 6px;
+  }
+  .tabs {
+    max-width: 1180px;
+    margin: 0.8rem auto 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    padding: 0;
+    background: transparent;
+    border-bottom: none;
+  }
+  .tab-btn {
+    appearance: none;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    background: rgba(255, 255, 255, 0.11);
+    color: #e5ebf5;
+    font-weight: 600;
+    font-size: 0.86rem;
+    padding: 0.48rem 0.9rem;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .tab-btn:hover:not([aria-selected="true"]) { background: rgba(255, 255, 255, 0.20); }
+  .tab-btn[aria-selected="true"] {
+    background: var(--teal);
+    color: #ffffff;
+    border-color: var(--teal);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 0.85rem;
+    margin-bottom: 1.05rem;
+  }
+  .kpi-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--navy);
+    border-radius: 8px;
+    padding: 0.85rem 1rem;
+  }
+  .kpi-card.teal { border-top-color: var(--teal); }
+  .kpi-card.gold { border-top-color: var(--gold); }
+  .kpi-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--slate);
+  }
+  .kpi-val {
+    font-size: 1.65rem;
+    font-weight: 800;
+    margin: 0.2rem 0 0.1rem;
+    color: var(--navy);
+  }
+  .kpi-sub {
+    font-size: 0.8rem;
+    color: var(--slate);
+  }
+  main {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 1.35rem 1.75rem 3rem;
+  }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 1.2rem;
+    align-items: start;
+  }
+  @media (max-width: 900px) {
+    .grid-2 { grid-template-columns: 1fr; }
+  }
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  }
+  .panel h2 {
+    margin: 0 0 0.65rem;
+    font-size: 1.16rem;
+    color: var(--navy);
+  }
+  .panel h3 {
+    margin: 0.65rem 0 0.4rem;
+    font-size: 1.02rem;
+    color: var(--navy);
+  }
+  .control-row {
+    margin-bottom: 0.85rem;
+  }
+  .control-row label {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    font-size: 0.88rem;
+    margin-bottom: 0.25rem;
+    color: #1e293b;
+  }
+  input[type="range"] {
+    width: 100%;
+    accent-color: var(--navy);
+  }
+  select, input[type="search"], textarea {
+    width: 100%;
+    padding: 0.48rem 0.65rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 0.92rem;
+    font-family: inherit;
+    background: #ffffff;
+    color: #0f172a;
+  }
+  .preset-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.55rem 0 0.95rem;
+  }
+  .preset-btn, .action-btn {
+    appearance: none;
+    border: 1px solid #bfd0e2;
+    background: #f3f7fb;
+    color: var(--navy);
+    padding: 0.38rem 0.7rem;
+    border-radius: 5px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .preset-btn:hover, .action-btn:hover { background: #e3edf7; }
+  .action-btn.primary {
+    background: var(--navy);
+    color: #ffffff;
+    border-color: var(--navy);
+  }
+  .metric-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+    gap: 0.65rem;
+    margin: 0.75rem 0;
+  }
+  .metric-box {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.6rem 0.75rem;
+    background: #fafcfe;
+  }
+  .metric-box .m-label {
+    font-size: 0.79rem;
+    color: var(--slate);
+    letter-spacing: 0.01em;
+    font-weight: 600;
+  }
+  .metric-box .m-val {
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin-top: 0.15rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+ body{font-size:17px} .panel h2{font-size:21px} .tab-btn,.preset-btn{font-size:16px}.preset-btn[aria-pressed=true]{background:var(--navy);color:white} #copy{margin:.6rem 0 1.25rem}
+ #regimeNote{background:var(--teal-bg);padding:12px 15px;border-left:4px solid var(--teal);font-weight:550}
+ .metric-box .m-label{font-size:15px}.metric-box .m-val{font-size:21px}.metric-grid{grid-template-columns:1fr 1fr}
+ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px}
+ td,th{text-align:right;padding:6px 2px;border-bottom:1px solid var(--border)}th:first-child{text-align:left}
+ #headline{color:#205d57;font-weight:650;font-size:19px}#headline strong{font-size:23px;color:var(--navy);padding-right:8px}
+ #art svg{display:block;width:96%;margin:8px auto 10px}#src{color:var(--slate);font-size:14px;margin:16px 0 0}
+ a{color:#1c4c77}footer{margin:140px auto 36px;max-width:1140px;padding:20px}
+ @media(max-width:900px){header{position:static;padding:14px}main{padding:12px}.panel{padding:14px}.metric-grid{grid-template-columns:1fr}.grid-2>*{min-width:0}td,th{font-size:13px}}
+ </style><header><div class="head-inner"><div><div class="brand-kicker">Gene sets  ·  Patrick Iben</div><h1>Why does the tighter group lose?</h1></div><nav aria-label="Study resources" style="display:flex;gap:.55rem 1rem;flex-wrap:wrap;font-size:1rem"><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="transcript.html">Watch</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="summary.pdf">One page</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="slides.pdf">Slides</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="route.html">Sources</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="practice.html">Practice</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="../index.html">All studies</a></nav></div>
+ <div class="tabs" role="tablist" aria-label="Experiments"><button class="tab-btn" role="tab" id="t0">1. Pair similarities</button><button class="tab-btn" role="tab" id="t1">2. Random sets and views</button><button class="tab-btn" role="tab" id="t2">3. Class recovery</button></div></header>
+ <main><div class="grid-2"><section class="panel"><h2 id="title"></h2><p id="copy"></p><div id="controls"></div>
+ <div class="preset-bar" id="picker"></div><div class="metric-grid" id="numbers"></div><div id="regimeNote" role="status"></div><p id="src"></p></section>
+ <section class="panel"><h2 id="rs"></h2><div id="headline"></div><div id="art"></div><table id="rows"></table></section></div></main>
+ <footer><a href="https://github.com/patrickiben/consilience-engine">Study and code</a> · <a href="https://github.com/patrickiben/consilience-engine/blob/main/education/STUDY_GUIDE.pdf">Study guide</a> · <a href="https://github.com/patrickiben/consilience-engine/tree/main/education">Reading companion</a></footer><script>const lessons=[links,reference,recognition];
+function links(){
+ panel('Which measurement picks out a group?','Items 1 to 3 form the group. The other three are potential outside partners. Link width gives similarity. Count each pair once.',[['inside','Inside'],['both','All pairs'],['first','First view'],['second','Second view'],['bg','Change background']],['Inside mean','Outside mean','Pairs inside / across','Separation'],'Six items in a catalogue','Illustration  ·  C10 and C11  ·  Same membership throughout',id=>{
+ let a=['second','bg'].includes(id)?.9:.8
+ function draw(b){
+ const pts=[[85,48],[37,183],[184,155],[350,43],[312,190],[455,141]]
+ let g=''
+ for(let j=0;j<3;j++)for(let k=j+1;k<6;k++)if(k<3||id!=='inside')g+=line(...pts[j],...pts[k],k<3?green:'#c4a472',7*(k<3?a:b))
+ pts.forEach(([x,y],i)=>g+=dot(x,y,20,i<3?green:blue)+txt(x,y+6,i+1,'middle','white'))
+ const only=id==='inside',diff=a-b
+ result([a.toFixed(2),only?'Hidden':b.toFixed(2),only?'3 / hidden':'3 / 9',only?'Unknown':diff.toFixed(2)],only?'Three internal pairs':'Teal inside, gold across',only?'The internal score alone cannot tell us whether the group is distinctive.':id==='bg'?Math.abs(diff-.6)<1e-8?'Both views now have the same separation.':'Only the outside average changes. Keep the group fixed.':'Separation is the internal mean minus the average across the boundary.',g,only?[['Set','Comparison'],['Group','Items 1, 2 and 3'],['Outside','Items 4, 5 and 6']]:[['View','Inside','Across','Difference'],['First','0.80','0.20','0.60'],[id==='bg'?'Adjusted':'Second','0.90',id==='bg'?b.toFixed(2):'0.85',id==='bg'?diff.toFixed(2):'0.05']],229)
  }
- if(id==='floor'){
- if(i<3){text(410,40,['Original tiles','Outline only','Mark only'][i],27,t);for(let j=0;j<4;j++){let x=119+j*194;if(i!=2){if(j<2)circ(x,145,62,dim);else rect(x-59,86,118,118,dim)}if(i!=1){line(x-25,145,x+25,145,w,9);if(j%2)line(x,120,x,170,w,9)}text(x,260,'Class '+(1+j%2),26,c)}}
- else if(i<10){if(i===3)stack('Original comparison',[['Observed count','7 of 81'],['Limit used','One-sided lower'],['Benchmark','4.13%']]);else{let n=i==4?30:150,m=[1,1,6,15,30,1][i-4],u=i===9?4.14:100*(1-Math.pow(.05/m,1/n));let scale=610/10;text(410,40,'One-sided 95% bounds',27,t);text(80,94,i===9?'2 / 150, original pair':('0 / '+n+'     ·     '+m+(m==1?' comparison':' comparisons')),26,w,'start');line(80,157,690,157,dim,6);line(80,157,80+scale*u,157,c,12);line(80+scale*4.13,127,80+scale*4.13,200,w);text(80+scale*4.13,232,'Benchmark 4.13%',25);text(410,282,'Upper limit   '+u.toFixed(2)+'%',29,c)}}
- else if(i===10)stack('Overlapping test sets',[['Resampled splits','10'],['Independent sets of 150','Cannot assume 10'],['Target yield','80%']])
- else stack('Before calling it a limit',[['Input','What was observable?'],['Representation','Which clues survived?'],['Selection','How many comparisons?']])
- }
- if(id==='arrows'){
- if(i<6){let r=[1,1,1,-1,.5,0][i],a=5+3*r,b=5-3*r;for(let j=0;j<2;j++){let x=132+285*j;for(let k=0;k<2;k++){let y=115+k*70,v=j?3:(k?b:a),s=k?-1:1,start=x+(k?216:53),end=x+(k?53:216);line(start,y,end,y,c,v*1.6);line(end,y,end-16*s,y-12,c,5);line(end,y,end-16*s,y+12,c,5);text(x+135,y+(k?39:-19),v,28)}};[2,8,4].forEach((v,j)=>{let x=125+285*j;circ(x,150,48,i===1&&j===1?p:w);text(x,160,v,31,'#102238');let z=[a-b,b-a,0][j];text(x,270,i<2?'Load '+v:'Net '+(z>0?'+':'')+z,28,c)});text(410,39,'Directed weights add up to '+(a+b+6),26,t)}
- else if(i==6)stack('From time series to a ranking',[['Observe','Changes over time'],['Fit','Predictive dynamics'],['Rank','Net transmission']])
- else if(i==7)stack('Simulated responses',[['Reaction','Current damage'],['Anticipation','Estimated transmitter'],['Comparison','Modeled performance']])
- else if(i==8)stack('Symmetry test',[['1','Average opposite entries'],['2','Move toward that matrix'],['3','Recompute both policies']])
- else if(i==9)bars('Five outside predictions',[['Confirmed',2],['Refined',1],['Falsified',2]],5)
- else if(i==10)bars('Different questions',[['Origins found',5,'5 of 7'],['Confirmed',2,'2 of 5']],7)
- else stack('Would your choice change?',[['Burden','Who needs relief?'],['Direction','Who exports the shock?'],['Control','Balance the arrows']])
- }
- if(id==='lenses'){
- if(i<5){let nodes=[[130,70],[65,210],[245,209],[563,70],[510,210],[735,210]],a=i==4?.90:.8,b=i==4?.85:.2;for(let j=0;j<3;j++)for(let k=j+1;k<6;k++)if(i!=1||k<3)line(...nodes[j],...nodes[k],k<3?c:t,10*(k<3?a:b));nodes.forEach(([x,y],k)=>{circ(x,y,23,k<3?c:w);text(x,y+8,k+1,23,'#112238')});text(410,283,['Which pairs count?','3 pairs inside the group','3 inside   /   9 across'][i]??(a.toFixed(2)+' − '+b.toFixed(2)+' = '+(a-b).toFixed(2)),30)}
- else if(i==5)stack('A size-matched comparison',[['Observed','Within minus across'],['Reference','2,000 random groups'],['Standardize','Center and scale']])
- else if(i===6)stack('Four independent scoring passes',[['Properties','Structure and expression'],['Relationships','Interaction'],['Annotations','Biological process']])
- else if(i===7)stack('Patterns in the study',[['Cell types','Often expression'],['Molecular families','Structure'],['Functional groups','Interaction']])
- else if(i===8)stack('Exceptions in the nervous system',[['Spinal motor','Interaction'],['Cerebellar','Below pattern cutoff'],['Pattern cutoff','z ≥ 4']])
- else if(i==9)stack('Cluster by score profile',[['Given','Gene groups'],['Hidden','Class names'],['Compare','Clusters with classes']])
- else if(i==10)bars('Adjusted Rand index',[['Nervous system',.25],['Immune system',.55],['Perfect agreement',1]],1)
- else bars('Separation in the teaching example',[['Distinct',.60,'0.60'],['Crowded',.05,'0.05']],1)
- }
- if(id==='signal'){
- if(i===0)stack('One prediction, several explanations',[['Faces','What is visible?'],['Movement','What changes?'],['Emotion','Which cues matter?']])
- else if(i<3)stack('Two requirements',[['Reference','Object model'],['Increment','Does affect add anything?'],['Agreement','Does it generalize?']])
- else if(i===3||i===4)bars('Extra explained variation   ΔR²',[['Left amygdala',.0009],...(i===4?[['Fusiform',.0105]]:[])],.011)
- else if(i===5)stack('Within a region',[['Model 1','Contribution per viewer'],['Model 2','Contribution per viewer'],['Compare','Correlation across people']])
- else if(i<=9){let d=[['Fusiform',.79,.39,.97],['Left',-.28,-.74,.10],['Right',0,-.63,.59]];text(410,35,'Correlation and 95% bootstrap interval',27,t);line(464,55,464,245);d.forEach(([n,v,a,b],j)=>{let y=85+65*j,col=i===j+6||i===9?c:t;text(20,y+8,n,25,col,'start');line(464+a*250,y,464+b*250,y,col,5);circ(464+v*250,y,10,col);text(775,y+8,v.toFixed(2),22,col)});[-1,0,1].forEach(v=>text(464+v*250,282,v,25))}
- else if(i===10)stack('Keep the studies distinct',[['Movie','Prediction across viewers'],['Faces and neurons','Response similarity'],['Sound','Audio contributions']])
- else stack('Explain the result',[['First model','Small improvement'],['Second check','Uncertain convergence'],['Inference','Specificity remains open']])
- }
- if(id==='frozen'){let gap=[.12,.10,.08][i],left=gap-.10;bars('Score gap before and after correction',[['Starting gap',gap,gap.toFixed(2)],['Maximal shift',.10,'0.10']],.12);text(410,260,'Remaining gap   '+left.toFixed(2),31,c)}
- if(id==='contact'){let a=[0,1,2][i];text(410,44,'Intervals under translation',28,t);[1,1+a].forEach((v,j)=>{text(45,120+j*80,j?'Alternate':'Reference',26,w,'start');line(185,112+j*80,715,112+j*80);line(185+v*70,112+j*80,185+(v+4)*70,112+j*80,j?c:w,12)});text(410,276,'Both lifetimes = 4     /     shift = '+a,28)}
- document.querySelector('svg').innerHTML=out
+ if(id==='bg')widget('Mean similarity to outsiders',0,.95,.01,.85,draw)
+ draw(a===.9?.85:.2)
+ })
+}
+function reference(){
+ panel('What counts as an unusual difference?','Raw separations can have different scales. The study draws random groups of matching size and compares the observed difference with that reference distribution.',[['sample','Random sets'],['views','Four views'],['domain','Structure'],['association','Interaction']],['Size match','Random groups','Center','Scale'],'One reference per comparison','C06 to C12  ·  Four ways to compare the same gene set',id=>{
+ let raw=id==='sample',d=id==='domain',a=id==='association'
+ result(['Same group size','2,000','Reference mean','Reference spread'],raw?'Standardize the separation':d?'A domain is an annotated protein part':a?'An association can have many sources':'Different kinds of biological evidence',raw?'The six items illustrate the arithmetic. The study draws from the relevant atlas.':d?'Shared domain annotations do not directly measure three-dimensional folding.':a?'An association score alone cannot establish physical binding.':'Keep the four views separate before comparing their scores.',flags(raw?[['Observed','Inside minus across'],['Center','Subtract the null mean'],['Scale','Divide by null spread']]:d?[['Protein A','Parts 1, 2'],['Protein B','Parts 2, 3'],['Overlap · example','1 shared / 3 distinct']]:a?[['Example source','Experiments'],['Other evidence','Co-expression'],['Readout','Association score']]:[['Structure','Protein domains'],['Expression','Cell types'],['Interaction','Associations']]),[['View','Data'],['Structure','Domain annotations'],['Expression','RNA profiles'],['Interaction','STRING'],['Process','Ontology terms']],190)
+ })
+}
+function recognition(){
+ panel('Which patterns survive a harder test?','The study compares curated gene sets. It then groups their score profiles with class labels withheld and measures how well those clusters agree with the classes.',[['pattern','Patterns'],['except','Exceptions'],['hide','Hide classes'],['ari','Agreement']],['Nervous system · ARI','Immune system · ARI','Perfect agreement','Chance reference'],'Patterns and exceptions','C14, C16, C24 and C30  ·  Adjusted Rand index (ARI)',id=>{
+ const ex=id==='except',h=id==='hide',r=id==='ari'
+ result(['0.25','0.55','1','0'],ex?'Two exceptions in the nervous system':h?'What is hidden during clustering?':r?'Agreement adjusted for chance':'Which view often stood out?',ex?'The cerebellar expression score is significant but falls below the strong-pattern cutoff of 4.':r?'The adjusted Rand index is not a percentage of correct classifications.':h?'The starting gene sets are still supplied. Only the class labels are withheld.':'These are tendencies in the studied collections. Groups can break the pattern.',r?bars2([['Nervous',.25,'0.25'],['Immune',.55,'0.55',blue],['Perfect',1,'1',grey]],1):flags(ex?[['Spinal motor','Interaction'],['Cerebellar','Expression z = 3.7'],['Strong cutoff','z ≥ 4']]:h?[['Keep','Supplied gene sets'],['Withhold','Class names'],['Cluster','Four-view profiles']]:[['Cell types','Expression'],['Molecular families','Structure'],['Functional groups','Interaction']]),ex?[['Cerebellar expression','Value'],['Significance','p = 0.008'],['Standardized separation','3.7']]:[['Collection','Adjusted Rand index'],['Nervous system','0.25'],['Immune system','0.55']],212)
+ })
 }
 
-const el=s=>document.getElementById(s);let at=0;
-function show(k){at=(k+rows.length)%rows.length;const r=rows[at];rows.forEach((v,j)=>el('case'+j).setAttribute('aria-pressed',j===at));el('headline').textContent=r.title;el('scope').textContent=r.kind+'   /   '+r.chapter;el('read').textContent=r.caption;el('counter').textContent=(at+1)+' of '+rows.length;el('explain').textContent=r.narration;draw(at);if(innerWidth<901)el('choices').scrollLeft=el('case'+at).offsetLeft-el('choices').offsetLeft}
-rows.forEach((v,j)=>el('case'+j).onclick=()=>show(j));el('prev').onclick=()=>show(at-1);el('next').onclick=()=>show(at+1);[0,1].forEach(j=>el('pick'+j).onclick=()=>el('result').textContent=(j===key?'Correct. ':'Try again. ')+answer);show(0);</script></body></html>
+const $=s=>document.querySelector(s)
+const blue='#1f3552',green='#226861',gold='#a5650a', grey='#556780'
+const txt=(x,y,t,a='start',col=blue,size=17)=>'<text x="'+x+'" y="'+y+'" fill="'+col+'" font-size="'+size+'" text-anchor="'+a+'" font-weight="600">'+t+'</text>'
+const line=(x,y,u,v,k='#cfdae6',w=2,d='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+k+'" stroke-width="'+w+'" stroke-dasharray="'+d+'"/>'
+const dot=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="white" stroke-width="2"/>'
+const mp=()=>{let a=0.5/(1-Math.exp(-1));return a}
+function picture(g,h=220){$('#art').innerHTML='<svg viewBox="0 0 500 '+h+'" aria-hidden="true">'+g+'</svg>'}
+function table(rows){$('#rows').innerHTML=rows.map((r,i)=>'<tr id="row'+i+'">'+r.map((z,j)=>i&&j?'<td>'+z+'</td>':'<th scope="'+(i?'row':'col')+'">'+z+'</th>').join('')+'</tr>').join('')}
+function show(k){return n=>$('#'+k).innerHTML=n}
+function setup(heading,body,actions,labels,right,ref){
+ show('title')(heading);show('copy')(body);show('rs')(right);show('src')(ref)
+ show('picker')(actions.map(([k,t])=>'<button type="button" class="preset-btn" id="'+k+'">'+t+'</button>').join(''))
+ show('numbers')(labels.map(([id,t],i)=>'<div class="metric-box" id="box'+i+'"><div class="m-label">'+t+'</div><div class="m-val" id="'+id+'"></div></div>').join(''))
+ $('#controls').hidden=true
+}
+function pick(id){document.querySelectorAll('.preset-btn').forEach(b=>b.setAttribute('aria-pressed',b.id===id))}
+
+const rect=(x,y,w,h,k,r=3)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+k+'"/>'
+const widget=(name,min,max,step,v,func,scale=2)=>{
+ $('#controls').hidden=false
+ show('controls')('<div class="control-row"><label for="lever">'+name+'<span id="value">'+Number(v).toFixed(scale)+'</span></label><input id="lever" type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+v+'"></div>')
+ $('#lever').oninput=()=>{const val=+$('#lever').value;show('value')(val.toFixed(scale));func(val)}
+}
+const pairs=(data)=>data.map(([x,y],i)=>['q'+i,x])
+const metrics=data=>data.forEach((v,i)=>show('q'+i)(v))
+const panel=(title,desc,actions,labels,graph,ref,update)=>{
+ setup(title,desc,actions,pairs(labels.map(x=>[x,''])),graph,ref)
+ const select=id=>{pick(id);show('controls')('');$('#controls').hidden=true;update(id)}
+ actions.forEach(([k])=>$('#'+k).onclick=()=>select(k))
+ select(actions[0][0])
+}
+const result=(values,label,note,g,rows,ht=230)=>{
+ metrics(values);show('headline')(label);show('regimeNote')(note);picture(g,ht);table(rows)
+}
+const bars2=(a,top,xx=162,scale=246)=>a.map(([t,n,v,col],i)=>txt(5,43+i*65,t,'start',blue,16)+rect(xx,24+i*65,n*scale/top,24,col||green)+txt(493,43+i*65,v,'end',blue,16)).join('')
+const pathline=(points,k,w=3)=>'<polyline points="'+points.map(x=>x.join(',')).join(' ')+'" stroke="'+k+'" stroke-width="'+w+'" fill="none"/>'
+const trace=(a,b,y,lo,hi,offset=150,width=320)=>line(offset,y,offset+width,y,'#d0deed')+line(offset+(a-lo)/(hi-lo)*width,y,offset+(b-lo)/(hi-lo)*width,y,green,7)
+const flags=(entries)=>entries.map(([a,b],i)=>rect(4,10+i*62,490,52,i===0?'#ecf6f5':'#f3f6fa')+txt(18,42+i*62,a)+txt(480,42+i*62,b,'end',i===0?green:blue,16)).join('')
+function change(j){
+ document.querySelectorAll('.tab-btn').forEach((b,i)=>b.setAttribute('aria-selected',i===j))
+ lessons[j]()
+}
+document.querySelectorAll('.tab-btn').forEach((b,i)=>b.onclick=()=>change(i))
+change(0)
+</script></html>

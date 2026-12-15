@@ -1,67 +1,333 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A false floor | Patrick Iben</title><style>*{box-sizing:border-box}body{margin:0;background:#0f1e33;color:#f4f7fc;font:19px/1.5 'Avenir Next',Arial,sans-serif;--accent:#bddfff}a{color:var(--accent);text-underline-offset:4px}button,summary,a{cursor:pointer}button{font:inherit;text-align:left;background:transparent;color:inherit;border:0;padding:9px 13px}button:hover,a:hover,summary:hover{color:white;background:#304661}button[aria-pressed=true]{color:#0d1929;background:var(--accent);font-weight:600}:focus-visible{outline:3px solid orange;outline-offset:3px}header,nav,.foot{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between;align-items:center}header{padding:16px 0;border-bottom:1px solid #4e627b}header a{text-decoration:none}main{max-width:1520px;padding:0 4% 5%;margin:auto}h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,4vw,65px);line-height:1.12;letter-spacing:-.035em;font-weight:500;margin:28px 0}h2{font-size:clamp(26px,2.5vw,38px);font-weight:500;line-height:1.18}h3{font-size:21px;color:var(--accent)}.workspace{display:grid;grid-template-columns:minmax(240px,1fr) 3fr;gap:3.5vw;align-items:start}.case{display:flex;align-items:center;min-height:42px;width:100%;padding:6px 15px;font-size:18px;line-height:1.18}.case:nth-child(3n+1){border-top:1px solid #526785}.case span{width:44px;font-variant-numeric:tabular-nums}.case:nth-child(3n+1) span{font-weight:bold}figure{margin:0;min-width:0}svg{width:100%;display:block;max-height:332px;background:#172c47;margin:15px 0}#scope{color:var(--accent);font-size:19px;margin-bottom:7px}#read{font-size:23px;line-height:1.35;min-height:3em;max-width:74ch}.foot{padding-top:12px}section,details{margin-top:30px;padding:22px 0;border-top:1px solid #526785}details p,section p{max-width:75ch;margin:10px 0}#check button,.foot button{border:1px solid #6f869e;margin:6px 0}#check button{display:block}#result{color:var(--accent)}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:#0f1e33;padding:10px}.print{display:none}.catalog{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:36px 0}.catalog a{display:block;text-decoration:none}.catalog img{display:block;width:100%;margin-bottom:12px}.catalog p{margin:6px 0}.catalog h2{font-size:27px}.catalog a:hover h2{text-decoration:underline}@media(max-width:900px){.workspace,.catalog{display:block}.catalog a{margin:26px 0}.case{width:auto;white-space:nowrap;min-height:44px;border:0!important}#choices{display:flex;overflow:auto;margin-bottom:18px;padding:6px}#read{font-size:20px}body{font-size:17px}nav,header{gap:12px}svg{margin:12px 0}h1{margin:20px 0}}@media print{body{background:white;color:black;font-size:13pt;--accent:black}main{display:none}.print{display:block}h1{font-size:28pt}h2{font-size:16pt;margin:1em 0 .3em}p{line-height:1.35}a{color:black;font-size:11pt}.print div{break-inside:avoid}.deck main{display:block}.deck header,.deck .foot,.deck #choices,.deck section,.deck details,.deck .print,.deck h1{display:none}.deck .workspace{display:block}.deck{background:#0f1e33;color:white;--accent:#d6e8ff}.deck figure{padding:45px 65px}.deck svg{max-height:390px}.deck #read{font-size:24px}}</style><body style="--accent:#ffd397"><a class="skip" href="#lesson">Skip to lesson</a><main><header><a href="../index.html">Patrick Iben / Research lessons</a><nav aria-label="Lesson resources"><a href="transcript.html">Reading guide</a><a href="summary.pdf">One page</a><a href="slides.pdf">Slides</a><a href="#check">Practice</a></nav></header>
-<h1>A test of an information limit</h1><div class="workspace" id="lesson" tabindex="-1"><div id="choices" role="group" aria-label="Examples"><button class="case" id="case0" aria-pressed="false"><span>01</span>Input</button><button class="case" id="case1" aria-pressed="false"><span>02</span>Outline</button><button class="case" id="case2" aria-pressed="false"><span>03</span>Mark</button><button class="case" id="case3" aria-pressed="false"><span>04</span>Original</button><button class="case" id="case4" aria-pressed="false"><span>05</span>Zero events</button><button class="case" id="case5" aria-pressed="false"><span>06</span>150 cases</button><button class="case" id="case6" aria-pressed="false"><span>07</span>Six</button><button class="case" id="case7" aria-pressed="false"><span>08</span>Fifteen</button><button class="case" id="case8" aria-pressed="false"><span>09</span>Thirty</button><button class="case" id="case9" aria-pressed="false"><span>10</span>Original pair</button><button class="case" id="case10" aria-pressed="false"><span>11</span>Repeat splits</button><button class="case" id="case11" aria-pressed="false"><span>12</span>Takeaway</button></div>
-<figure aria-live="polite"><div id="scope"></div><h2 id="headline"></h2><svg role="img" aria-labelledby="headline" aria-describedby="read" viewBox="0 0 820 307"></svg><figcaption id="read"></figcaption><div class="foot"><button id="prev">Previous</button><span id="counter"></span><button id="next">Next</button></div></figure></div>
-<details><summary>Explain this example</summary><p id="explain"></p></details>
-<section id="check"><h2>Check your reasoning</h2><p>Why can a perfect count lose its separation from the benchmark?</p><button id="pick0">The adjustment accounts for more chances to select a lucky result.</button><button id="pick1">A correction adds observed errors to the sample.</button><p id="result" role="status"></p></section>
-<section><h2>Follow the evidence</h2><p>Version 2, The counterexample, lines 600 to 625. The diagrams use teaching examples or reported summaries. The original analysis is documented separately.</p><nav aria-label="Sources"><a href="https://doi.org/10.5281/zenodo.23578222">Paper</a> <a href="https://github.com/patrickiben/false-floor/tree/main/education">Full companion</a> <a href="https://github.com/patrickiben/false-floor/blob/main/education/STUDY_GUIDE.pdf">Study guide</a> <a href="https://github.com/patrickiben/false-floor">Repository</a></nav></section></main>
-<article class="print">Patrick Iben / Research lessons<h1>A test of an information limit</h1><div><h2>Keep only the outline</h2><p>In a teaching example, each of two outlines appears with both labels. Discarding the interior mark loses the deciding feature.</p></div><div><h2>How much uncertainty is left?</h2><p>In the paper a different hard pair gave 0 errors among 150. Its individual one-sided 95% upper bound is about 2%, against a 4.13% benchmark.</p></div><div><h2>Count a wider family</h2><p>The adjusted upper bound is 1 − (0.05 / m)^(1/150). With m = 15 the upper bound is about 3.7%.</p></div><div><h2>Ten splits share photographs</h2><p>The ten splits reuse observations. The family was chosen after inspection. These results cannot establish specimen safety.</p></div><h2>Practice</h2><p>Why can a perfect count lose its separation from the benchmark?</p><h2>Answer</h2><p>Searching a wider family increases the chance of selecting a lucky result. At 30 comparisons the adjusted upper bound exceeds the original lower benchmark. The data are unchanged.</p><h2>Source</h2><a href="https://doi.org/10.5281/zenodo.23578222">Version 2, The counterexample, lines 600 to 625</a> &nbsp; <a href="https://github.com/patrickiben/false-floor/tree/main/education">Full companion</a> &nbsp; <a href="https://patrickiben.github.io/patrickiben/studies/floor/">Explore online</a></article><script>const id="floor",rows=[{"id": "floor0", "button": "Input", "title": "Does the clue survive compression?", "caption": "A teaching example with four tiles. Class depends on the mark inside each outline.", "narration": "Suppose I show you four tiles, and ask you to sort them into two groups. Every tile has an outline and a mark inside it. The mark tells you which group it belongs to. Before we try to classify anything, pay attention to what the computer actually gets to see.", "chapter": "What failed?", "chapter_start": true, "pause_after": 1.3, "action": "click #case0", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Teaching example"}, {"id": "floor1", "button": "Outline", "title": "Keep only the outline", "caption": "Each shape occurs with both labels. A deterministic rule using only shape gets at most 2 of 4 right.", "narration": "Choose the outline view. Now both circles look alike, and both squares look alike, even though each pair has two different labels. Any rule giving the same answer for the same input has to make at least two mistakes. That's a genuine limit for the information we kept.", "chapter": "What failed?", "chapter_start": false, "pause_after": 1.3, "action": "click #case1", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Teaching example"}, {"id": "floor2", "button": "Mark", "title": "Keep the other feature", "caption": "The same four tiles become separable when we keep the mark.", "narration": "Switch to the mark instead. All four answers are available again. The puzzle didn't change, but our first way of describing it had thrown away the deciding clue. The paper asks whether a similar mistake led the original investigation to claim a limit on what any photograph could reveal.", "chapter": "What failed?", "chapter_start": false, "pause_after": 1.3, "action": "click #case2", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Teaching example"}, {"id": "floor3", "button": "Original", "title": "Seven errors among 81 cases", "caption": "The original one-sided 95% lower confidence bound was 4.13%. This is a benchmark from one pipeline.", "narration": "The original study concerned a high stakes identification task. Seven errors among eighty one cases gave a lower confidence bound just over four percent. That's the benchmark on the screen. To challenge the broad claim, the authors looked for a different pipeline whose upper bound came in below that line.", "chapter": "Read a zero", "chapter_start": true, "pause_after": 1.3, "action": "click #case3", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "floor4", "button": "Zero events", "title": "How much uncertainty is left?", "caption": "Zero observed errors. The upper bound still depends on how many independent cases we saw.", "narration": "Start with a small sample and imagine that every prediction is correct. A system that sometimes fails can still have a perfect run. The useful question is how high the underlying error rate could be before a run like that becomes very unlikely. That's what the upper bound helps us read.", "chapter": "Read a zero", "chapter_start": false, "pause_after": 1.3, "action": "click #case4", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Statistical example"}, {"id": "floor5", "button": "150 cases", "title": "A perfect count still has an interval", "caption": "For a single binomial comparison, 0 of 150 gives a one-sided 95% upper bound near 2%.", "narration": "Move to a hundred and fifty cases. With no observed errors, the upper limit for one comparison is now about two percent. You can check it by asking which error rate would give a five percent chance of seeing a perfect run. The limit is positive even though the count is zero.", "chapter": "Read a zero", "chapter_start": false, "pause_after": 1.3, "action": "click #case5", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Statistical example"}, {"id": "floor6", "button": "Six", "title": "What did we get to choose?", "caption": "Six comparisons raise the adjusted upper limit to roughly 3.1%.", "narration": "Suppose we tried six different ways of representing a photograph and highlighted the one that worked best. That gives us more chances to find a lucky result. Divide the error allowance across those six comparisons. The upper limit moves up, although it's still below the benchmark in this example.", "chapter": "Which comparisons count?", "chapter_start": true, "pause_after": 1.3, "action": "click #case6", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Statistical example"}, {"id": "floor7", "button": "Fifteen", "title": "Count a wider family", "caption": "With 15 comparisons, the upper limit is about 3.7%.", "narration": "Now include fifteen comparisons, the intermediate family discussed in the paper. The count stays at zero, and every image stays the same. Only the accounting for how many opportunities we had to select a striking result has changed. Watch how little room remains between the two bounds.", "chapter": "Which comparisons count?", "chapter_start": false, "pause_after": 1.3, "action": "click #case7", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Statistical example"}, {"id": "floor8", "button": "Thirty", "title": "The conclusion depends on the family", "caption": "With 30 comparisons the adjusted upper bound exceeds 4.13%. The family was not fixed in advance.", "narration": "Try all thirty comparisons. Our upper limit crosses the line. That doesn't erase the observed counterexample, but it changes how strongly we can claim numerical separation. Since the family wasn't fixed in advance, a careful reading keeps these alternatives visible instead of choosing the one that gives the nicest result.", "chapter": "Which comparisons count?", "chapter_start": false, "pause_after": 1.3, "action": "click #case8", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Statistical example"}, {"id": "floor9", "button": "Original pair", "title": "Which claim did the example challenge?", "caption": "On the original pair, the worst of ten splits had 2 errors in 150. Its upper bound of 4.14% misses the comparison.", "narration": "There's another distinction that matters here. The perfect count came from a different difficult pair. On the original pair the worst split produced two errors, and the upper bound landed just above our benchmark. A challenge to a general statement can leave a narrower question about the original pair open.", "chapter": "What survived?", "chapter_start": true, "pause_after": 1.3, "action": "click #case9", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "floor10", "button": "Repeat splits", "title": "Ten splits share photographs", "caption": "Ten overlapping splits do not supply 1,500 independent observations. The target yield was 80%.", "narration": "Why didn't we pool the ten runs and claim a much bigger sample? They draw from the same collection of photographs. Changing the split helps us see whether the result depends on one lucky division of the data. It doesn't give us a fresh set of independent specimens each time.", "chapter": "What survived?", "chapter_start": false, "pause_after": 1.3, "action": "click #case10", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "floor11", "button": "Takeaway", "title": "Keep the claim at the right level", "caption": "Image classification research only. Never use these results to decide whether a specimen is safe.", "narration": "Next time someone says a problem has an unavoidable error rate, ask what was measured, what was discarded, and which alternatives were tested. Check that the rules make a decision equally often on the target class. This paper is about the limits of a statistical argument. It cannot establish that any individual specimen is safe.", "chapter": "What survived?", "chapter_start": false, "pause_after": 1.3, "action": "click #case11", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Interpretation"}],answer="Searching a wider family increases the chance of selecting a lucky result. At 30 comparisons the adjusted upper bound exceeds the original lower benchmark. The data are unchanged.",key=0;
-function draw(i){
- const c='var(--accent)',w='#f6f7fc',p='#ffcc84',t='#b7cae0',dim='#405570';
- let out='';
- const text=(x,y,s,z=27,fill=w,anchor='middle')=>out+='<text x="'+x+'" y="'+y+'" font-size="'+z+'" fill="'+fill+'" text-anchor="'+anchor+'">'+s+'</text>';
- const line=(a,b,x,y,color=dim,q=3)=>out+='<path d="M'+a+' '+b+'L'+x+' '+y+'" stroke="'+color+'" stroke-width="'+q+'"/>';
- const rect=(x,y,width,height,col)=>out+='<rect x="'+x+'" y="'+y+'" width="'+width+'" height="'+height+'" fill="'+col+'"/>';
- const circ=(x,y,r,fill)=>out+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'"/>';
- function stack(head,labels){text(410,45,head,29,c);labels.forEach((v,n)=>{let y=106+n*75;line(50,y+20,770,y+20);text(55,y,v[0],26,t,'start');text(765,y,v[1],30,w,'end')})}
- function bars(head,items,max,suffix=''){text(410,45,head,29,t);items.forEach(([lab,num,show],k)=>{let y=104+k*81;text(35,y,lab,25,w,'start');rect(285,y-20,370,20,dim);rect(285,y-20,370*num/max,20,k?c:w);text(785,y,show??num+suffix,28,w,'end')})}
- if(id==='trials'){
- if(i<=2){let a=[...['ABBAAB','ABBAAB','AAABBB'][i]],n=0;text(410,43,'Six sites in a line',27,t);a.forEach((v,j)=>{let x=85+j*130;if(j){let cross=v!=a[j-1];n+=cross;line(x-95,145,x-35,145,i&&cross?p:dim,i&&cross?10:5)}circ(x,145,36,v=='A'?c:w);text(x,156,v,31,'#102238')});text(410,258,i?n+' of 5 links cross arms':'How many links cross arms?',33,i?p:w)}
- else if(i==3||i==4)stack('Lower overall estimation error',[['Contamination',i==3?'0':'0.35'],['Preferred design',i==3?'Original sites':'Whole clusters'],['Target exposure','Zero across arms']])
- else if([5,7].includes(i)){text(410,40,'Crossover range in contamination strength',28,t);for(let j=0;j<=(i===7?1:0);j++){let [a,b]=[[.10,.26],[.35,.57]][j],y=106+j*82;text(34,y+8,j?'Search':'Original',26,w,'start');line(190,y,730,y);line(190+a*900,y,190+b*900,y,c,12);[a,b].forEach(k=>text(190+k*900,y-18,k.toFixed(2),24))}for(let j=0;j<=6;j++)text(190+j*90,265,(j/10).toFixed(1),24,t)}
- else if(i==6)stack('Search among site assignments',[['1','Balance the arms'],['2','Limit exposure'],['3','Check performance']])
- else if(i===8)bars('Candidate sets with lower estimated error',[['10 km',6,'6 of 8'],['50 km',8,'8 of 8']],8)
- else if(i==9||i==10)bars(i==9?'Sharp-null rejection':'Interval coverage',[['Nominal',i==9?5:95],['10 km',i==9?9.5:75.7],['50 km',i==9?13.1:71.7]],i==9?15:100,'%')
- else stack('Three design questions',[['Target','Which effect?'],['Allocation','Where can benefits travel?'],['Inference','Does coverage hold?']])
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Can zero errors rule out a limit?</title><style>
+  :root {
+    --navy: #1f2a44;
+    --navy-dark: #151e33;
+    --teal: #2b6e6a;
+    --teal-bg: #eef7f6;
+    --gold: #9a7b2b;
+    --gold-light: #e2c574;
+    --gold-bg: #fbf5e9;
+    --gold-border: #e7d4a5;
+    --slate: #54607a;
+    --bg: #f4f6fa;
+    --card: #ffffff;
+    --border: #d5dde8;
+    --good: #1d6b3c;
+    --good-bg: #eaf6ee;
+    --bad: #b42318;
+    --bad-bg: #fdeeed;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--navy);
+    line-height: 1.58;
+  }
+  header {
+    background: var(--navy);
+    color: #ffffff;
+    padding: 1.05rem 1.75rem 0.9rem;
+    border-bottom: 3px solid var(--gold);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+  .head-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .brand-kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    font-weight: 700;
+  }
+  header h1 {
+    margin: 0.15rem 0 0;
+    font-size: 1.24rem;
+    letter-spacing: -0.01em;
+  }
+  .hash-pill {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.74rem;
+    background: rgba(255, 255, 255, 0.10);
+    color: #dce3ee;
+    padding: 0.32rem 0.65rem;
+    border-radius: 6px;
+  }
+  .tabs {
+    max-width: 1180px;
+    margin: 0.8rem auto 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    padding: 0;
+    background: transparent;
+    border-bottom: none;
+  }
+  .tab-btn {
+    appearance: none;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    background: rgba(255, 255, 255, 0.11);
+    color: #e5ebf5;
+    font-weight: 600;
+    font-size: 0.86rem;
+    padding: 0.48rem 0.9rem;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .tab-btn:hover:not([aria-selected="true"]) { background: rgba(255, 255, 255, 0.20); }
+  .tab-btn[aria-selected="true"] {
+    background: var(--teal);
+    color: #ffffff;
+    border-color: var(--teal);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 0.85rem;
+    margin-bottom: 1.05rem;
+  }
+  .kpi-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--navy);
+    border-radius: 8px;
+    padding: 0.85rem 1rem;
+  }
+  .kpi-card.teal { border-top-color: var(--teal); }
+  .kpi-card.gold { border-top-color: var(--gold); }
+  .kpi-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--slate);
+  }
+  .kpi-val {
+    font-size: 1.65rem;
+    font-weight: 800;
+    margin: 0.2rem 0 0.1rem;
+    color: var(--navy);
+  }
+  .kpi-sub {
+    font-size: 0.8rem;
+    color: var(--slate);
+  }
+  main {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 1.35rem 1.75rem 3rem;
+  }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 1.2rem;
+    align-items: start;
+  }
+  @media (max-width: 900px) {
+    .grid-2 { grid-template-columns: 1fr; }
+  }
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  }
+  .panel h2 {
+    margin: 0 0 0.65rem;
+    font-size: 1.16rem;
+    color: var(--navy);
+  }
+  .panel h3 {
+    margin: 0.65rem 0 0.4rem;
+    font-size: 1.02rem;
+    color: var(--navy);
+  }
+  .control-row {
+    margin-bottom: 0.85rem;
+  }
+  .control-row label {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    font-size: 0.88rem;
+    margin-bottom: 0.25rem;
+    color: #1e293b;
+  }
+  input[type="range"] {
+    width: 100%;
+    accent-color: var(--navy);
+  }
+  select, input[type="search"], textarea {
+    width: 100%;
+    padding: 0.48rem 0.65rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 0.92rem;
+    font-family: inherit;
+    background: #ffffff;
+    color: #0f172a;
+  }
+  .preset-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.55rem 0 0.95rem;
+  }
+  .preset-btn, .action-btn {
+    appearance: none;
+    border: 1px solid #bfd0e2;
+    background: #f3f7fb;
+    color: var(--navy);
+    padding: 0.38rem 0.7rem;
+    border-radius: 5px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .preset-btn:hover, .action-btn:hover { background: #e3edf7; }
+  .action-btn.primary {
+    background: var(--navy);
+    color: #ffffff;
+    border-color: var(--navy);
+  }
+  .metric-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+    gap: 0.65rem;
+    margin: 0.75rem 0;
+  }
+  .metric-box {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.6rem 0.75rem;
+    background: #fafcfe;
+  }
+  .metric-box .m-label {
+    font-size: 0.79rem;
+    color: var(--slate);
+    letter-spacing: 0.01em;
+    font-weight: 600;
+  }
+  .metric-box .m-val {
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin-top: 0.15rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+ body{font-size:17px} .panel h2{font-size:21px} .tab-btn,.preset-btn{font-size:16px}.preset-btn[aria-pressed=true]{background:var(--navy);color:white} #copy{margin:.6rem 0 1.25rem}
+ #regimeNote{background:var(--teal-bg);padding:12px 15px;border-left:4px solid var(--teal);font-weight:550}
+ .metric-box .m-label{font-size:15px}.metric-box .m-val{font-size:21px}.metric-grid{grid-template-columns:1fr 1fr}
+ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px}
+ td,th{text-align:right;padding:6px 2px;border-bottom:1px solid var(--border)}th:first-child{text-align:left}
+ #headline{color:#205d57;font-weight:650;font-size:19px}#headline strong{font-size:23px;color:var(--navy);padding-right:8px}
+ #art svg{display:block;width:96%;margin:8px auto 10px}#src{color:var(--slate);font-size:14px;margin:16px 0 0}
+ a{color:#1c4c77}footer{margin:140px auto 36px;max-width:1140px;padding:20px}
+ @media(max-width:900px){header{position:static;padding:14px}main{padding:12px}.panel{padding:14px}.metric-grid{grid-template-columns:1fr}.grid-2>*{min-width:0}td,th{font-size:13px}}
+ </style><header><div class="head-inner"><div><div class="brand-kicker">Statistical inference  ·  Patrick Iben</div><h1>Can zero errors rule out a limit?</h1></div><nav aria-label="Study resources" style="display:flex;gap:.55rem 1rem;flex-wrap:wrap;font-size:1rem"><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="transcript.html">Watch</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="summary.pdf">One page</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="slides.pdf">Slides</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="route.html">Sources</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="practice.html">Practice</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="../index.html">All studies</a></nav></div>
+ <div class="tabs" role="tablist" aria-label="Experiments"><button class="tab-btn" role="tab" id="t0">1. Four tiles</button><button class="tab-btn" role="tab" id="t1">2. Confidence bounds</button><button class="tab-btn" role="tab" id="t2">3. Evidence check</button></div></header>
+ <main><div class="grid-2"><section class="panel"><h2 id="title"></h2><p id="copy"></p><div id="controls"></div>
+ <div class="preset-bar" id="picker"></div><div class="metric-grid" id="numbers"></div><div id="regimeNote" role="status"></div><p id="src"></p></section>
+ <section class="panel"><h2 id="rs"></h2><div id="headline"></div><div id="art"></div><table id="rows"></table></section></div></main>
+ <footer><a href="https://github.com/patrickiben/false-floor">Study and code</a> · <a href="https://github.com/patrickiben/false-floor/blob/main/education/STUDY_GUIDE.pdf">Study guide</a> · <a href="https://github.com/patrickiben/false-floor/tree/main/education">Reading companion</a></footer><script>const lessons=[tiles,bounds,evidence];
+function tiles(){
+ panel('What information did we keep?','The four tiles have two labels. The center mark determines the label. Choose what a classifier can see and ask whether identical inputs always have identical labels.',[['all','Full input'],['shape','Outline only'],['mark','Mark only']],['Examples','Labels','Distinct inputs','Best possible count'],'Which examples are distinguishable?','Synthetic demonstration  ·  Four items with known labels',id=>{
+ let g='',shape=id==='shape',mark=id==='mark'
+ for(let i=0;i<4;i++){
+  let x=65+i*123
+  if(!mark)g+=i<2?dot(x,94,48,blue):rect(x-45,49,90,90,blue,4)
+  if(!shape)g+=i%2?line(x-19,94,x+19,94,mark?green:'#ffd581',9):line(x,73,x,115,mark?green:'#ffd581',9)
+  g+=txt(x,178,'Class '+(i%2+1),'middle',blue)
  }
- if(id==='floor'){
- if(i<3){text(410,40,['Original tiles','Outline only','Mark only'][i],27,t);for(let j=0;j<4;j++){let x=119+j*194;if(i!=2){if(j<2)circ(x,145,62,dim);else rect(x-59,86,118,118,dim)}if(i!=1){line(x-25,145,x+25,145,w,9);if(j%2)line(x,120,x,170,w,9)}text(x,260,'Class '+(1+j%2),26,c)}}
- else if(i<10){if(i===3)stack('Original comparison',[['Observed count','7 of 81'],['Limit used','One-sided lower'],['Benchmark','4.13%']]);else{let n=i==4?30:150,m=[1,1,6,15,30,1][i-4],u=i===9?4.14:100*(1-Math.pow(.05/m,1/n));let scale=610/10;text(410,40,'One-sided 95% bounds',27,t);text(80,94,i===9?'2 / 150, original pair':('0 / '+n+'     ·     '+m+(m==1?' comparison':' comparisons')),26,w,'start');line(80,157,690,157,dim,6);line(80,157,80+scale*u,157,c,12);line(80+scale*4.13,127,80+scale*4.13,200,w);text(80+scale*4.13,232,'Benchmark 4.13%',25);text(410,282,'Upper limit   '+u.toFixed(2)+'%',29,c)}}
- else if(i===10)stack('Overlapping test sets',[['Resampled splits','10'],['Independent sets of 150','Cannot assume 10'],['Target yield','80%']])
- else stack('Before calling it a limit',[['Input','What was observable?'],['Representation','Which clues survived?'],['Selection','How many comparisons?']])
+ result(['4','2',id==='all'?'4':'2',shape?'2 of 4':'4 of 4'],shape?'Each outline has both labels':mark?'The mark carries the distinction':'Two possible descriptions',shape?'Keeping only the outline creates a limit for that input.':'The underlying examples have not changed. Only the information available to the classifier changes.',g,[['Input','Maximum correct'],['Outline alone','2 / 4'],['Mark alone','4 / 4']],213)
+ })
+}
+function bounds(){
+ panel('Can a perfect count settle the question?','The reference line is a lower confidence bound from an earlier analysis. Compare it with an upper bound from a zero-error run. The direction of each bound matters.',[['target','Reference'],['small','30 cases'],['full','150 cases'],['family','More comparisons']],['Observed count','One-sided upper bound','Reference · lower bound','Comparisons'],'A zero count still leaves uncertainty','F06, F11, F12  ·  One-sided 95% bounds  ·  Binomial illustration',id=>{
+ let many=id==='family',target=id==='target'
+ function draw(v){
+  let n=many?150:v,m=many?v:1,u=100*(1-Math.pow(.05/m,1/n)),x=w=>32+43*w
+  let g=line(32,137,462,137,grey)+line(x(4.13),57,x(4.13),173,gold,3,'6 3')+txt(x(4.13),42,'Reference 4.13%','middle',gold)
+  for(let j=0;j<=10;j+=2)g+=txt(x(j),197,j+'%','middle',grey,16)
+  if(!target)g+=line(x(0),111,x(u),111,green,9)+dot(x(u),111,8,blue)+txt(x(u),89,u.toFixed(2)+'%','middle',blue,19)
+  else g+=line(x(4.13),137,462,137,gold,6)+txt(337,117,'Lower bound','middle',blue)
+  result([target?'7 of 81':'0 of '+n,target?'See reference':u.toFixed(3)+'%','4.13%',target?'Original':m],target?'Original pipeline · 7 errors in 81':u<4.13?'Upper bound below the reference':'No strict separation',target?'The original lower bound is a benchmark from one analysis.':many?'The paper did not fix a comparison family in advance. The same observations support different sensitivity checks.':'Choose the error rate for which a perfect run has probability 0.05 in this single comparison.',g,target?[['Quantity','Original'],['Cases','81'],['Errors','7'],['Lower confidence bound','4.13%']]:[['Zero-event calculation','Value'],['Error allowance','0.05 / '+m],['Independent observations',n],['Upper bound','1 − (0.05 / '+m+')^(1/'+n+')']],215)
  }
- if(id==='arrows'){
- if(i<6){let r=[1,1,1,-1,.5,0][i],a=5+3*r,b=5-3*r;for(let j=0;j<2;j++){let x=132+285*j;for(let k=0;k<2;k++){let y=115+k*70,v=j?3:(k?b:a),s=k?-1:1,start=x+(k?216:53),end=x+(k?53:216);line(start,y,end,y,c,v*1.6);line(end,y,end-16*s,y-12,c,5);line(end,y,end-16*s,y+12,c,5);text(x+135,y+(k?39:-19),v,28)}};[2,8,4].forEach((v,j)=>{let x=125+285*j;circ(x,150,48,i===1&&j===1?p:w);text(x,160,v,31,'#102238');let z=[a-b,b-a,0][j];text(x,270,i<2?'Load '+v:'Net '+(z>0?'+':'')+z,28,c)});text(410,39,'Directed weights add up to '+(a+b+6),26,t)}
- else if(i==6)stack('From time series to a ranking',[['Observe','Changes over time'],['Fit','Predictive dynamics'],['Rank','Net transmission']])
- else if(i==7)stack('Simulated responses',[['Reaction','Current damage'],['Anticipation','Estimated transmitter'],['Comparison','Modeled performance']])
- else if(i==8)stack('Symmetry test',[['1','Average opposite entries'],['2','Move toward that matrix'],['3','Recompute both policies']])
- else if(i==9)bars('Five outside predictions',[['Confirmed',2],['Refined',1],['Falsified',2]],5)
- else if(i==10)bars('Different questions',[['Origins found',5,'5 of 7'],['Confirmed',2,'2 of 5']],7)
- else stack('Would your choice change?',[['Burden','Who needs relief?'],['Direction','Who exports the shock?'],['Control','Balance the arrows']])
+ let n=id==='small'?30:150
+ if(!target)widget(many?'Comparisons in the family':'Independent cases',many?1:30,many?30:150,1,many?1:n,v=>{pick('');draw(v)},0)
+ draw(many?1:n)
+ })
+}
+function evidence(){
+ panel('Which comparison supports the claim?','Hold the target yield at 80%. This makes it harder to lower measured error simply by declining to decide. Keep the original pair separate from the different pair.',[['yieldcase','Target yield'],['other','Different pair'],['original','Original pair'],['precision','Round bounds'],['splits','Repeat splits']],['Target yield','Reported count','Upper bound','Reference bound'],'Which bound clears the benchmark?','F09 to F12 and F20 to F22  ·  Reported results, single comparisons',id=>{
+ let orig=['original','precision','splits'].includes(id)
+ function draw(v){
+ let low=4.13,high=orig?4.14:1.98,prec=v===1,n=orig?2:0,lim=high.toFixed(v)+'%',ref=low.toFixed(v)+'%'
+ let g=flags([['Lower benchmark',ref],['Upper limit',lim],['Strict comparison',prec?'Hidden by rounding':orig?'Misses':'Clears']])
+ if(id==='splits'){g='';for(let i=0;i<10;i++)g+=line(26+i*20,25+16*i,299+i*20,25+16*i,i%2?blue:green,9);g+=txt(250,211,'Overlapping splits · schematic','middle',grey)}
+ result(['80%',n+' / 150',lim,ref],id==='splits'?'Ten splits reuse photographs':orig?'Original pair · worst split':'Different pair · zero observed errors',id==='splits'?'Splits can probe sensitivity. They do not create 1,500 independent observations.':id==='yieldcase'?'Keep the rate of decisions comparable before judging error rates.':orig?'The original pair misses the strict test at the reported precision.':'A counterexample to a general limit can leave the original case open. This study cannot establish specimen safety.',g,[['Comparison','Count','Upper'],['Different pair','0 / 150','1.98%'],['Original · worst split','2 / 150','4.14%']],222)
  }
- if(id==='lenses'){
- if(i<5){let nodes=[[130,70],[65,210],[245,209],[563,70],[510,210],[735,210]],a=i==4?.90:.8,b=i==4?.85:.2;for(let j=0;j<3;j++)for(let k=j+1;k<6;k++)if(i!=1||k<3)line(...nodes[j],...nodes[k],k<3?c:t,10*(k<3?a:b));nodes.forEach(([x,y],k)=>{circ(x,y,23,k<3?c:w);text(x,y+8,k+1,23,'#112238')});text(410,283,['Which pairs count?','3 pairs inside the group','3 inside   /   9 across'][i]??(a.toFixed(2)+' − '+b.toFixed(2)+' = '+(a-b).toFixed(2)),30)}
- else if(i==5)stack('A size-matched comparison',[['Observed','Within minus across'],['Reference','2,000 random groups'],['Standardize','Center and scale']])
- else if(i===6)stack('Four independent scoring passes',[['Properties','Structure and expression'],['Relationships','Interaction'],['Annotations','Biological process']])
- else if(i===7)stack('Patterns in the study',[['Cell types','Often expression'],['Molecular families','Structure'],['Functional groups','Interaction']])
- else if(i===8)stack('Exceptions in the nervous system',[['Spinal motor','Interaction'],['Cerebellar','Below pattern cutoff'],['Pattern cutoff','z ≥ 4']])
- else if(i==9)stack('Cluster by score profile',[['Given','Gene groups'],['Hidden','Class names'],['Compare','Clusters with classes']])
- else if(i==10)bars('Adjusted Rand index',[['Nervous system',.25],['Immune system',.55],['Perfect agreement',1]],1)
- else bars('Separation in the teaching example',[['Distinct',.60,'0.60'],['Crowded',.05,'0.05']],1)
- }
- if(id==='signal'){
- if(i===0)stack('One prediction, several explanations',[['Faces','What is visible?'],['Movement','What changes?'],['Emotion','Which cues matter?']])
- else if(i<3)stack('Two requirements',[['Reference','Object model'],['Increment','Does affect add anything?'],['Agreement','Does it generalize?']])
- else if(i===3||i===4)bars('Extra explained variation   ΔR²',[['Left amygdala',.0009],...(i===4?[['Fusiform',.0105]]:[])],.011)
- else if(i===5)stack('Within a region',[['Model 1','Contribution per viewer'],['Model 2','Contribution per viewer'],['Compare','Correlation across people']])
- else if(i<=9){let d=[['Fusiform',.79,.39,.97],['Left',-.28,-.74,.10],['Right',0,-.63,.59]];text(410,35,'Correlation and 95% bootstrap interval',27,t);line(464,55,464,245);d.forEach(([n,v,a,b],j)=>{let y=85+65*j,col=i===j+6||i===9?c:t;text(20,y+8,n,25,col,'start');line(464+a*250,y,464+b*250,y,col,5);circ(464+v*250,y,10,col);text(775,y+8,v.toFixed(2),22,col)});[-1,0,1].forEach(v=>text(464+v*250,282,v,25))}
- else if(i===10)stack('Keep the studies distinct',[['Movie','Prediction across viewers'],['Faces and neurons','Response similarity'],['Sound','Audio contributions']])
- else stack('Explain the result',[['First model','Small improvement'],['Second check','Uncertain convergence'],['Inference','Specificity remains open']])
- }
- if(id==='frozen'){let gap=[.12,.10,.08][i],left=gap-.10;bars('Score gap before and after correction',[['Starting gap',gap,gap.toFixed(2)],['Maximal shift',.10,'0.10']],.12);text(410,260,'Remaining gap   '+left.toFixed(2),31,c)}
- if(id==='contact'){let a=[0,1,2][i];text(410,44,'Intervals under translation',28,t);[1,1+a].forEach((v,j)=>{text(45,120+j*80,j?'Alternate':'Reference',26,w,'start');line(185,112+j*80,715,112+j*80);line(185+v*70,112+j*80,185+(v+4)*70,112+j*80,j?c:w,12)});text(410,276,'Both lifetimes = 4     /     shift = '+a,28)}
- document.querySelector('svg').innerHTML=out
+ if(id==='precision')widget('Decimal places',1,2,1,1,draw,0)
+ draw(id==='precision'?1:2)
+ })
 }
 
-const el=s=>document.getElementById(s);let at=0;
-function show(k){at=(k+rows.length)%rows.length;const r=rows[at];rows.forEach((v,j)=>el('case'+j).setAttribute('aria-pressed',j===at));el('headline').textContent=r.title;el('scope').textContent=r.kind+'   /   '+r.chapter;el('read').textContent=r.caption;el('counter').textContent=(at+1)+' of '+rows.length;el('explain').textContent=r.narration;draw(at);if(innerWidth<901)el('choices').scrollLeft=el('case'+at).offsetLeft-el('choices').offsetLeft}
-rows.forEach((v,j)=>el('case'+j).onclick=()=>show(j));el('prev').onclick=()=>show(at-1);el('next').onclick=()=>show(at+1);[0,1].forEach(j=>el('pick'+j).onclick=()=>el('result').textContent=(j===key?'Correct. ':'Try again. ')+answer);show(0);</script></body></html>
+const $=s=>document.querySelector(s)
+const blue='#1f3552',green='#226861',gold='#a5650a', grey='#556780'
+const txt=(x,y,t,a='start',col=blue,size=17)=>'<text x="'+x+'" y="'+y+'" fill="'+col+'" font-size="'+size+'" text-anchor="'+a+'" font-weight="600">'+t+'</text>'
+const line=(x,y,u,v,k='#cfdae6',w=2,d='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+k+'" stroke-width="'+w+'" stroke-dasharray="'+d+'"/>'
+const dot=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="white" stroke-width="2"/>'
+const mp=()=>{let a=0.5/(1-Math.exp(-1));return a}
+function picture(g,h=220){$('#art').innerHTML='<svg viewBox="0 0 500 '+h+'" aria-hidden="true">'+g+'</svg>'}
+function table(rows){$('#rows').innerHTML=rows.map((r,i)=>'<tr id="row'+i+'">'+r.map((z,j)=>i&&j?'<td>'+z+'</td>':'<th scope="'+(i?'row':'col')+'">'+z+'</th>').join('')+'</tr>').join('')}
+function show(k){return n=>$('#'+k).innerHTML=n}
+function setup(heading,body,actions,labels,right,ref){
+ show('title')(heading);show('copy')(body);show('rs')(right);show('src')(ref)
+ show('picker')(actions.map(([k,t])=>'<button type="button" class="preset-btn" id="'+k+'">'+t+'</button>').join(''))
+ show('numbers')(labels.map(([id,t],i)=>'<div class="metric-box" id="box'+i+'"><div class="m-label">'+t+'</div><div class="m-val" id="'+id+'"></div></div>').join(''))
+ $('#controls').hidden=true
+}
+function pick(id){document.querySelectorAll('.preset-btn').forEach(b=>b.setAttribute('aria-pressed',b.id===id))}
+
+const rect=(x,y,w,h,k,r=3)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+k+'"/>'
+const widget=(name,min,max,step,v,func,scale=2)=>{
+ $('#controls').hidden=false
+ show('controls')('<div class="control-row"><label for="lever">'+name+'<span id="value">'+Number(v).toFixed(scale)+'</span></label><input id="lever" type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+v+'"></div>')
+ $('#lever').oninput=()=>{const val=+$('#lever').value;show('value')(val.toFixed(scale));func(val)}
+}
+const pairs=(data)=>data.map(([x,y],i)=>['q'+i,x])
+const metrics=data=>data.forEach((v,i)=>show('q'+i)(v))
+const panel=(title,desc,actions,labels,graph,ref,update)=>{
+ setup(title,desc,actions,pairs(labels.map(x=>[x,''])),graph,ref)
+ const select=id=>{pick(id);show('controls')('');$('#controls').hidden=true;update(id)}
+ actions.forEach(([k])=>$('#'+k).onclick=()=>select(k))
+ select(actions[0][0])
+}
+const result=(values,label,note,g,rows,ht=230)=>{
+ metrics(values);show('headline')(label);show('regimeNote')(note);picture(g,ht);table(rows)
+}
+const bars2=(a,top,xx=162,scale=246)=>a.map(([t,n,v,col],i)=>txt(5,43+i*65,t,'start',blue,16)+rect(xx,24+i*65,n*scale/top,24,col||green)+txt(493,43+i*65,v,'end',blue,16)).join('')
+const pathline=(points,k,w=3)=>'<polyline points="'+points.map(x=>x.join(',')).join(' ')+'" stroke="'+k+'" stroke-width="'+w+'" fill="none"/>'
+const trace=(a,b,y,lo,hi,offset=150,width=320)=>line(offset,y,offset+width,y,'#d0deed')+line(offset+(a-lo)/(hi-lo)*width,y,offset+(b-lo)/(hi-lo)*width,y,green,7)
+const flags=(entries)=>entries.map(([a,b],i)=>rect(4,10+i*62,490,52,i===0?'#ecf6f5':'#f3f6fa')+txt(18,42+i*62,a)+txt(480,42+i*62,b,'end',i===0?green:blue,16)).join('')
+function change(j){
+ document.querySelectorAll('.tab-btn').forEach((b,i)=>b.setAttribute('aria-selected',i===j))
+ lessons[j]()
+}
+document.querySelectorAll('.tab-btn').forEach((b,i)=>b.onclick=()=>change(i))
+change(0)
+</script></html>

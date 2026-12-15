@@ -1,72 +1,628 @@
 [
   {
-    "id": "s01_intro_card",
-    "title": "The Core Conflict: Learning Under Frozen Rules",
+    "id": "vxb0",
+    "chapter": "The tests passed. Did it learn?",
+    "chapter_start": true,
+    "action": [
+      [
+        "0",
+        "@",
+        "Test the magnitude after a known history.",
+        0.0
+      ],
+      [
+        "fifteen hundred",
+        "!t0/history",
+        "All 1,500 reports were successes.",
+        3.366333
+      ],
+      [
+        "decisions changed",
+        "box3",
+        "No decisions changed in the audit.",
+        6.670791
+      ],
+      [
+        "updating",
+        "!tests",
+        "Feedback moved the value and stayed within bounds.",
+        10.631208
+      ],
+      [
+        "barely",
+        "!amount",
+        "The update used less than one percent of its allowance.",
+        15.754958
+      ]
+    ],
+    "narration": "Seventy six tests passed. Then the system received fifteen hundred straight reports of success. How many decisions changed in the audit? Zero. The code was updating a number, just as the tests required. The change was so small that the learner barely used the room it had been given.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "af24fbd4a81309a8b1844307896547ca17b2584bd71e57522d61e63dc0ba0e78",
+    "frame": 0,
+    "frames": 569,
     "start": 0.0,
-    "mmss": "00:00",
-    "text": "Suppose a decision-support tool keeps learning from reported outcomes after release, yet must keep safety rules locked against bad shortcuts. Cap every learned adjustment at a hard bound B, and one single number suddenly controls everything. What does that bound actually protect, what does it cost when the rules are wrong, and do complex adaptive modules even beat simple learners inside it?"
+    "duration": 18.966666666666665,
+    "reading_hold": 0.0,
+    "still": "stills/vxb0.jpg",
+    "transcript": "Seventy six tests passed. Then the system received fifteen hundred straight reports of success. How many decisions changed in the audit? Zero. The code was updating a number, just as the tests required. The change was so small that the learner barely used the room it had been given."
   },
   {
-    "id": "s02_architecture_and_scope",
-    "title": "Architecture and Strict Boundaries",
-    "start": 23.898,
-    "mmss": "00:23",
-    "text": "We audited an eight-level modular system with no language model writing plans. Levels zero and seven hold hash-pinned safety rules and domain knowledge that only human releases can edit, while levels one through six handle intake, questions, planning, allocation, ranking, and bounded updates. Keep two boundaries fixed from the start: every result here is computational with no physical system tested, and no optional component earned deployment admission."
+    "id": "vxb1",
+    "chapter": "A strict boundary on ranking changes",
+    "chapter_start": true,
+    "action": [
+      [
+        "0",
+        "!t1",
+        "Two options and a fixed starting gap.",
+        0.0
+      ],
+      [
+        "twelve hundredths",
+        "box0",
+        "The initial lead is 0.12.",
+        6.336625
+      ],
+      [
+        "lower the first",
+        "~0.025,1.6,14",
+        "Move the scores toward one another.",
+        8.032166
+      ],
+      [
+        "both scores",
+        "~0.05,1.75,18",
+        "Use the full allowance on each side.",
+        13.849
+      ]
+    ],
+    "narration": "Here's why the size of a change matters. Start with two options. A fixed rule gives the first a lead of twelve hundredths. Learning can lower the first score by five hundredths and raise the second by just as much. Now move both scores toward each other as far as the rule allows.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "48cd13f1473b7aabe86dfbcdf9e644d653935f2dc6a140e849a0964f35eac784",
+    "frame": 569,
+    "frames": 536,
+    "start": 18.966666666666665,
+    "duration": 17.866666666666667,
+    "reading_hold": 0.0,
+    "still": "stills/vxb1.jpg",
+    "transcript": "Here's why the size of a change matters. Start with two options. A fixed rule gives the first a lead of twelve hundredths. Learning can lower the first score by five hundredths and raise the second by just as much. Now move both scores toward each other as far as the rule allows."
   },
   {
-    "id": "s03_2b_margin_attack",
-    "title": "Proposition 2: The Exact 2B Margin",
-    "start": 53.604,
-    "mmss": "00:53",
-    "text": "Here's the paper's central proof in action. When fixed rule scores don't read learned values and each option's bias stays within plus or minus B, learning can swap two options only if their rule scores sit within two B. With B at five hundredths, any gap above one tenth is locked tight: under fabricated success reports, bounded learners chose the bad option zero times, while unbounded Thompson sampling picked it eight hundred fourteen times out of fifteen hundred. Now glide the gap inside two B, and protection vanishes immediately."
+    "id": "vxb2",
+    "chapter": "A strict boundary on ranking changes",
+    "chapter_start": false,
+    "action": [
+      [
+        "0",
+        "!gap",
+        "The remaining lead is 0.02.",
+        0.0
+      ],
+      [
+        "fixed scores",
+        "copy",
+        "The fixed scores must be independent of learned values.",
+        6.410875
+      ],
+      [
+        "move the starting",
+        "~0.10,1.5,14",
+        "Start exactly at twice the bound.",
+        9.863875
+      ],
+      [
+        "tie",
+        "headline",
+        "At equality a tie is possible.",
+        15.544541
+      ],
+      [
+        "little lower",
+        "~0.08,1,12",
+        "Go below the boundary and the ranking can reverse.",
+        16.621291
+      ]
+    ],
+    "narration": "The first option still leads by two hundredths. That remaining gap is a guarantee as long as the fixed scores themselves don't depend on learning. Now move the starting lead down to a tenth. At that exact boundary the adjustments can produce a tie. Move a little lower and the order can reverse.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "f053297ca1a6b42bff64182636fd7c89c10086e8854e8867f65662b46ae4dc7d",
+    "frame": 1105,
+    "frames": 590,
+    "start": 36.833333333333336,
+    "duration": 19.666666666666668,
+    "reading_hold": 0.0,
+    "still": "stills/vxb2.jpg",
+    "transcript": "The first option still leads by two hundredths. That remaining gap is a guarantee as long as the fixed scores themselves don't depend on learning. Now move the starting lead down to a tenth. At that exact boundary the adjustments can produce a tie. Move a little lower and the order can reverse."
   },
   {
-    "id": "s04_2b_wrong_prior",
-    "title": "The Flip Side: Locked Wrong Priors",
-    "start": 88.806,
-    "mmss": "01:28",
-    "text": "That exact same proof cuts both ways. Switch to a scenario where the fixed rule is mistakenly wrong, and push the gap beyond two B. Now even thousands of honest outcome reports can never lift the better option into first place. In simulation, that locked prior cost nearly three tenths in regret against Thompson sampling, which means prior rules outside two B have to be validated independently."
+    "id": "vxb3",
+    "chapter": "A strict boundary on ranking changes",
+    "chapter_start": false,
+    "action": [
+      [
+        "0",
+        "!wrong",
+        "Suppose the fixed rule favors the wrong option.",
+        0.0
+      ],
+      [
+        "better option",
+        "rows",
+        "The better option starts behind.",
+        4.839125
+      ],
+      [
+        "perfect feedback",
+        "box3",
+        "A gap of 0.12 still leaves a lead of 0.02.",
+        8.997541
+      ],
+      [
+        "locks",
+        "regimeNote",
+        "Rank protection preserves a sufficiently large mistake.",
+        14.678208
+      ]
+    ],
+    "narration": "That sounds reassuring until we discover a mistake in the original rule. Put the better option in second place, and restore the larger gap. Even perfect feedback can't move it into first. The same limit that protects a good decision also locks in a sufficiently large error.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "8f481a581597752d8c9dd043279073ed1c5be1fd6230d6dcb9921fb8ee044250",
+    "frame": 1695,
+    "frames": 547,
+    "start": 56.5,
+    "duration": 18.233333333333334,
+    "reading_hold": 0.0,
+    "still": "stills/vxb3.jpg",
+    "transcript": "That sounds reassuring until we discover a mistake in the original rule. Put the better option in second place, and restore the larger gap. Even perfect feedback can't move it into first. The same limit that protects a good decision also locks in a sufficiently large error."
   },
   {
-    "id": "s05_silent_bug_and_mutants",
-    "title": "Passing 76 Tests While Changing Zero Decisions",
-    "start": 115.2,
-    "mmss": "01:55",
-    "text": "Before this audit, the released code passed all seventy-six tests in its registry, including a check that feedback engaged learning. Yet after fifteen hundred straight successes, the released rule reached less than one percent of its bound and changed zero decisions, because accidental double retention shrank its scale a thousandfold. Mutation testing exposed a second blind spot: authored mutants caught ninety-eight percent, yet exhaustive scans found one hundred twenty-seven unexercised material-limit thresholds."
+    "id": "vxb4",
+    "chapter": "A strict boundary on ranking changes",
+    "chapter_start": false,
+    "action": [
+      [
+        "0",
+        "!sim",
+        "Compare simulated selections under fabricated reports.",
+        0.0
+      ],
+      [
+        "never picked",
+        "row1",
+        "Bounded learner  ·  Zero target selections in 1,500.",
+        5.07425
+      ],
+      [
+        "eight hundred",
+        "row2",
+        "Thompson sampling  ·  814 target selections in 1,500.",
+        10.17325
+      ],
+      [
+        "inside",
+        "regimeNote",
+        "At a gap of 0.03 the target can win.",
+        11.881208
+      ]
+    ],
+    "narration": "We can see the distinction in the simulation. With the larger gap, the bounded learner never picked the target of the false reports. A different learner picked it more than eight hundred times. Move inside the protected range, and the target can win again. The bound tells us exactly where its promise ends.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "e46a2bcd9e0f157a52bee2c1de51ee9c5eb991b24617b81bf5cd501aa069d8a3",
+    "frame": 2242,
+    "frames": 585,
+    "start": 74.73333333333333,
+    "duration": 19.5,
+    "reading_hold": 0.0,
+    "still": "stills/vxb4.jpg",
+    "transcript": "We can see the distinction in the simulation. With the larger gap, the bounded learner never picked the target of the false reports. A different learner picked it more than eight hundred times. Move inside the protected range, and the target can win again. The bound tells us exactly where its promise ends."
   },
   {
-    "id": "s06_clipping_trap",
-    "title": "Why Independent Clipping Broke Learning",
-    "start": 148.122,
-    "mmss": "02:28",
-    "text": "In the first full-loop simulation and in the Hope module, another subtle failure appeared. Drag a shared negative offset below minus five hundredths, and watch what independent clipping does: every single action gets pinned flat at the lower bound, wiping out all ranking differences in over seventy-two percent of multi-option episodes. Subtracting the mean across eligible actions before clipping, called a centered read, restores clean contrasts inside the exact same envelope."
+    "id": "vxb5",
+    "chapter": "Why useful updates can disappear",
+    "chapter_start": true,
+    "action": [
+      [
+        "0",
+        "!t0",
+        "Return to the 76 tests.",
+        0.0
+      ],
+      [
+        "did both",
+        "art",
+        "A movement check and a bounds check both pass.",
+        6.42325
+      ],
+      [
+        "twice",
+        "!amount",
+        "The retention factor was applied twice.",
+        8.836625
+      ],
+      [
+        "one percent",
+        "box2",
+        "The adjustment reaches 0.87% of its bound.",
+        11.027208
+      ],
+      [
+        "predicted value",
+        "regimeNote",
+        "Test the predicted magnitude after a known history.",
+        17.5
+      ]
+    ],
+    "narration": "Now return to the silent update. The old check asked whether a value changed and stayed within bounds. It did both. Applying a retention factor twice held the value below one percent of its allowance after all those successes. A stronger test would check the amount of change against a predicted value.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "5730d10a71a523f510b888cc57364af8f28fbc3c010f36b108b053c1ca8200ff",
+    "frame": 2827,
+    "frames": 585,
+    "start": 94.23333333333333,
+    "duration": 19.5,
+    "reading_hold": 0.0,
+    "still": "stills/vxb5.jpg",
+    "transcript": "Now return to the silent update. The old check asked whether a value changed and stayed within bounds. It did both. Applying a retention factor twice held the value below one percent of its allowance after all those successes. A stronger test would check the amount of change against a predicted value."
   },
   {
-    "id": "s07_ijk_explorer",
-    "title": "Experiments I, J, and K: Simple Learners Held the Lead",
-    "start": 177.9,
-    "mmss": "02:57",
-    "text": "Now let's inspect the three pre-specified full-loop studies on fresh histories, measured in expected net utility per episode. In Experiment I, the original full system scored nearly three hundredths below a simple keyed moving average. Switch to Experiment J's ablations: centering and auditing fixed every invalid allocation and lifted the full system by over two hundredths, yet it still trailed a simple keyed Beta baseline. Finally, in Experiment K's shared-preference setting, full minus a simple pooled moving average crossed zero, showing no established advantage."
+    "id": "vxb6",
+    "chapter": "Why useful updates can disappear",
+    "chapter_start": false,
+    "action": [
+      [
+        "0",
+        "!t2",
+        "Start with three different corrections.",
+        0.0
+      ],
+      [
+        "downward shift",
+        "~-0.12,1.15,20",
+        "Move all three down by the same amount.",
+        7.153458
+      ],
+      [
+        "differences",
+        "row2",
+        "The raw values still differ.",
+        8.539583
+      ],
+      [
+        "same lower",
+        "box2",
+        "Direct clipping leaves one distinct correction.",
+        15.136125
+      ]
+    ],
+    "narration": "There's a second way for useful information to disappear. Start with three different corrections. Give them all the same downward shift. Their differences haven't changed. But once we trim each one to the allowed range, all three can land on the same lower limit. Watch the bars flatten.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "3829d88195c2951d01a1629aad9c2022ca60b3b36c6f2624557348917f2513f1",
+    "frame": 3412,
+    "frames": 556,
+    "start": 113.73333333333333,
+    "duration": 18.533333333333335,
+    "reading_hold": 0.0,
+    "still": "stills/vxb6.jpg",
+    "transcript": "There's a second way for useful information to disappear. Start with three different corrections. Give them all the same downward shift. Their differences haven't changed. But once we trim each one to the allowed range, all three can land on the same lower limit. Watch the bars flatten."
   },
   {
-    "id": "s08_admission_collapse",
-    "title": "The Collinear Admission Blind Spot",
-    "start": 217.83,
-    "mmss": "03:37",
-    "text": "Component admission uncovered one more surprise. A leave-one-out Brier rule kept false alarms down at just over one percent across five useless solvers, and admitted one strong solver over eighty-three percent of the time. Put two nearly identical strong solvers in the same pool, though, and admission collapsed to just two percent. Dropping one duplicate leaves the other behind, so leave-one-out can't tell uselessness from redundancy."
+    "id": "vxb7",
+    "chapter": "Why useful updates can disappear",
+    "chapter_start": false,
+    "action": [
+      [
+        "0",
+        "!center",
+        "Remove the common shift before clipping.",
+        0.0
+      ],
+      [
+        "visible",
+        "art",
+        "The three distinct corrections return.",
+        7.128708
+      ],
+      [
+        "seventy percent",
+        "rows",
+        "All options hit the floor in 72.1% of primary multi-option episodes.",
+        13.72525
+      ],
+      [
+        "simple alternative",
+        "box3",
+        "Can the corrected system beat a simple rule?",
+        20.717833
+      ]
+    ],
+    "narration": "Take away the average correction before trimming the values. The common shift disappears, and the differences are visible again. That matters because the original system hit the lower limit on every option in more than seventy percent of simulated episodes with several choices. Does recovering the differences make it better than a simple alternative?",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "041b66a1abed2a2793937276a29c4897663fff7e6fcde1ff3b2151c8e1602165",
+    "frame": 3968,
+    "frames": 688,
+    "start": 132.26666666666668,
+    "duration": 22.933333333333334,
+    "reading_hold": 0.0,
+    "still": "stills/vxb7.jpg",
+    "transcript": "Take away the average correction before trimming the values. The common shift disappears, and the differences are visible again. That matters because the original system hit the lower limit on every option in more than seventy percent of simulated episodes with several choices. Does recovering the differences make it better than a simple alternative?"
   },
   {
-    "id": "s09_quiz_and_browser",
-    "title": "Checking Understanding and Exploring Passages",
-    "start": 246.216,
-    "mmss": "04:06",
-    "text": "You can test every concept interactively right in the browser. Click an answer on the twelve-item transfer quiz for immediate feedback on core theorems, scope boundaries, and engineering transfer cases. Below it, type any topic like Proposition 2 into the passage browser to jump straight to plain-language explanations, evidence labels, and explicit nonclaims for all twenty-eight passages."
+    "id": "vxb8",
+    "chapter": "A repair and a stronger comparison",
+    "chapter_start": true,
+    "action": [
+      [
+        "0",
+        "!t3",
+        "A simple moving average supplies the first comparison.",
+        0.0
+      ],
+      [
+        "cost",
+        "box2",
+        "Questions reduce the score.",
+        4.603958
+      ],
+      [
+        "left of zero",
+        "art",
+        "Negative differences favor the alternative.",
+        7.103958
+      ],
+      [
+        "first experiment",
+        "box1",
+        "Experiment I  ·  The whole interval is below zero.",
+        10.977708
+      ]
+    ],
+    "narration": "Let's compare the full system with a simple moving average. The scores include the cost of asking questions. A point to the left of zero means the full system did worse. In the first experiment the entire interval is to the left. Now we have a baseline for judging the repair.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "135850a6c13b537a77d0de1344bb6d6ad169e7dcb21b050c6079c384338e7dfa",
+    "frame": 4656,
+    "frames": 543,
+    "start": 155.2,
+    "duration": 18.1,
+    "reading_hold": 0.0,
+    "still": "stills/vxb8.jpg",
+    "transcript": "Let's compare the full system with a simple moving average. The scores include the cost of asking questions. A point to the left of zero means the full system did worse. In the first experiment the entire interval is to the left. Now we have a baseline for judging the repair."
   },
   {
-    "id": "s10_outro_card",
-    "title": "Four Engineering Takeaways and Open Artifacts",
-    "start": 271.77,
-    "mmss": "04:31",
-    "text": "Four practical priorities stand out: test update magnitude rather than plumbing alone, center adjustments before clipping, benchmark against strong keyed and pooled simple learners inside the same bound, and test correlated components as groups. Because simple learners inherit the exact same two-B protection from the bound, complex modules have to earn their keep on decision quality. All code, minimal verification data, and Zenodo archives are open at the links on screen."
+    "id": "vxb9",
+    "chapter": "A repair and a stronger comparison",
+    "chapter_start": false,
+    "action": [
+      [
+        "0",
+        "!revision",
+        "Compare the new system with the old system.",
+        0.0
+      ],
+      [
+        "two hundredths",
+        "box0",
+        "The revision gains 0.0212 in simulated utility.",
+        4.220291
+      ],
+      [
+        "change only",
+        "!simple",
+        "Keep the revised system and change its opponent.",
+        7.029708
+      ],
+      [
+        "other side",
+        "box1",
+        "The interval is now entirely negative.",
+        14.455458
+      ]
+    ],
+    "narration": "Switch to the revised version. Against the old system, it gains just over two hundredths in expected net utility. Change only the comparison, this time to a simple learner that discounts older evidence. The interval moves to the other side of zero. Improving on the old code was the easier test.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "c3825431a9edadb55c483b0959d33cab8bcf565f6b17d2295585b4469247b863",
+    "frame": 5199,
+    "frames": 585,
+    "start": 173.3,
+    "duration": 19.5,
+    "reading_hold": 0.0,
+    "still": "stills/vxb9.jpg",
+    "transcript": "Switch to the revised version. Against the old system, it gains just over two hundredths in expected net utility. Change only the comparison, this time to a simple learner that discounts older evidence. The interval moves to the other side of zero. Improving on the old code was the easier test."
+  },
+  {
+    "id": "vxb10",
+    "chapter": "A repair and a stronger comparison",
+    "chapter_start": false,
+    "action": [
+      [
+        "0",
+        "!pooled",
+        "Pool the reports in a shared-preference setting.",
+        0.0
+      ],
+      [
+        "crosses zero",
+        "art",
+        "Here the interval includes zero.",
+        8.72525
+      ],
+      [
+        "uncertain",
+        "box3",
+        "The comparison remains unresolved.",
+        11.509916
+      ],
+      [
+        "separate",
+        "regimeNote",
+        "An interval crossing zero leaves both directions possible.",
+        17.302
+      ]
+    ],
+    "narration": "In the last experiment the simulated users share preferences. A simple learner can pool their reports. Here the interval for the difference crosses zero. The study leaves the ordering uncertain. That's a different outcome from the clear losses in the earlier comparisons, and worth keeping separate.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "6d9501c7ce5da6e3dbc0d1c0dc61ed6c751f72cb1c09250b83440dbed15bd8e5",
+    "frame": 5784,
+    "frames": 567,
+    "start": 192.8,
+    "duration": 18.9,
+    "reading_hold": 0.0,
+    "still": "stills/vxb10.jpg",
+    "transcript": "In the last experiment the simulated users share preferences. A simple learner can pool their reports. Here the interval for the difference crosses zero. The study leaves the ordering uncertain. That's a different outcome from the clear losses in the earlier comparisons, and worth keeping separate."
+  },
+  {
+    "id": "vxb11",
+    "chapter": "When two useful components look unnecessary",
+    "chapter_start": true,
+    "action": [
+      [
+        "0",
+        "!t4",
+        "Test how much is lost when one component is removed.",
+        0.0
+      ],
+      [
+        "on its own",
+        "box0",
+        "One strong solver often passes.",
+        6.25
+      ],
+      [
+        "near",
+        "copy",
+        "!two Add a second solver with similar information.",
+        10.383666
+      ],
+      [
+        "leaves",
+        "art",
+        "The copy remains available after removal.",
+        13.465333
+      ]
+    ],
+    "narration": "There's one last surprise. Suppose we judge a component by how much the system gets worse when we remove it. On its own, a useful component often passes that test. Put a near copy beside it. Removing one now leaves almost the same information available from the other.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "9cf7de23daccf961306080a7908c8d78998b203e8840b4d810962965a839f503",
+    "frame": 6351,
+    "frames": 543,
+    "start": 211.7,
+    "duration": 18.1,
+    "reading_hold": 0.0,
+    "still": "stills/vxb11.jpg",
+    "transcript": "There's one last surprise. Suppose we judge a component by how much the system gets worse when we remove it. On its own, a useful component often passes that test. Put a near copy beside it. Removing one now leaves almost the same information available from the other."
+  },
+  {
+    "id": "vxb12",
+    "chapter": "When two useful components look unnecessary",
+    "chapter_start": false,
+    "action": [
+      [
+        "0",
+        "row2",
+        "Near duplicates  ·  Admission falls to 2.0%.",
+        0.0
+      ],
+      [
+        "removing",
+        "art",
+        "Removing one at a time can hide redundancy.",
+        5.433166
+      ],
+      [
+        "cover for",
+        "regimeNote",
+        "What would happen if both were removed?",
+        9.97525
+      ],
+      [
+        "prediction changes",
+        "box3",
+        "No optional component earned deployment admission.",
+        14.702958
+      ]
+    ],
+    "narration": "The admission rate drops from more than eighty percent to just two percent. That drop tells us why removing components one at a time can be misleading. Two useful components can cover for each other. A natural follow up would remove them together and check how much the prediction changes.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "477e5bbf291b21bb5a615726aa612964257ce1349c8e4199c60a530319afc757",
+    "frame": 6894,
+    "frames": 503,
+    "start": 229.8,
+    "duration": 16.766666666666666,
+    "reading_hold": 0.0,
+    "still": "stills/vxb12.jpg",
+    "transcript": "The admission rate drops from more than eighty percent to just two percent. That drop tells us why removing components one at a time can be misleading. Two useful components can cover for each other. A natural follow up would remove them together and check how much the prediction changes."
+  },
+  {
+    "id": "vxb13",
+    "chapter": "When two useful components look unnecessary",
+    "chapter_start": false,
+    "action": [
+      [
+        "0",
+        "!take",
+        "Which checks belong in a test suite?",
+        0.0
+      ],
+      [
+        "size",
+        "art",
+        "Check magnitude, ordering and the comparison.",
+        3.428208
+      ],
+      [
+        "wrong option",
+        "box3",
+        "A protected ranking can still be wrong.",
+        7.957916
+      ],
+      [
+        "simple learner",
+        "art",
+        "Use a simple learner under the same bound.",
+        12.017333
+      ],
+      [
+        "simulations",
+        "regimeNote",
+        "These findings concern computational tests.",
+        15.903458
+      ]
+    ],
+    "narration": "I'd take three checks back to the original test suite. Measure the size of an update after a known history. Try the ranking guarantee with the wrong option in first place. And compare the repaired system with a simple learner under the same cap. The evidence here comes from simulations, and no optional component earned admission for deployment.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 1.65,
+    "digest": "492bd56bbe38f52467de310fa62f7d76cf8c86ac0490711d5c58851869e27c2d",
+    "frame": 7397,
+    "frames": 669,
+    "start": 246.56666666666666,
+    "duration": 22.3,
+    "reading_hold": 0.0,
+    "still": "stills/vxb13.jpg",
+    "transcript": "I'd take three checks back to the original test suite. Measure the size of an update after a known history. Try the ranking guarantee with the wrong option in first place. And compare the repaired system with a simple learner under the same cap. The evidence here comes from simulations, and no optional component earned admission for deployment."
   }
 ]

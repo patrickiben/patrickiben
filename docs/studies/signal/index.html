@@ -1,67 +1,334 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Emotion and vision | Patrick Iben</title><style>*{box-sizing:border-box}body{margin:0;background:#0f1e33;color:#f4f7fc;font:19px/1.5 'Avenir Next',Arial,sans-serif;--accent:#bddfff}a{color:var(--accent);text-underline-offset:4px}button,summary,a{cursor:pointer}button{font:inherit;text-align:left;background:transparent;color:inherit;border:0;padding:9px 13px}button:hover,a:hover,summary:hover{color:white;background:#304661}button[aria-pressed=true]{color:#0d1929;background:var(--accent);font-weight:600}:focus-visible{outline:3px solid orange;outline-offset:3px}header,nav,.foot{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between;align-items:center}header{padding:16px 0;border-bottom:1px solid #4e627b}header a{text-decoration:none}main{max-width:1520px;padding:0 4% 5%;margin:auto}h1,h2,h3,p{margin:0}h1{font-size:clamp(34px,4vw,65px);line-height:1.12;letter-spacing:-.035em;font-weight:500;margin:28px 0}h2{font-size:clamp(26px,2.5vw,38px);font-weight:500;line-height:1.18}h3{font-size:21px;color:var(--accent)}.workspace{display:grid;grid-template-columns:minmax(240px,1fr) 3fr;gap:3.5vw;align-items:start}.case{display:flex;align-items:center;min-height:42px;width:100%;padding:6px 15px;font-size:18px;line-height:1.18}.case:nth-child(3n+1){border-top:1px solid #526785}.case span{width:44px;font-variant-numeric:tabular-nums}.case:nth-child(3n+1) span{font-weight:bold}figure{margin:0;min-width:0}svg{width:100%;display:block;max-height:332px;background:#172c47;margin:15px 0}#scope{color:var(--accent);font-size:19px;margin-bottom:7px}#read{font-size:23px;line-height:1.35;min-height:3em;max-width:74ch}.foot{padding-top:12px}section,details{margin-top:30px;padding:22px 0;border-top:1px solid #526785}details p,section p{max-width:75ch;margin:10px 0}#check button,.foot button{border:1px solid #6f869e;margin:6px 0}#check button{display:block}#result{color:var(--accent)}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:8px;background:#0f1e33;padding:10px}.print{display:none}.catalog{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:36px 0}.catalog a{display:block;text-decoration:none}.catalog img{display:block;width:100%;margin-bottom:12px}.catalog p{margin:6px 0}.catalog h2{font-size:27px}.catalog a:hover h2{text-decoration:underline}@media(max-width:900px){.workspace,.catalog{display:block}.catalog a{margin:26px 0}.case{width:auto;white-space:nowrap;min-height:44px;border:0!important}#choices{display:flex;overflow:auto;margin-bottom:18px;padding:6px}#read{font-size:20px}body{font-size:17px}nav,header{gap:12px}svg{margin:12px 0}h1{margin:20px 0}}@media print{body{background:white;color:black;font-size:13pt;--accent:black}main{display:none}.print{display:block}h1{font-size:28pt}h2{font-size:16pt;margin:1em 0 .3em}p{line-height:1.35}a{color:black;font-size:11pt}.print div{break-inside:avoid}.deck main{display:block}.deck header,.deck .foot,.deck #choices,.deck section,.deck details,.deck .print,.deck h1{display:none}.deck .workspace{display:block}.deck{background:#0f1e33;color:white;--accent:#d6e8ff}.deck figure{padding:45px 65px}.deck svg{max-height:390px}.deck #read{font-size:24px}}</style><body style="--accent:#ffb6aa"><a class="skip" href="#lesson">Skip to lesson</a><main><header><a href="../index.html">Patrick Iben / Research lessons</a><nav aria-label="Lesson resources"><a href="transcript.html">Reading guide</a><a href="summary.pdf">One page</a><a href="slides.pdf">Slides</a><a href="#check">Practice</a></nav></header>
-<h1>Evidence from the left amygdala</h1><div class="workspace" id="lesson" tabindex="-1"><div id="choices" role="group" aria-label="Examples"><button class="case" id="case0" aria-pressed="false"><span>01</span>Prediction</button><button class="case" id="case1" aria-pressed="false"><span>02</span>Baseline</button><button class="case" id="case2" aria-pressed="false"><span>03</span>Two checks</button><button class="case" id="case3" aria-pressed="false"><span>04</span>Movie</button><button class="case" id="case4" aria-pressed="false"><span>05</span>Scale</button><button class="case" id="case5" aria-pressed="false"><span>06</span>Another model</button><button class="case" id="case6" aria-pressed="false"><span>07</span>Control</button><button class="case" id="case7" aria-pressed="false"><span>08</span>Left</button><button class="case" id="case8" aria-pressed="false"><span>09</span>Right</button><button class="case" id="case9" aria-pressed="false"><span>10</span>Compare</button><button class="case" id="case10" aria-pressed="false"><span>11</span>Scope</button><button class="case" id="case11" aria-pressed="false"><span>12</span>Practice</button></div>
-<figure aria-live="polite"><div id="scope"></div><h2 id="headline"></h2><svg role="img" aria-labelledby="headline" aria-describedby="read" viewBox="0 0 820 307"></svg><figcaption id="read"></figcaption><div class="foot"><button id="prev">Previous</button><span id="counter"></span><button id="next">Next</button></div></figure></div>
-<details><summary>Explain this example</summary><p id="explain"></p></details>
-<section id="check"><h2>Check your reasoning</h2><p>Does an estimated correlation of −0.28 establish that the models disagree?</p><button id="pick0">Yes, the point estimate is negative.</button><button id="pick1">No, the interval extends across zero.</button><p id="result" role="status"></p></section>
-<section><h2>Follow the evidence</h2><p>Movie analysis and Figure 3. The diagrams use teaching examples or reported summaries. The original analysis is documented separately.</p><nav aria-label="Sources"><a href="https://doi.org/10.5281/zenodo.21422754">Paper</a> <a href="https://github.com/patrickiben/amygdala-invariance/tree/main/education">Full companion</a> <a href="https://github.com/patrickiben/amygdala-invariance/blob/main/education/STUDY_GUIDE.pdf">Study guide</a> <a href="https://github.com/patrickiben/amygdala-invariance">Repository</a></nav></section></main>
-<article class="print">Patrick Iben / Research lessons<h1>Evidence from the left amygdala</h1><div><h2>Start with an object model</h2><p>The object model supplies a visual baseline for the model trained to recognize emotion.</p></div><div><h2>Compare a visual region</h2><p>The first model added 0.0009 in R² in the left amygdala and 0.0105 in fusiform cortex during the movie study.</p></div><div><h2>Where is zero relative to the line?</h2><p>Agreement between two affect encoders in the left amygdala was −0.28 with a 95% bootstrap interval from −0.74 to 0.10.</p></div><div><h2>Keep the measurement in view</h2><p>Fusiform agreement was 0.79 with an interval from 0.39 to 0.97. The interpretation is specific to the tested models and measurements.</p></div><h2>Practice</h2><p>Does an estimated correlation of −0.28 establish that the models disagree?</p><h2>Answer</h2><p>The reported interval runs from −0.74 to 0.10. It includes zero and weak positive values. A negative point estimate alone cannot establish reliable divergence.</p><h2>Source</h2><a href="https://doi.org/10.5281/zenodo.21422754">Movie analysis and Figure 3</a> &nbsp; <a href="https://github.com/patrickiben/amygdala-invariance/tree/main/education">Full companion</a> &nbsp; <a href="https://patrickiben.github.io/patrickiben/studies/signal/">Explore online</a></article><script>const id="signal",rows=[{"id": "signal0", "button": "Prediction", "title": "What did the model recognize?", "caption": "A movie contains faces, movement and many other clues. Predicting a response leaves several explanations open.", "narration": "Imagine a model trained to recognize emotion in pictures. It predicts some of the activity measured in a viewer's brain as they watch a movie. What did we just learn? It might be tempting to answer immediately, but think about all the other visual clues the model could have picked up along the way.", "chapter": "Prediction and interpretation", "chapter_start": true, "pause_after": 1.3, "action": "click #case0", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Teaching example"}, {"id": "signal1", "button": "Baseline", "title": "Start with an object model", "caption": "A matched visual model supplies a reference. Ask whether the affect model explains anything extra.", "narration": "Bring in a second model trained to recognize objects. Both models have seen a lot of visual structure. If they make equally good predictions, the success of the first model alone gives us little reason to single out emotion as the explanation. We need to measure what that model adds.", "chapter": "Prediction and interpretation", "chapter_start": false, "pause_after": 1.3, "action": "click #case1", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Teaching example"}, {"id": "signal2", "button": "Two checks", "title": "What would stronger evidence look like?", "caption": "The study asks for an advantage over a matched baseline and convergence across independent affect encoders.", "narration": "The study asks for two things. First, can a model trained on emotion improve on the matched visual comparison? Second, does the pattern hold up when we use a different model trained to recognize emotion? The point of that second check is to find out how much depends on our choice of model.", "chapter": "Prediction and interpretation", "chapter_start": false, "pause_after": 1.3, "action": "click #case2", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Teaching example"}, {"id": "signal3", "button": "Movie", "title": "A small increment in the left amygdala", "caption": "The first model added 0.0009 in R\u00b2 over the object comparison in the movie analysis.", "narration": "Start with the movie experiment. In the left amygdala, the first model added a small but statistically significant amount of explained variation. That's a result worth keeping. The question now is whether we can safely carry the interpretation from this particular model over to the broader idea it was trained to recognize.", "chapter": "Check another model", "chapter_start": true, "pause_after": 1.3, "action": "click #case3", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "signal4", "button": "Scale", "title": "Compare a visual region", "caption": "The corresponding increment in fusiform cortex was 0.0105. Both bars use the same scale.", "narration": "Place that gain next to the one in a visual region called the fusiform cortex. Using the same scale for both bars makes the difference easy to see. The visual region has roughly ten times the gain. A result can be detectable in a statistical test and still be small on the scale of the comparison.", "chapter": "Check another model", "chapter_start": false, "pause_after": 1.3, "action": "click #case4", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "signal5", "button": "Another model", "title": "Look for agreement across people", "caption": "Compare the two models\u2019 unique contributions across participants. Each model supplies one value per person.", "narration": "Now switch to the second check. For each person, ask how much each of the two emotion models contributes beyond the comparison. Do the people with a larger contribution from one model also tend to show a larger contribution from the other? That's an agreement question, and it uses a different statistic.", "chapter": "Check another model", "chapter_start": false, "pause_after": 1.3, "action": "click #case5", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "signal6", "button": "Control", "title": "Read the positive control", "caption": "Fusiform correlation 0.79 with a 95% bootstrap interval from 0.39 to 0.97.", "narration": "Start with the positive control. The dot gives the estimated correlation, and the line shows its uncertainty. In the visual region, that entire line falls to the right of zero. This tells us that the comparison can detect agreement somewhere in these data. It doesn't promise the same precision everywhere.", "chapter": "Read the intervals", "chapter_start": true, "pause_after": 1.3, "action": "click #case6", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "signal7", "button": "Left", "title": "Where is zero relative to the line?", "caption": "Left amygdala correlation \u22120.28 with a 95% bootstrap interval from \u22120.74 to 0.10.", "narration": "Select the left amygdala. The dot has moved to the negative side, but the interval reaches across zero. If you covered up the line and reported only the dot, you might tell a story about models that reliably disagree. The uncertainty here gives us good reason to resist that story.", "chapter": "Read the intervals", "chapter_start": false, "pause_after": 1.3, "action": "click #case7", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "signal8", "button": "Right", "title": "Another interval crosses zero", "caption": "Right amygdala correlation near zero with a 95% bootstrap interval from \u22120.63 to 0.59.", "narration": "Try the right side as well. The estimate is close to zero, and the interval includes a wide range of possibilities on both sides. Failure to establish reliable agreement leaves uncertainty about the underlying relationship. It doesn't mean we measured an exact absence of agreement in the population.", "chapter": "Read the intervals", "chapter_start": false, "pause_after": 1.3, "action": "click #case8", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "signal9", "button": "Compare", "title": "Separate the two questions", "caption": "A detectable increment from one model can coexist with uncertain agreement across models.", "narration": "Put the two checks side by side. The small improvement from the first model is still there. What's missing is the evidence that this improvement reflects a signal shared reliably across the different models of emotion. Those statements fit together because they answer different questions about the same experiment.", "chapter": "What can we conclude?", "chapter_start": true, "pause_after": 1.3, "action": "click #case9", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "signal10", "button": "Scope", "title": "Keep the measurement in view", "caption": "The lesson focuses on the movie analysis. The paper also examines face responses, individual neurons and audio.", "narration": "The paper also looks at faces, individual neurons, and sound. Each analysis has its own measurement and comparison, so we shouldn't turn this one correlation into a claim about everything the amygdala does. Our question here concerns the evidence from images and the particular models the researchers tested.", "chapter": "What can we conclude?", "chapter_start": false, "pause_after": 1.3, "action": "click #case10", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Study evidence"}, {"id": "signal11", "button": "Practice", "title": "What would you report?", "caption": "Keep the small increment, its baseline and the uncertainty about convergence together.", "narration": "Try explaining this figure to a friend without using the phrase, the brain reads emotion. Start with the model that improved prediction, name what it beat, and say what happened with the independent check. Then point to the interval that kept you from drawing a stronger conclusion. That's a much more useful account of the evidence.", "chapter": "What can we conclude?", "chapter_start": false, "pause_after": 1.3, "action": "click #case11", "edge_voice": "en-US-AndrewMultilingualNeural", "edge_rate": "+1%", "kind": "Interpretation"}],answer="The reported interval runs from \u22120.74 to 0.10. It includes zero and weak positive values. A negative point estimate alone cannot establish reliable divergence.",key=1;
-function draw(i){
- const c='var(--accent)',w='#f6f7fc',p='#ffcc84',t='#b7cae0',dim='#405570';
- let out='';
- const text=(x,y,s,z=27,fill=w,anchor='middle')=>out+='<text x="'+x+'" y="'+y+'" font-size="'+z+'" fill="'+fill+'" text-anchor="'+anchor+'">'+s+'</text>';
- const line=(a,b,x,y,color=dim,q=3)=>out+='<path d="M'+a+' '+b+'L'+x+' '+y+'" stroke="'+color+'" stroke-width="'+q+'"/>';
- const rect=(x,y,width,height,col)=>out+='<rect x="'+x+'" y="'+y+'" width="'+width+'" height="'+height+'" fill="'+col+'"/>';
- const circ=(x,y,r,fill)=>out+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'"/>';
- function stack(head,labels){text(410,45,head,29,c);labels.forEach((v,n)=>{let y=106+n*75;line(50,y+20,770,y+20);text(55,y,v[0],26,t,'start');text(765,y,v[1],30,w,'end')})}
- function bars(head,items,max,suffix=''){text(410,45,head,29,t);items.forEach(([lab,num,show],k)=>{let y=104+k*81;text(35,y,lab,25,w,'start');rect(285,y-20,370,20,dim);rect(285,y-20,370*num/max,20,k?c:w);text(785,y,show??num+suffix,28,w,'end')})}
- if(id==='trials'){
- if(i<=2){let a=[...['ABBAAB','ABBAAB','AAABBB'][i]],n=0;text(410,43,'Six sites in a line',27,t);a.forEach((v,j)=>{let x=85+j*130;if(j){let cross=v!=a[j-1];n+=cross;line(x-95,145,x-35,145,i&&cross?p:dim,i&&cross?10:5)}circ(x,145,36,v=='A'?c:w);text(x,156,v,31,'#102238')});text(410,258,i?n+' of 5 links cross arms':'How many links cross arms?',33,i?p:w)}
- else if(i==3||i==4)stack('Lower overall estimation error',[['Contamination',i==3?'0':'0.35'],['Preferred design',i==3?'Original sites':'Whole clusters'],['Target exposure','Zero across arms']])
- else if([5,7].includes(i)){text(410,40,'Crossover range in contamination strength',28,t);for(let j=0;j<=(i===7?1:0);j++){let [a,b]=[[.10,.26],[.35,.57]][j],y=106+j*82;text(34,y+8,j?'Search':'Original',26,w,'start');line(190,y,730,y);line(190+a*900,y,190+b*900,y,c,12);[a,b].forEach(k=>text(190+k*900,y-18,k.toFixed(2),24))}for(let j=0;j<=6;j++)text(190+j*90,265,(j/10).toFixed(1),24,t)}
- else if(i==6)stack('Search among site assignments',[['1','Balance the arms'],['2','Limit exposure'],['3','Check performance']])
- else if(i===8)bars('Candidate sets with lower estimated error',[['10 km',6,'6 of 8'],['50 km',8,'8 of 8']],8)
- else if(i==9||i==10)bars(i==9?'Sharp-null rejection':'Interval coverage',[['Nominal',i==9?5:95],['10 km',i==9?9.5:75.7],['50 km',i==9?13.1:71.7]],i==9?15:100,'%')
- else stack('Three design questions',[['Target','Which effect?'],['Allocation','Where can benefits travel?'],['Inference','Does coverage hold?']])
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>What did the model recognize?</title><style>
+  :root {
+    --navy: #1f2a44;
+    --navy-dark: #151e33;
+    --teal: #2b6e6a;
+    --teal-bg: #eef7f6;
+    --gold: #9a7b2b;
+    --gold-light: #e2c574;
+    --gold-bg: #fbf5e9;
+    --gold-border: #e7d4a5;
+    --slate: #54607a;
+    --bg: #f4f6fa;
+    --card: #ffffff;
+    --border: #d5dde8;
+    --good: #1d6b3c;
+    --good-bg: #eaf6ee;
+    --bad: #b42318;
+    --bad-bg: #fdeeed;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--navy);
+    line-height: 1.58;
+  }
+  header {
+    background: var(--navy);
+    color: #ffffff;
+    padding: 1.05rem 1.75rem 0.9rem;
+    border-bottom: 3px solid var(--gold);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+  .head-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .brand-kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    font-weight: 700;
+  }
+  header h1 {
+    margin: 0.15rem 0 0;
+    font-size: 1.24rem;
+    letter-spacing: -0.01em;
+  }
+  .hash-pill {
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    font-size: 0.74rem;
+    background: rgba(255, 255, 255, 0.10);
+    color: #dce3ee;
+    padding: 0.32rem 0.65rem;
+    border-radius: 6px;
+  }
+  .tabs {
+    max-width: 1180px;
+    margin: 0.8rem auto 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    padding: 0;
+    background: transparent;
+    border-bottom: none;
+  }
+  .tab-btn {
+    appearance: none;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    background: rgba(255, 255, 255, 0.11);
+    color: #e5ebf5;
+    font-weight: 600;
+    font-size: 0.86rem;
+    padding: 0.48rem 0.9rem;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .tab-btn:hover:not([aria-selected="true"]) { background: rgba(255, 255, 255, 0.20); }
+  .tab-btn[aria-selected="true"] {
+    background: var(--teal);
+    color: #ffffff;
+    border-color: var(--teal);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 0.85rem;
+    margin-bottom: 1.05rem;
+  }
+  .kpi-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--navy);
+    border-radius: 8px;
+    padding: 0.85rem 1rem;
+  }
+  .kpi-card.teal { border-top-color: var(--teal); }
+  .kpi-card.gold { border-top-color: var(--gold); }
+  .kpi-label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--slate);
+  }
+  .kpi-val {
+    font-size: 1.65rem;
+    font-weight: 800;
+    margin: 0.2rem 0 0.1rem;
+    color: var(--navy);
+  }
+  .kpi-sub {
+    font-size: 0.8rem;
+    color: var(--slate);
+  }
+  main {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 1.35rem 1.75rem 3rem;
+  }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 1.2rem;
+    align-items: start;
+  }
+  @media (max-width: 900px) {
+    .grid-2 { grid-template-columns: 1fr; }
+  }
+  .panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.15rem 1.25rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  }
+  .panel h2 {
+    margin: 0 0 0.65rem;
+    font-size: 1.16rem;
+    color: var(--navy);
+  }
+  .panel h3 {
+    margin: 0.65rem 0 0.4rem;
+    font-size: 1.02rem;
+    color: var(--navy);
+  }
+  .control-row {
+    margin-bottom: 0.85rem;
+  }
+  .control-row label {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    font-size: 0.88rem;
+    margin-bottom: 0.25rem;
+    color: #1e293b;
+  }
+  input[type="range"] {
+    width: 100%;
+    accent-color: var(--navy);
+  }
+  select, input[type="search"], textarea {
+    width: 100%;
+    padding: 0.48rem 0.65rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 0.92rem;
+    font-family: inherit;
+    background: #ffffff;
+    color: #0f172a;
+  }
+  .preset-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.55rem 0 0.95rem;
+  }
+  .preset-btn, .action-btn {
+    appearance: none;
+    border: 1px solid #bfd0e2;
+    background: #f3f7fb;
+    color: var(--navy);
+    padding: 0.38rem 0.7rem;
+    border-radius: 5px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .preset-btn:hover, .action-btn:hover { background: #e3edf7; }
+  .action-btn.primary {
+    background: var(--navy);
+    color: #ffffff;
+    border-color: var(--navy);
+  }
+  .metric-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+    gap: 0.65rem;
+    margin: 0.75rem 0;
+  }
+  .metric-box {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0.6rem 0.75rem;
+    background: #fafcfe;
+  }
+  .metric-box .m-label {
+    font-size: 0.79rem;
+    color: var(--slate);
+    letter-spacing: 0.01em;
+    font-weight: 600;
+  }
+  .metric-box .m-val {
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--navy);
+    margin-top: 0.15rem;
+    font-variant-numeric: tabular-nums;
+  }
+
+ body{font-size:17px} .panel h2{font-size:21px} .tab-btn,.preset-btn{font-size:16px}.preset-btn[aria-pressed=true]{background:var(--navy);color:white} #copy{margin:.6rem 0 1.25rem}
+ #regimeNote{background:var(--teal-bg);padding:12px 15px;border-left:4px solid var(--teal);font-weight:550}
+ .metric-box .m-label{font-size:15px}.metric-box .m-val{font-size:21px}.metric-grid{grid-template-columns:1fr 1fr}
+ table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px}
+ td,th{text-align:right;padding:6px 2px;border-bottom:1px solid var(--border)}th:first-child{text-align:left}
+ #headline{color:#205d57;font-weight:650;font-size:19px}#headline strong{font-size:23px;color:var(--navy);padding-right:8px}
+ #art svg{display:block;width:96%;margin:8px auto 10px}#src{color:var(--slate);font-size:14px;margin:16px 0 0}
+ a{color:#1c4c77}footer{margin:140px auto 36px;max-width:1140px;padding:20px}
+ @media(max-width:900px){header{position:static;padding:14px}main{padding:12px}.panel{padding:14px}.metric-grid{grid-template-columns:1fr}.grid-2>*{min-width:0}td,th{font-size:13px}}
+ </style><header><div class="head-inner"><div><div class="brand-kicker">Neuroscience  ·  Patrick Iben</div><h1>What did the model recognize?</h1></div><nav aria-label="Study resources" style="display:flex;gap:.55rem 1rem;flex-wrap:wrap;font-size:1rem"><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="transcript.html">Watch</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="summary.pdf">One page</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="slides.pdf">Slides</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="route.html">Sources</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="practice.html">Practice</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="../index.html">All studies</a></nav></div>
+ <div class="tabs" role="tablist" aria-label="Experiments"><button class="tab-btn" role="tab" id="t0">1. One scene</button><button class="tab-btn" role="tab" id="t1">2. Prediction gain</button><button class="tab-btn" role="tab" id="t2">3. Agreement</button><button class="tab-btn" role="tab" id="t3">4. Interpretation</button></div></header>
+ <main><div class="grid-2"><section class="panel"><h2 id="title"></h2><p id="copy"></p><div id="controls"></div>
+ <div class="preset-bar" id="picker"></div><div class="metric-grid" id="numbers"></div><div id="regimeNote" role="status"></div><p id="src"></p></section>
+ <section class="panel"><h2 id="rs"></h2><div id="headline"></div><div id="art"></div><table id="rows"></table></section></div></main>
+ <footer><a href="https://github.com/patrickiben/amygdala-invariance">Study and code</a> · <a href="https://github.com/patrickiben/amygdala-invariance/blob/main/education/STUDY_GUIDE.pdf">Study guide</a> · <a href="https://github.com/patrickiben/amygdala-invariance/tree/main/education">Reading companion</a></footer><script>const lessons=[scene,gain,interval,limit];
+function scene(){
+ panel('Several clues change together','Imagine a face turning toward the camera during a film. A change of expression also changes other visible details. One successful prediction can have several explanations.',[['frame','One scene'],['objectview','Visual comparison'],['twotests','Two checks']],['Stimulus','First comparison','Second comparison','Question'],'What did the model use?','Movie example  ·  A08 to A10  ·  Illustration only',id=>{
+ let movie=id==='frame',base=id==='objectview'
+ let g=''
+ for(let i=0;i<2;i++){
+ let x=i*242+15
+ g+=rect(x,15,224,152,blue)+rect(x+10,26,204,130,'#355470')+dot(x+110+i*19,92,51,'#f0d8aa')
+ g+=dot(x+91+i*22,80,4.5,blue)+dot(x+126+i*24,80,4.5,blue)+pathline([[x+91+i*22,111],[x+110+i*22,111+i*11],[x+128+i*22,111]],blue,3)+txt(x+110,198,i?'Later':'Earlier','middle')
  }
- if(id==='floor'){
- if(i<3){text(410,40,['Original tiles','Outline only','Mark only'][i],27,t);for(let j=0;j<4;j++){let x=119+j*194;if(i!=2){if(j<2)circ(x,145,62,dim);else rect(x-59,86,118,118,dim)}if(i!=1){line(x-25,145,x+25,145,w,9);if(j%2)line(x,120,x,170,w,9)}text(x,260,'Class '+(1+j%2),26,c)}}
- else if(i<10){if(i===3)stack('Original comparison',[['Observed count','7 of 81'],['Limit used','One-sided lower'],['Benchmark','4.13%']]);else{let n=i==4?30:150,m=[1,1,6,15,30,1][i-4],u=i===9?4.14:100*(1-Math.pow(.05/m,1/n));let scale=610/10;text(410,40,'One-sided 95% bounds',27,t);text(80,94,i===9?'2 / 150, original pair':('0 / '+n+'     ·     '+m+(m==1?' comparison':' comparisons')),26,w,'start');line(80,157,690,157,dim,6);line(80,157,80+scale*u,157,c,12);line(80+scale*4.13,127,80+scale*4.13,200,w);text(80+scale*4.13,232,'Benchmark 4.13%',25);text(410,282,'Upper limit   '+u.toFixed(2)+'%',29,c)}}
- else if(i===10)stack('Overlapping test sets',[['Resampled splits','10'],['Independent sets of 150','Cannot assume 10'],['Target yield','80%']])
- else stack('Before calling it a limit',[['Input','What was observable?'],['Representation','Which clues survived?'],['Selection','How many comparisons?']])
- }
- if(id==='arrows'){
- if(i<6){let r=[1,1,1,-1,.5,0][i],a=5+3*r,b=5-3*r;for(let j=0;j<2;j++){let x=132+285*j;for(let k=0;k<2;k++){let y=115+k*70,v=j?3:(k?b:a),s=k?-1:1,start=x+(k?216:53),end=x+(k?53:216);line(start,y,end,y,c,v*1.6);line(end,y,end-16*s,y-12,c,5);line(end,y,end-16*s,y+12,c,5);text(x+135,y+(k?39:-19),v,28)}};[2,8,4].forEach((v,j)=>{let x=125+285*j;circ(x,150,48,i===1&&j===1?p:w);text(x,160,v,31,'#102238');let z=[a-b,b-a,0][j];text(x,270,i<2?'Load '+v:'Net '+(z>0?'+':'')+z,28,c)});text(410,39,'Directed weights add up to '+(a+b+6),26,t)}
- else if(i==6)stack('From time series to a ranking',[['Observe','Changes over time'],['Fit','Predictive dynamics'],['Rank','Net transmission']])
- else if(i==7)stack('Simulated responses',[['Reaction','Current damage'],['Anticipation','Estimated transmitter'],['Comparison','Modeled performance']])
- else if(i==8)stack('Symmetry test',[['1','Average opposite entries'],['2','Move toward that matrix'],['3','Recompute both policies']])
- else if(i==9)bars('Five outside predictions',[['Confirmed',2],['Refined',1],['Falsified',2]],5)
- else if(i==10)bars('Different questions',[['Origins found',5,'5 of 7'],['Confirmed',2,'2 of 5']],7)
- else stack('Would your choice change?',[['Burden','Who needs relief?'],['Direction','Who exports the shock?'],['Control','Balance the arrows']])
- }
- if(id==='lenses'){
- if(i<5){let nodes=[[130,70],[65,210],[245,209],[563,70],[510,210],[735,210]],a=i==4?.90:.8,b=i==4?.85:.2;for(let j=0;j<3;j++)for(let k=j+1;k<6;k++)if(i!=1||k<3)line(...nodes[j],...nodes[k],k<3?c:t,10*(k<3?a:b));nodes.forEach(([x,y],k)=>{circ(x,y,23,k<3?c:w);text(x,y+8,k+1,23,'#112238')});text(410,283,['Which pairs count?','3 pairs inside the group','3 inside   /   9 across'][i]??(a.toFixed(2)+' − '+b.toFixed(2)+' = '+(a-b).toFixed(2)),30)}
- else if(i==5)stack('A size-matched comparison',[['Observed','Within minus across'],['Reference','2,000 random groups'],['Standardize','Center and scale']])
- else if(i===6)stack('Four independent scoring passes',[['Properties','Structure and expression'],['Relationships','Interaction'],['Annotations','Biological process']])
- else if(i===7)stack('Patterns in the study',[['Cell types','Often expression'],['Molecular families','Structure'],['Functional groups','Interaction']])
- else if(i===8)stack('Exceptions in the nervous system',[['Spinal motor','Interaction'],['Cerebellar','Below pattern cutoff'],['Pattern cutoff','z ≥ 4']])
- else if(i==9)stack('Cluster by score profile',[['Given','Gene groups'],['Hidden','Class names'],['Compare','Clusters with classes']])
- else if(i==10)bars('Adjusted Rand index',[['Nervous system',.25],['Immune system',.55],['Perfect agreement',1]],1)
- else bars('Separation in the teaching example',[['Distinct',.60,'0.60'],['Crowded',.05,'0.05']],1)
- }
- if(id==='signal'){
- if(i===0)stack('One prediction, several explanations',[['Faces','What is visible?'],['Movement','What changes?'],['Emotion','Which cues matter?']])
- else if(i<3)stack('Two requirements',[['Reference','Object model'],['Increment','Does affect add anything?'],['Agreement','Does it generalize?']])
- else if(i===3||i===4)bars('Extra explained variation   ΔR²',[['Left amygdala',.0009],...(i===4?[['Fusiform',.0105]]:[])],.011)
- else if(i===5)stack('Within a region',[['Model 1','Contribution per viewer'],['Model 2','Contribution per viewer'],['Compare','Correlation across people']])
- else if(i<=9){let d=[['Fusiform',.79,.39,.97],['Left',-.28,-.74,.10],['Right',0,-.63,.59]];text(410,35,'Correlation and 95% bootstrap interval',27,t);line(464,55,464,245);d.forEach(([n,v,a,b],j)=>{let y=85+65*j,col=i===j+6||i===9?c:t;text(20,y+8,n,25,col,'start');line(464+a*250,y,464+b*250,y,col,5);circ(464+v*250,y,10,col);text(775,y+8,v.toFixed(2),22,col)});[-1,0,1].forEach(v=>text(464+v*250,282,v,25))}
- else if(i===10)stack('Keep the studies distinct',[['Movie','Prediction across viewers'],['Faces and neurons','Response similarity'],['Sound','Audio contributions']])
- else stack('Explain the result',[['First model','Small improvement'],['Second check','Uncertain convergence'],['Inference','Specificity remains open']])
- }
- if(id==='frozen'){let gap=[.12,.10,.08][i],left=gap-.10;bars('Score gap before and after correction',[['Starting gap',gap,gap.toFixed(2)],['Maximal shift',.10,'0.10']],.12);text(410,260,'Remaining gap   '+left.toFixed(2),31,c)}
- if(id==='contact'){let a=[0,1,2][i];text(410,44,'Intervals under translation',28,t);[1,1+a].forEach((v,j)=>{text(45,120+j*80,j?'Alternate':'Reference',26,w,'start');line(185,112+j*80,715,112+j*80);line(185+v*70,112+j*80,185+(v+4)*70,112+j*80,j?c:w,12)});text(410,276,'Both lifetimes = 4     /     shift = '+a,28)}
- document.querySelector('svg').innerHTML=out
+ result(['Same movie','Affect vs. object','Two affect models','Specificity'],movie?'Expression, movement and appearance':base?'Keep the same visual input':'Two tests of the interpretation',movie?'This drawing illustrates the ambiguity. It is not an experimental stimulus.':base?'The visual comparison asks what the first model adds beyond a generic predictor.':'An improvement for one model can coexist with uncertain agreement between models.',movie?g:flags(base?[['Input','Same movie'],['Visual model','Object training'],['Affect model','Scene training']]:[['First','Predictive advantage'],['Second','Agreement across people'],['Control','Fusiform cortex']]),[['Question','Measurement'],['Increment','Change in explained variance'],['Agreement','Correlation across viewers']],220)
+ })
+}
+function gain(){
+ panel('How much does the model add?','Subtract the comparison model’s contribution from the affect model’s contribution over a shared visual baseline. Keep the axes fixed as you change models.',[['left','Left'],['visual','Fusiform'],['generic','Generic baseline'],['face','Face model']],['Region','Affect model','Comparison','Change in R²'],'Increment in explained variance','Movie fMRI  ·  Reported differences in R²  ·  A08 and A10',id=>{
+ let f=id==='face',v=id==='visual',a=id==='generic'
+ let list=[['Left',.0009],['Fusiform',.0105],['Generic',.0021],['Face',-.0012]]
+ let idx=['left','visual','generic','face'].indexOf(id)
+ let g=line(160,5,160,205,grey)
+ list.forEach(([t,n],j)=>{if(j>idx)return;let y=30+j*50;g+=txt(3,y+6,t,'start',grey,16)+line(160,y,160+n*23600,y,j===idx?green:'#71829c',17)+txt(498,y+6,(n>0?'+':'')+n.toFixed(4),'end',blue,16)})
+ g+=txt(160,225,'0','middle',grey,15)
+ result([v?'Fusiform':'Left amygdala',f?'Face-trained':'Scene-trained',a?'DINOv2':'ResNet',list[idx][1].toFixed(4)],v?'Same scale in both regions':f?'Switch the affect model':a?'Change the visual baseline':'A small positive result',v?'The increment in fusiform cortex is more than ten times as large here.':a?'The scene model’s advantage survives the change of generic baseline.':f?'The face model does not reproduce the scene model’s advantage in the left amygdala.':'A detectable difference in R² is not a count of emotion-specific neurons.',g,[['Contrast',v?'Fusiform':'Left amygdala'],['Change',list[idx][1].toFixed(4)],['Reported p',v?'See regional comparison':f?'0.29':a?'Below 0.001':'0.002']],241)
+ })
+}
+function interval(){
+ panel('Do the two models agree across people?','Each viewer contributes two estimates, one per affect model. Correlation asks whether those estimates rise together. The horizontal lines show 95% bootstrap intervals.',[['concept','Viewers'],['control','Fusiform'],['amyleft','Left'],['amyright','Right'],['dots','Points'],['lines','Intervals']],['Statistic','Selected region','Estimated correlation','95% interval'],'Read each line against zero','A09  ·  Movie analysis  ·  Reported bootstrap intervals',id=>{
+ const rows=[['Fusiform',.79,.39,.97],['Left',-.28,-.74,.10],['Right',0,-.63,.59]]
+ let j=['control','amyleft','amyright'].indexOf(id),r=rows[Math.max(0,j)],dots=id==='dots',c=id==='concept',x=v=>298+171*v
+ let g=line(x(0),12,x(0),185,gold,2.5,'5 3')
+ rows.forEach(([t,v,a,b],i)=>{let y=39+60*i,k=i===j||j<0?green:'#65768a'
+ g+=txt(3,y+5,t,'start',k,16)
+ if(!dots)g+=line(x(a),y,x(b),y,k,i===j?8:5)
+ g+=dot(x(v),y,8,k)})
+ for(let n of [-1,0,1])g+=txt(x(n),213,n,'middle',grey,15)
+ result(['Correlation',j<0?'All regions':r[0],j<0?'See table':j===2?'Near zero':r[1],j<0?'Compare below':r[2].toFixed(2)+' to '+r[3].toFixed(2)],c?'Pair estimates for the same viewer':dots?'Temporarily hide the intervals':'Correlation and uncertainty',c?'Each point in the correlation calculation represents a viewer.':dots?'The sign alone can mislead. Restore the lines before interpreting the difference.':j===0?'The entire interval lies above zero in this visual control region.':'Both amygdala intervals include zero. The left estimate alone cannot establish reliable disagreement.',c?flags([['Model one','Scene affect'],['Model two','Face affect'],['Across viewers','Correlate paired gains']]):g,[['Region','Correlation',...(dots?[]:['95% interval'])],...rows.map(([t,v,a,b])=>[t,v||'≈ 0',...(dots?[]:[a.toFixed(2)+' to '+b.toFixed(2)])])],230)
+ })
+}
+function limit(){
+ panel('Which claim survives?','The movie analysis separates predictive advantage from agreement across models. The broader paper also examines face responses, individual neurons and audio.',[['joint','Both tests'],['modal','Other measures'],['next','Next experiment']],['First check','Second check','Scene-trained model','Other model'],'From a prediction to an interpretation','A09, A21 and A29  ·  Interpretation and follow-up',id=>{
+ let n=id==='next',m=id==='modal'
+ result(['Small increment','Uncertain agreement','Scenes','Faces'],n?'A proposed comparison':m?'Each measurement has its own control':'One result can pass the first check',n?'Change the trained model while keeping scene training. That comparison remains open.':m?'The movie analysis cannot decide every question about amygdala function.':'The two checks ask different questions. A positive first result does not establish the second.',flags(n?[['Keep','Movie and baseline'],['Replace','Independent scene model'],['Repeat','Agreement across people']]:m?[['Faces','Response patterns'],['Neurons','Individual responses'],['Audio','Sound features']]:[['Increment','Positive on the left'],['Agreement','Interval includes zero'],['Control','Agreement in fusiform']]),[['Training material','Role'],['Scenes','First affect model'],['Faces','Second affect model']],210)
+ })
 }
 
-const el=s=>document.getElementById(s);let at=0;
-function show(k){at=(k+rows.length)%rows.length;const r=rows[at];rows.forEach((v,j)=>el('case'+j).setAttribute('aria-pressed',j===at));el('headline').textContent=r.title;el('scope').textContent=r.kind+'   /   '+r.chapter;el('read').textContent=r.caption;el('counter').textContent=(at+1)+' of '+rows.length;el('explain').textContent=r.narration;draw(at);if(innerWidth<901)el('choices').scrollLeft=el('case'+at).offsetLeft-el('choices').offsetLeft}
-rows.forEach((v,j)=>el('case'+j).onclick=()=>show(j));el('prev').onclick=()=>show(at-1);el('next').onclick=()=>show(at+1);[0,1].forEach(j=>el('pick'+j).onclick=()=>el('result').textContent=(j===key?'Correct. ':'Try again. ')+answer);show(0);</script></body></html>
+const $=s=>document.querySelector(s)
+const blue='#1f3552',green='#226861',gold='#a5650a', grey='#556780'
+const txt=(x,y,t,a='start',col=blue,size=17)=>'<text x="'+x+'" y="'+y+'" fill="'+col+'" font-size="'+size+'" text-anchor="'+a+'" font-weight="600">'+t+'</text>'
+const line=(x,y,u,v,k='#cfdae6',w=2,d='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+k+'" stroke-width="'+w+'" stroke-dasharray="'+d+'"/>'
+const dot=(x,y,r,c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'" stroke="white" stroke-width="2"/>'
+const mp=()=>{let a=0.5/(1-Math.exp(-1));return a}
+function picture(g,h=220){$('#art').innerHTML='<svg viewBox="0 0 500 '+h+'" aria-hidden="true">'+g+'</svg>'}
+function table(rows){$('#rows').innerHTML=rows.map((r,i)=>'<tr id="row'+i+'">'+r.map((z,j)=>i&&j?'<td>'+z+'</td>':'<th scope="'+(i?'row':'col')+'">'+z+'</th>').join('')+'</tr>').join('')}
+function show(k){return n=>$('#'+k).innerHTML=n}
+function setup(heading,body,actions,labels,right,ref){
+ show('title')(heading);show('copy')(body);show('rs')(right);show('src')(ref)
+ show('picker')(actions.map(([k,t])=>'<button type="button" class="preset-btn" id="'+k+'">'+t+'</button>').join(''))
+ show('numbers')(labels.map(([id,t],i)=>'<div class="metric-box" id="box'+i+'"><div class="m-label">'+t+'</div><div class="m-val" id="'+id+'"></div></div>').join(''))
+ $('#controls').hidden=true
+}
+function pick(id){document.querySelectorAll('.preset-btn').forEach(b=>b.setAttribute('aria-pressed',b.id===id))}
+
+const rect=(x,y,w,h,k,r=3)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+k+'"/>'
+const widget=(name,min,max,step,v,func,scale=2)=>{
+ $('#controls').hidden=false
+ show('controls')('<div class="control-row"><label for="lever">'+name+'<span id="value">'+Number(v).toFixed(scale)+'</span></label><input id="lever" type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+v+'"></div>')
+ $('#lever').oninput=()=>{const val=+$('#lever').value;show('value')(val.toFixed(scale));func(val)}
+}
+const pairs=(data)=>data.map(([x,y],i)=>['q'+i,x])
+const metrics=data=>data.forEach((v,i)=>show('q'+i)(v))
+const panel=(title,desc,actions,labels,graph,ref,update)=>{
+ setup(title,desc,actions,pairs(labels.map(x=>[x,''])),graph,ref)
+ const select=id=>{pick(id);show('controls')('');$('#controls').hidden=true;update(id)}
+ actions.forEach(([k])=>$('#'+k).onclick=()=>select(k))
+ select(actions[0][0])
+}
+const result=(values,label,note,g,rows,ht=230)=>{
+ metrics(values);show('headline')(label);show('regimeNote')(note);picture(g,ht);table(rows)
+}
+const bars2=(a,top,xx=162,scale=246)=>a.map(([t,n,v,col],i)=>txt(5,43+i*65,t,'start',blue,16)+rect(xx,24+i*65,n*scale/top,24,col||green)+txt(493,43+i*65,v,'end',blue,16)).join('')
+const pathline=(points,k,w=3)=>'<polyline points="'+points.map(x=>x.join(',')).join(' ')+'" stroke="'+k+'" stroke-width="'+w+'" fill="none"/>'
+const trace=(a,b,y,lo,hi,offset=150,width=320)=>line(offset,y,offset+width,y,'#d0deed')+line(offset+(a-lo)/(hi-lo)*width,y,offset+(b-lo)/(hi-lo)*width,y,green,7)
+const flags=(entries)=>entries.map(([a,b],i)=>rect(4,10+i*62,490,52,i===0?'#ecf6f5':'#f3f6fa')+txt(18,42+i*62,a)+txt(480,42+i*62,b,'end',i===0?green:blue,16)).join('')
+function change(j){
+ document.querySelectorAll('.tab-btn').forEach((b,i)=>b.setAttribute('aria-selected',i===j))
+ lessons[j]()
+}
+document.querySelectorAll('.tab-btn').forEach((b,i)=>b.onclick=()=>change(i))
+change(0)
+</script></html>

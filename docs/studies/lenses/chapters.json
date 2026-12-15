@@ -1,158 +1,671 @@
 [
   {
-    "id": "lenses0",
-    "title": "Can one measurement recover a group?",
-    "text": "Suppose a colleague hands you six items and says three of them belong together. You have several ways to compare those items. One describes their shapes, another records where they appear, and a third says which items interact. How would you decide which measurement best picks out the group?",
-    "chapter": "What is recognition?",
+    "id": "vxl0",
+    "chapter": "Why does the tighter group lose?",
     "chapter_start": true,
+    "action": [
+      [
+        "0",
+        "@",
+        "Which average would you trust?",
+        0.0
+      ],
+      [
+        "eight tenths",
+        "!t0",
+        "The first view has a strong internal match.",
+        4.591583
+      ],
+      [
+        "nine tenths",
+        "!second",
+        "The second scores even higher.",
+        6.361375
+      ],
+      [
+        "outside",
+        "art",
+        "Which items did we leave out?",
+        15.779708
+      ]
+    ],
+    "narration": "Which measurement would you trust? One gives a group an average similarity of eight tenths. The other gives it nine tenths. It sounds as though the second measurement should win. In the example we're about to build, it loses by a wide margin. The reason is in the items outside the group.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "41f67cab0b5fd28afcab77189c7d7d023cb0f72f542bf75bdda4cb4ff8e389c1",
+    "frame": 0,
+    "frames": 533,
     "start": 0.0,
-    "frames": 667,
-    "voice": 3.793199999999999,
-    "focus": 12.023407999999998,
-    "intro": 3.243199999999999,
-    "tail": 0
+    "duration": 17.766666666666666,
+    "reading_hold": 0.0,
+    "still": "stills/vxl0.jpg",
+    "transcript": "Which measurement would you trust? One gives a group an average similarity of eight tenths. The other gives it nine tenths. It sounds as though the second measurement should win. In the example we're about to build, it loses by a wide margin. The reason is in the items outside the group."
+  },
+  {
+    "id": "lenses0",
+    "chapter": "Why does the tighter group lose?",
+    "chapter_start": false,
+    "action": [
+      [
+        "0",
+        "!inside",
+        "Start with six items in a catalogue.",
+        0.0
+      ],
+      [
+        "three of",
+        "art",
+        "Focus on the three items on the left.",
+        2.846541
+      ],
+      [
+        "compare",
+        "copy",
+        "Each measurement defines a way to compare two items.",
+        5.965333
+      ],
+      [
+        "decide",
+        "box1",
+        "What is the missing comparison?",
+        14.368791
+      ]
+    ],
+    "narration": "Suppose a colleague hands you six items and says three of them belong together. You have several ways to compare those items. One describes their shapes, another records where they appear, and a third says which items interact. How would you decide which measurement best picks out the group?",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "30e0a14b237c7a5143191abda51166d055110f3892ed9cfb0b6a05822305e9fd",
+    "frame": 533,
+    "frames": 535,
+    "start": 17.766666666666666,
+    "duration": 17.833333333333332,
+    "reading_hold": 0.0,
+    "still": "stills/lenses0.jpg",
+    "transcript": "Suppose a colleague hands you six items and says three of them belong together. You have several ways to compare those items. One describes their shapes, another records where they appear, and a third says which items interact. How would you decide which measurement best picks out the group?"
   },
   {
     "id": "lenses1",
-    "title": "Look at the three internal pairs",
-    "text": "Start inside the highlighted group. We have three different pairs, since we count each pair once and never compare an item with itself. Here the average similarity is eight tenths. It sounds impressive, but there's something we can't tell from that number. Maybe everything in the catalogue looks alike.",
-    "chapter": "What is recognition?",
+    "chapter": "Why does the tighter group lose?",
     "chapter_start": false,
-    "start": 22.233333333333334,
-    "frames": 597,
-    "voice": 22.783333333333335,
-    "focus": 31.669458333333335,
-    "intro": 0,
-    "tail": 0
+    "action": [
+      [
+        "0",
+        "art",
+        "Count each pair only once.",
+        0.0
+      ],
+      [
+        "different pairs",
+        "box2",
+        "Three members give three distinct pairs.",
+        3.378708
+      ],
+      [
+        "average similarity",
+        "box0",
+        "Mean similarity inside the group is 0.80.",
+        8.960416
+      ],
+      [
+        "everything",
+        "box1",
+        "Could the entire catalogue be this similar?",
+        15.556916
+      ]
+    ],
+    "narration": "Start inside the highlighted group. We have three different pairs, since we count each pair once and never compare an item with itself. Here the average similarity is eight tenths. It sounds impressive, but there's something we can't tell from that number. Maybe everything in the catalogue looks alike.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "a0d1c2d51ff8f641647634f66de8048c25dc87e8e52008273ea75bc7eb63f501",
+    "frame": 1068,
+    "frames": 562,
+    "start": 35.6,
+    "duration": 18.733333333333334,
+    "reading_hold": 0.0,
+    "still": "stills/lenses1.jpg",
+    "transcript": "Start inside the highlighted group. We have three different pairs, since we count each pair once and never compare an item with itself. Here the average similarity is eight tenths. It sounds impressive, but there's something we can't tell from that number. Maybe everything in the catalogue looks alike."
   },
   {
     "id": "lenses2",
-    "title": "Compare with nine crossing pairs",
-    "text": "Now bring back the rest of the catalogue. Each of the three members has three possible partners outside the group, so we have nine comparisons across the boundary. Take the average of those nine and subtract it from the internal average. The difference measures how much the group stands out against its surroundings.",
-    "chapter": "What is recognition?",
+    "chapter": "Why does the tighter group lose?",
     "chapter_start": false,
-    "start": 42.13333333333333,
-    "frames": 606,
-    "voice": 42.68333333333333,
-    "focus": 51.16104133333333,
-    "intro": 0,
-    "tail": 0
+    "action": [
+      [
+        "0",
+        "!both",
+        "Now let the outsiders back in.",
+        0.0
+      ],
+      [
+        "partners",
+        "art",
+        "Three outside partners for each of the three members.",
+        4.87625
+      ],
+      [
+        "nine comparisons",
+        "box2",
+        "Nine pairs cross the boundary.",
+        7.153458
+      ],
+      [
+        "subtract",
+        "box3",
+        "Inside average minus outside average.",
+        11.37375
+      ]
+    ],
+    "narration": "Now bring back the rest of the catalogue. Each of the three members has three possible partners outside the group, so we have nine comparisons across the boundary. Take the average of those nine and subtract it from the internal average. The difference measures how much the group stands out against its surroundings.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "15e55d57af5bf5ccd6a3fcbef567b45d4f6748ad9f18a18b28b81d978fccd7d3",
+    "frame": 1630,
+    "frames": 572,
+    "start": 54.333333333333336,
+    "duration": 19.066666666666666,
+    "reading_hold": 0.0,
+    "still": "stills/lenses2.jpg",
+    "transcript": "Now bring back the rest of the catalogue. Each of the three members has three possible partners outside the group, so we have nine comparisons across the boundary. Take the average of those nine and subtract it from the internal average. The difference measures how much the group stands out against its surroundings."
   },
   {
     "id": "lenses3",
-    "title": "Strong internal similarity, weak background",
-    "text": "Select the first measurement. Links inside the group are strong, while links across the boundary are much weaker. Subtracting two tenths from eight tenths leaves a separation of six tenths. This is the kind of pattern we'd expect if this measurement were particularly good at recovering the group we started with.",
-    "chapter": "Change the comparison",
+    "chapter": "When similarity hides structure",
     "chapter_start": true,
-    "start": 62.333333333333336,
-    "frames": 747,
-    "voice": 66.12653333333333,
-    "focus": 76.47307433333333,
-    "intro": 3.243199999999999,
-    "tail": 0
+    "action": [
+      [
+        "0",
+        "!first",
+        "Compare the two sets of links.",
+        0.0
+      ],
+      [
+        "much weaker",
+        "box1",
+        "Cross-group similarity is 0.20.",
+        6.17575
+      ],
+      [
+        "six tenths",
+        "row1",
+        "Subtract 0.20 from 0.80.",
+        11.361375
+      ],
+      [
+        "recovering",
+        "art",
+        "The group stands out against its background.",
+        17.487625
+      ]
+    ],
+    "narration": "Select the first measurement. Links inside the group are strong, while links across the boundary are much weaker. Subtracting two tenths from eight tenths leaves a separation of six tenths. This is the kind of pattern we'd expect if this measurement were particularly good at recovering the group we started with.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "259e1f3644316e3a42f0b9c59246d15479d3738e1131b7442baeffcb6b7715f9",
+    "frame": 2202,
+    "frames": 615,
+    "start": 73.4,
+    "duration": 20.5,
+    "reading_hold": 0.0,
+    "still": "stills/lenses3.jpg",
+    "transcript": "Select the first measurement. Links inside the group are strong, while links across the boundary are much weaker. Subtracting two tenths from eight tenths leaves a separation of six tenths. This is the kind of pattern we'd expect if this measurement were particularly good at recovering the group we started with."
   },
   {
     "id": "lenses4",
-    "title": "High scores everywhere",
-    "text": "Now try a measurement that makes nearly everything look alike. The internal score actually went up, and yet the separation almost vanished. If we'd ranked the measurements using only the first average, we'd have picked the less informative one. This is why the second term in the calculation earns its place.",
-    "chapter": "Change the comparison",
+    "chapter": "When similarity hides structure",
     "chapter_start": false,
-    "start": 87.23333333333333,
-    "frames": 595,
-    "voice": 87.78333333333333,
-    "focus": 96.80562433333333,
-    "intro": 0,
-    "tail": 0
+    "action": [
+      [
+        "0",
+        "!second",
+        "Change the measurement, keeping membership fixed.",
+        0.0
+      ],
+      [
+        "internal score",
+        "box0",
+        "Greater similarity within the group.",
+        3.811875
+      ],
+      [
+        "separation",
+        "box3",
+        "The difference falls to 0.05.",
+        6.32425
+      ],
+      [
+        "using only",
+        "rows",
+        "The two ranking rules disagree.",
+        9.863875
+      ]
+    ],
+    "narration": "Now try a measurement that makes nearly everything look alike. The internal score actually went up, and yet the separation almost vanished. If we'd ranked the measurements using only the first average, we'd have picked the less informative one. This is why the second term in the calculation earns its place.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "af894fc6874e21c78a8f31aaf57cb952e45a11ceb5ca29f36d6b4e452d4af88b",
+    "frame": 2817,
+    "frames": 560,
+    "start": 93.9,
+    "duration": 18.666666666666668,
+    "reading_hold": 0.0,
+    "still": "stills/lenses4.jpg",
+    "transcript": "Now try a measurement that makes nearly everything look alike. The internal score actually went up, and yet the separation almost vanished. If we'd ranked the measurements using only the first average, we'd have picked the less informative one. This is why the second term in the calculation earns its place."
+  },
+  {
+    "id": "vxl1",
+    "chapter": "When similarity hides structure",
+    "chapter_start": false,
+    "action": [
+      [
+        "0",
+        "!bg",
+        "Keep the internal score at 0.90.",
+        0.0
+      ],
+      [
+        "raise",
+        "~0.90,1.8,10",
+        "Let the outside score catch up.",
+        3.366333
+      ],
+      [
+        "zero",
+        "box3",
+        "Equal means give zero separation.",
+        8.886125
+      ],
+      [
+        "still look",
+        "art",
+        "Within-group links have the same weight.",
+        10.742583
+      ],
+      [
+        "possible outsiders",
+        "box1",
+        "The background belongs in the definition.",
+        14.170791
+      ]
+    ],
+    "narration": "Leave the three members exactly where they are. Now raise the background similarity until it matches the internal average. The separation falls to zero, even though the members still look just as similar to one another. So the list of possible outsiders belongs in the description of the measurement.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "0f6a5ec1be4c77285f476434c895294f284b7412dfe1c4b374cc1f708f372d1c",
+    "frame": 3377,
+    "frames": 562,
+    "start": 112.56666666666666,
+    "duration": 18.733333333333334,
+    "reading_hold": 0.0,
+    "still": "stills/vxl1.jpg",
+    "transcript": "Leave the three members exactly where they are. Now raise the background similarity until it matches the internal average. The separation falls to zero, even though the members still look just as similar to one another. So the list of possible outsiders belongs in the description of the measurement."
   },
   {
     "id": "lenses5",
-    "title": "How unusual is that contrast?",
-    "text": "Raw differences can also have different scales across measurements. In the study, the researchers drew two thousand random groups of matching size from the same collection. They could then ask how far the observed separation stood above a typical random result, measured in units of the variation among those random groups.",
-    "chapter": "Change the comparison",
-    "chapter_start": false,
-    "start": 107.06666666666666,
-    "frames": 675,
-    "voice": 107.61666666666666,
-    "focus": 117.92608266666666,
-    "intro": 0,
-    "tail": 0
+    "chapter": "How the study compares measurements",
+    "chapter_start": true,
+    "action": [
+      [
+        "0",
+        "!t1",
+        "Different measurements can have different scales.",
+        0.0
+      ],
+      [
+        "two thousand",
+        "box1",
+        "Draw 2,000 random groups from the atlas.",
+        6.621291
+      ],
+      [
+        "matching size",
+        "box0",
+        "Keep the size of the original group.",
+        8.811875
+      ],
+      [
+        "typical",
+        "art",
+        "Compare the difference with the reference distribution.",
+        15.222791
+      ]
+    ],
+    "narration": "Raw differences can also have different scales across measurements. In the study, the researchers drew two thousand random groups of matching size from the same collection. They could then ask how far the observed separation stood above a typical random result, measured in units of the variation among those random groups.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "f8086f7611db91cb2ecb4e2a82bdef3dafc798fcb8ad1b51effbebd6a1583576",
+    "frame": 3939,
+    "frames": 641,
+    "start": 131.3,
+    "duration": 21.366666666666667,
+    "reading_hold": 0.0,
+    "still": "stills/lenses5.jpg",
+    "transcript": "Raw differences can also have different scales across measurements. In the study, the researchers drew two thousand random groups of matching size from the same collection. They could then ask how far the observed separation stood above a typical random result, measured in units of the variation among those random groups."
   },
   {
     "id": "lenses6",
-    "title": "What are the four measurements?",
-    "text": "The paper applies that idea to groups of genes. The four views describe shared protein domains, expression across cell types, interactions, and annotations about biological processes. Keeping them separate lets us ask a question that gets lost if we blend everything immediately. Which view carries the strongest evidence for a particular grouping?",
-    "chapter": "Read the study",
-    "chapter_start": true,
-    "start": 129.56666666666666,
-    "frames": 858,
-    "voice": 133.35986666666668,
-    "focus": 146.52819966666667,
-    "intro": 3.243199999999999,
-    "tail": 0
+    "chapter": "How the study compares measurements",
+    "chapter_start": false,
+    "action": [
+      [
+        "0",
+        "!views",
+        "Apply the idea to supplied gene sets.",
+        0.0
+      ],
+      [
+        "protein domains",
+        "rows",
+        "The four views use different kinds of measurements.",
+        5.445541
+      ],
+      [
+        "keeping them",
+        "art",
+        "The four scores stay separate.",
+        13.168333
+      ],
+      [
+        "which view",
+        "headline",
+        "Which view recognizes this particular group?",
+        19.405958
+      ]
+    ],
+    "narration": "The paper applies that idea to groups of genes. The four views describe shared protein domains, expression across cell types, interactions, and annotations about biological processes. Keeping them separate lets us ask a question that gets lost if we blend everything immediately. Which view carries the strongest evidence for a particular grouping?",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "f89c9df1ddad29165498a3e69bcd13f710ce8a695889e53c8e5ba16ecada5797",
+    "frame": 4580,
+    "frames": 726,
+    "start": 152.66666666666666,
+    "duration": 24.2,
+    "reading_hold": 0.0,
+    "still": "stills/lenses6.jpg",
+    "transcript": "The paper applies that idea to groups of genes. The four views describe shared protein domains, expression across cell types, interactions, and annotations about biological processes. Keeping them separate lets us ask a question that gets lost if we blend everything immediately. Which view carries the strongest evidence for a particular grouping?"
+  },
+  {
+    "id": "vxl2",
+    "chapter": "How the study compares measurements",
+    "chapter_start": false,
+    "action": [
+      [
+        "0",
+        "!domain",
+        "An annotated part is one way to describe a protein.",
+        0.0
+      ],
+      [
+        "annotated",
+        "art",
+        "One shared part among three distinct parts.",
+        3.168333
+      ],
+      [
+        "three dimensional",
+        "regimeNote",
+        "The score uses domain annotations.",
+        7.227708
+      ],
+      [
+        "interaction score",
+        "!association",
+        "Evidence for association can come from several sources.",
+        9.195541
+      ],
+      [
+        "measure next",
+        "regimeNote",
+        "Physical binding is a stronger claim.",
+        16.237625
+      ]
+    ],
+    "narration": "Take the word structure. Here it means overlap in the annotated parts of proteins. It doesn't mean that anyone measured a three dimensional fold. And an interaction score can summarize several kinds of evidence for association. That distinction matters if we want to decide what to measure next.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "e54346420ff0187fa6b6ac4db73bb50ef942c68cd34a1aa3eb79a5a5ba98b08f",
+    "frame": 5306,
+    "frames": 544,
+    "start": 176.86666666666667,
+    "duration": 18.133333333333333,
+    "reading_hold": 0.0,
+    "still": "stills/vxl2.jpg",
+    "transcript": "Take the word structure. Here it means overlap in the annotated parts of proteins. It doesn't mean that anyone measured a three dimensional fold. And an interaction score can summarize several kinds of evidence for association. That distinction matters if we want to decide what to measure next."
   },
   {
     "id": "lenses7",
-    "title": "Which view stood out?",
-    "text": "Look at the broad pattern in the paper. Expression often picked out cell types, shared structure picked out molecular families, and interactions helped identify functional groups. That's an empirical summary of these curated collections. It doesn't tell us in advance which view will win for every group a reader might bring along.",
-    "chapter": "Read the study",
+    "chapter": "How the study compares measurements",
     "chapter_start": false,
-    "start": 158.16666666666666,
-    "frames": 666,
-    "voice": 158.71666666666667,
-    "focus": 170.12754166666667,
-    "intro": 0,
-    "tail": 0
+    "action": [
+      [
+        "0",
+        "!t2",
+        "Look for tendencies across groups.",
+        0.0
+      ],
+      [
+        "expression",
+        "art",
+        "Cell types often stand out in expression.",
+        2.339125
+      ],
+      [
+        "empirical",
+        "regimeNote",
+        "These patterns come from curated collections.",
+        11.646041
+      ],
+      [
+        "will win",
+        "src",
+        "The pattern has exceptions.",
+        16.967833
+      ]
+    ],
+    "narration": "Look at the broad pattern in the paper. Expression often picked out cell types, shared structure picked out molecular families, and interactions helped identify functional groups. That's an empirical summary of these curated collections. It doesn't tell us in advance which view will win for every group a reader might bring along.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "19b476bfb8710fb312295a858f4234cd2add1ddf8e51672fa45127633e017506",
+    "frame": 5850,
+    "frames": 631,
+    "start": 195.0,
+    "duration": 21.033333333333335,
+    "reading_hold": 0.0,
+    "still": "stills/lenses7.jpg",
+    "transcript": "Look at the broad pattern in the paper. Expression often picked out cell types, shared structure picked out molecular families, and interactions helped identify functional groups. That's an empirical summary of these curated collections. It doesn't tell us in advance which view will win for every group a reader might bring along."
   },
   {
     "id": "lenses8",
-    "title": "Where does the pattern break?",
-    "text": "Open the exceptions before trying to summarize the result. One group of nerve cells favored interaction where a simple rule might have predicted expression. Another had a signal in expression but fell just short of the study's stronger pattern threshold. A result can pass a statistical test and still miss a separate descriptive cutoff.",
-    "chapter": "Read the study",
+    "chapter": "How the study compares measurements",
     "chapter_start": false,
-    "start": 180.36666666666667,
-    "frames": 670,
-    "voice": 180.91666666666669,
-    "focus": 191.00329166666668,
-    "intro": 0,
-    "tail": 0
+    "action": [
+      [
+        "0",
+        "!except",
+        "Challenge the broad pattern.",
+        0.0
+      ],
+      [
+        "nerve cells",
+        "art",
+        "Spinal motor neurons favor interaction.",
+        4.368791
+      ],
+      [
+        "fell just",
+        "rows",
+        "Cerebellar expression scores 3.7 against a cutoff of 4.",
+        11.522291
+      ],
+      [
+        "statistical test",
+        "regimeNote",
+        "Significance and the strong-pattern threshold differ.",
+        16.22525
+      ]
+    ],
+    "narration": "Open the exceptions before trying to summarize the result. One group of nerve cells favored interaction where a simple rule might have predicted expression. Another had a signal in expression but fell just short of the study's stronger pattern threshold. A result can pass a statistical test and still miss a separate descriptive cutoff.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "ae856aaf84c3515f08f681931c472ab57f5a3327294555deee97e1da5cd8d1ee",
+    "frame": 6481,
+    "frames": 636,
+    "start": 216.03333333333333,
+    "duration": 21.2,
+    "reading_hold": 0.0,
+    "still": "stills/lenses8.jpg",
+    "transcript": "Open the exceptions before trying to summarize the result. One group of nerve cells favored interaction where a simple rule might have predicted expression. Another had a signal in expression but fell just short of the study's stronger pattern threshold. A result can pass a statistical test and still miss a separate descriptive cutoff."
   },
   {
     "id": "lenses9",
-    "title": "Can the score profiles recover the classes?",
-    "text": "Here's a second question. If we hide the class labels and group similar score profiles together, do we get the original classes back? Notice exactly what's hidden. The analysis still starts from supplied groups of genes. What's withheld from the clustering step is the description of what kind of group each one is.",
-    "chapter": "Challenge the pattern",
+    "chapter": "Can we recover the classes?",
     "chapter_start": true,
-    "start": 202.7,
-    "frames": 715,
-    "voice": 206.4932,
-    "focus": 215.663991,
-    "intro": 3.243199999999999,
-    "tail": 0
+    "action": [
+      [
+        "0",
+        "!hide",
+        "Hide the class names.",
+        0.0
+      ],
+      [
+        "profiles",
+        "art",
+        "Cluster similar profiles.",
+        4.603958
+      ],
+      [
+        "supplied groups",
+        "regimeNote",
+        "The starting groups remain visible.",
+        11.720291
+      ],
+      [
+        "kind of group",
+        "headline",
+        "We withheld a description of each group.",
+        16.720291
+      ]
+    ],
+    "narration": "Here's a second question. If we hide the class labels and group similar score profiles together, do we get the original classes back? Notice exactly what's hidden. The analysis still starts from supplied groups of genes. What's withheld from the clustering step is the description of what kind of group each one is.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "a64c444983dcc658ed007997a6d9b8134b4c283bfb9953fb89c71b4600471904",
+    "frame": 7117,
+    "frames": 583,
+    "start": 237.23333333333332,
+    "duration": 19.433333333333334,
+    "reading_hold": 0.0,
+    "still": "stills/lenses9.jpg",
+    "transcript": "Here's a second question. If we hide the class labels and group similar score profiles together, do we get the original classes back? Notice exactly what's hidden. The analysis still starts from supplied groups of genes. What's withheld from the clustering step is the description of what kind of group each one is."
   },
   {
     "id": "lenses10",
-    "title": "Compare two maps",
-    "text": "The adjusted Rand index compares two ways of grouping the same items and accounts for agreement expected by chance. Perfect agreement scores one. The nervous system result is about a quarter, while the immune result is just over half. Both are above chance in the paper, and neither gives perfect recovery.",
-    "chapter": "Challenge the pattern",
+    "chapter": "Can we recover the classes?",
     "chapter_start": false,
-    "start": 226.53333333333333,
-    "frames": 637,
-    "voice": 227.08333333333334,
-    "focus": 237.30612433333334,
-    "intro": 0,
-    "tail": 0
+    "action": [
+      [
+        "0",
+        "!ari",
+        "The adjusted Rand index measures agreement after accounting for chance.",
+        0.0
+      ],
+      [
+        "perfect agreement",
+        "box2",
+        "One means perfect agreement.",
+        7.858916
+      ],
+      [
+        "quarter",
+        "row1",
+        "Nervous system  ·  Adjusted Rand index of 0.25.",
+        11.386125
+      ],
+      [
+        "just over half",
+        "row2",
+        "Immune system  ·  Adjusted Rand index of 0.55.",
+        13.72525
+      ],
+      [
+        "neither",
+        "regimeNote",
+        "Neither score is a percentage correct.",
+        17.599
+      ]
+    ],
+    "narration": "The adjusted Rand index compares two ways of grouping the same items and accounts for agreement expected by chance. Perfect agreement scores one. The nervous system result is about a quarter, while the immune result is just over half. Both are above chance in the paper, and neither gives perfect recovery.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 0.69,
+    "digest": "aee77d88b1e7a6e7e0749af0569e4b69c3c8c57c46ab11a76b50066b877b5bae",
+    "frame": 7700,
+    "frames": 603,
+    "start": 256.6666666666667,
+    "duration": 20.1,
+    "reading_hold": 0.0,
+    "still": "stills/lenses10.jpg",
+    "transcript": "The adjusted Rand index compares two ways of grouping the same items and accounts for agreement expected by chance. Perfect agreement scores one. The nervous system result is about a quarter, while the immune result is just over half. Both are above chance in the paper, and neither gives perfect recovery."
   },
   {
-    "id": "lenses11",
-    "title": "Which measurement would you defend?",
-    "text": "Try making the case for the measurement that won on internal similarity alone. What happens when you restore the background comparison? Now ask how the answer might change if you changed the catalogue of outside items. Those two checks will help you read a separation score without treating it as an intrinsic property of a group.",
-    "chapter": "Challenge the pattern",
+    "id": "vxl3",
+    "chapter": "Can we recover the classes?",
     "chapter_start": false,
-    "start": 247.76666666666668,
-    "frames": 704,
-    "voice": 248.3166666666667,
-    "focus": 258.2424166666667,
-    "intro": 0,
-    "tail": 3.243199999999999
+    "action": [
+      [
+        "0",
+        "!t0/bg",
+        "Return to the group with the higher internal score.",
+        0.0
+      ],
+      [
+        "lower its",
+        "~0.3,3.5,32",
+        "Lower only the outside mean.",
+        4.257416
+      ],
+      [
+        "outside average",
+        "rows",
+        "Both separations now equal 0.60.",
+        7.982666
+      ],
+      [
+        "below that",
+        "~0.14,1.4,14",
+        "A smaller background changes the winner again.",
+        11.237625
+      ],
+      [
+        "reference calculation",
+        "box1",
+        "Report the background with the winning view.",
+        15.309416
+      ]
+    ],
+    "narration": "Let's go back to our two measurements. Keep the higher internal score fixed and lower its background. The second measurement ties the first when its outside average reaches three tenths. Below that, it wins. A useful report gives the comparison group and the reference calculation alongside the winning measurement.",
+    "edge_rate": "+1%",
+    "edge_voice": "en-US-AndrewMultilingualNeural",
+    "pause_after": 1.65,
+    "digest": "c0af9a3b8273fa84693038ef52a080cad51126b92f0fec682aaa2861d593964a",
+    "frame": 8303,
+    "frames": 621,
+    "start": 276.76666666666665,
+    "duration": 20.7,
+    "reading_hold": 0.0,
+    "still": "stills/vxl3.jpg",
+    "transcript": "Let's go back to our two measurements. Keep the higher internal score fixed and lower its background. The second measurement ties the first when its outside average reaches three tenths. Below that, it wins. A useful report gives the comparison group and the reference calculation alongside the winning measurement."
   }
 ]
