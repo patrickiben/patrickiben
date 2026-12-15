@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G₂ geometry on a Joyce manifold | Patrick Iben</title>
+<meta name="description" content="Explore the seven terms of a G₂ three-form. Read Patrick Iben’s fixed-scale Joyce papers and inspect their verification kits.">
+<link rel="canonical" href="https://patrickiben.github.io/patrickiben/g2/">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:1.075rem/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#101c2e}
+.wrap{width:min(90%,70rem);margin:auto}
+header,.plate{background:#101c2e;color:#f0f6ff}
+nav,footer .wrap,.refs{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem 1.5rem}
+nav{padding:1.25rem 0;border-bottom:1px solid #586a83}
+nav a:first-child,footer a:first-child{margin-right:auto}
+a{color:#194f86;text-underline-offset:.23em;text-decoration-thickness:.07em}
+a:hover{text-decoration-thickness:.16em}
+nav a,.refs a,footer a{display:inline-flex;align-items:center;min-height:44px}
+header a,.plate a{color:#b9ddff}
+nav a:first-child{color:#fff;font-weight:650}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.skip{position:absolute;left:1rem;top:-10rem;background:white;color:black;padding:.6rem}
+.skip:focus{top:.7rem}
+h1,h2,h3{font:normal 2.25rem/1.14 Georgia,"Times New Roman",serif;text-wrap:balance;letter-spacing:-.028em;margin:0}
+h1{font-size:clamp(3.2rem,5.95vw,5rem)}
+h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:1.5rem}
+h3{font-size:1.65rem}
+p{max-width:67ch;margin:.8em 0}
+.lead{font-size:clamp(1.09rem,1.7vw,1.27rem);max-width:42ch}
+.study{display:grid;grid-template-columns:1.28fr 1fr;grid-template-areas:"intro diagram" "choose diagram";gap:0 5%;align-items:center;padding:3.4rem 0}
+.intro{grid-area:intro}
+.choice{grid-area:choose}
+.diagram{grid-area:diagram;width:100%;max-width:27rem;justify-self:center}
+svg{width:100%;display:block}
+.track{stroke:#8094af;stroke-width:1.65;fill:none}
+.track.on{stroke:var(--selected);stroke-width:6}
+.point circle{fill:#101c2e;stroke:#aabdce;stroke-width:1.7}
+.point.on circle{fill:var(--selected);stroke:#101c2e;stroke-width:3}
+.point text{fill:#f0f6ff;font:600 20px Georgia,serif;text-anchor:middle}
+.point.on text{fill:#101c2e}
+#diagram{--selected:#85d9ff}
+#diagram.minus{--selected:#ffca79}
+#terms{display:flex;gap:.5rem;flex-wrap:wrap;margin:.9rem 0}
+button{font:1.12rem Georgia,serif;cursor:pointer;background:none;color:#85d9ff;border:1px solid #8397b3;min-width:3.85rem;min-height:46px;padding:0 .45rem}
+button[data-neg]{color:#ffca79}
+button:hover{border-color:currentColor}
+button[aria-pressed=true]{background:#85d9ff;color:#101c2e;font-weight:bold}
+button[data-neg][aria-pressed=true]{background:#ffca79}
+button:focus-visible{outline-color:white;outline-offset:2px}
+#readout{min-height:3.2em}
+.source{font-size:.95rem}
+#papers{padding:clamp(2.5rem,5vw,4rem) 0}
+article{display:grid;grid-template-columns:1fr 2fr;gap:.6rem 5%;padding:1.8rem 0;border-top:1px solid #c1cddd}
+article p:first-child{margin-top:0}
+article:last-child{padding-bottom:0}
+code{overflow-wrap:anywhere;font-size:.9em}
+dt{font-size:1.12rem;font-weight:650}
+dd{max-width:65ch;margin:.35rem 0 1.3rem}
+dl{margin-bottom:0}
+dd:last-child{margin:0}
+footer{padding:1.6rem 0}
+@media(max-width:850px){
+.study{grid-template-columns:1fr;grid-template-areas:"intro" "diagram" "choose";padding:2rem 0}
+.intro,.choice{max-width:39rem;margin:auto;width:100%}
+.diagram{width:min(78%,19rem)}
+article{grid-template-columns:1fr}
+nav,footer .wrap,.refs{gap:.25rem 1rem;font-size:1rem}
+nav{padding:.5rem 0}
+#readout{min-height:4.8em}
+}
+@media(max-width:480px){nav a:first-child{width:100%}h1{font-size:2.65rem}.study{padding-top:1.5rem}.lead{margin-bottom:.6rem}button{min-width:21%}}
+@media(forced-colors:active){.track{stroke:GrayText}.track.on{stroke:CanvasText}.point circle{fill:Canvas;stroke:CanvasText}.point text{fill:CanvasText}.point.on circle{fill:CanvasText}.point.on text{fill:Canvas}button[aria-pressed=true]{border:4px double ButtonText}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header><nav class="wrap" aria-label="Main"><a href="https://github.com/patrickiben">Patrick Iben</a><a href="#papers">Papers and kits</a></nav></header>
+<main id="main" tabindex="-1">
+<section class="plate" aria-labelledby="heading">
+<div class="wrap study">
+<div class="intro">
+<h1 id="heading">G₂ geometry on a Joyce manifold</h1>
+<p class="lead">How do you describe a geometry in seven dimensions? Start with a pattern you can draw on paper. Each numbered point represents one coordinate direction.</p>
+</div>
+<div class="diagram">
+<svg id="diagram" viewBox="0 0 408 370" role="img" aria-labelledby="diagramTitle diagramDesc">
+<title id="diagramTitle">Seven points of the Fano plane</title>
+<desc id="diagramDesc">Corners 1, 2 and 4. Midpoints 3, 5 and 6. Center 7. Each line or circle identifies one triple in the flat form.</desc>
+<g class="track on" id="l123"><path d="M204 29 L30.795 329"/></g>
+<g class="track" id="l145"><path d="M204 29 L377.205 329"/></g>
+<g class="track" id="l167"><path d="M204 29 L204 329"/></g>
+<g class="track" id="l246"><path d="M30.795 329 L377.205 329"/></g>
+<g class="track" id="l257"><path d="M30.795 329 L290.603 179"/></g>
+<g class="track" id="l347"><path d="M377.205 329 L117.397 179"/></g>
+<g class="track" id="l356"><circle cx="204" cy="229" r="100"/></g>
+<g class="point on" transform="translate(204 29)"><circle r="18"/><text y="7">1</text></g>
+<g class="point on" transform="translate(30.795 329)"><circle r="18"/><text y="7">2</text></g>
+<g class="point on" transform="translate(117.397 179)"><circle r="18"/><text y="7">3</text></g>
+<g class="point" transform="translate(377.205 329)"><circle r="18"/><text y="7">4</text></g>
+<g class="point" transform="translate(290.603 179)"><circle r="18"/><text y="7">5</text></g>
+<g class="point" transform="translate(204 329)"><circle r="18"/><text y="7">6</text></g>
+<g class="point" transform="translate(204 229)"><circle r="18"/><text y="7">7</text></g>
+</svg>
+</div>
+<div class="choice">
+<p id="instructions">Select a term of the flat three-form. The digits name the three directions in that term. Try the last one to find the circle.</p>
+<div role="group" id="terms" aria-label="Signed coordinate triples">
+<button aria-pressed="true" aria-label="Plus 123">+123</button>
+<button aria-pressed="false" aria-label="Plus 145">+145</button>
+<button aria-pressed="false" aria-label="Plus 167">+167</button>
+<button aria-pressed="false" aria-label="Plus 246">+246</button>
+<button aria-pressed="false" aria-label="Minus 257" data-neg>−257</button>
+<button aria-pressed="false" aria-label="Minus 347" data-neg>−347</button>
+<button aria-pressed="false" aria-label="Minus 356" data-neg>−356</button>
+</div>
+<p id="readout" aria-live="polite" aria-atomic="true">Positive term 123. Directions 1, 2 and 3 lie on the left edge.</p>
+<p class="source">The Fano plane records which directions occur together. The signs come from the <a href="https://github.com/patrickiben/joyce-g2-a300/blob/a10c8fb8c9c0232e5af12fce7826f85bca34328c/manuscript/paper_a300.tex#L195-L198">coordinate formula in the paper</a>.</p>
+<noscript><style>#terms,#instructions{display:none}</style>The positive triples are 123, 145, 167 and 246. The negative triples are 257, 347 and 356.</noscript>
+</div>
+</div>
+</section>
+<section class="wrap" id="papers" aria-labelledby="public">
+<h2 id="public">From the formula to a metric</h2>
+<p>The diagram describes the flat starting point. The hard part comes after resolving the singularities of a quotient of the seven-dimensional torus. Can we correct the approximate geometry on that smooth space, and how large can the correction be?</p>
+<p>In these papers, <i>a</i> sets the size of the local resolution. Each verification kit belongs to a particular paper and scale.</p>
+<article>
+<h3>Full G₂ holonomy at <i>a</i> = 1/300</h3>
+<div>
+<p><strong>Start here.</strong> Joyce’s construction works at sufficiently small scales. This paper gives a specific scale and bounds how far the corrected three-form can be from the one we started with.</p>
+<p>The geometric argument uses numerical bounds and selected Lean 4 proofs. The default replay checks one Step 7 job and uses stored results for the rest. For the full Step 7 calculation, follow the setup instructions and run <code>bash replay_all.sh --full-step07</code> in the repository.</p>
+<div class="refs"><a href="https://github.com/patrickiben/joyce-g2-a300/blob/main/manuscript/paper_a300.pdf">Read the 1/300 paper</a><a href="https://github.com/patrickiben/joyce-g2-a300#one-command-end-to-end-verification">Verification kit</a><a href="https://github.com/patrickiben/joyce-g2-a300/blob/main/education/G2_A300_Study_Guide.pdf">Study guide</a><a href="https://github.com/patrickiben/joyce-g2-a300/tree/main/education">Teaching materials</a></div>
+</div>
+</article>
+<article>
+<h3>The earlier construction at <i>a</i> = 1/250</h3>
+<div><p>This is the geometric input used in the M-theory paper. The argument depends on archived certificates and regularity assumptions. The first tier of the kit takes some numerical records as inputs. Read its scope before interpreting a successful replay.</p>
+<div class="refs"><a href="https://github.com/patrickiben/joyce-g2-a250/blob/main/manuscript/paper1_v2.pdf">Read the 1/250 paper</a><a href="https://github.com/patrickiben/joyce-g2-a250/tree/main/public_kit">Kit and assumptions</a></div></div>
+</article>
+<article>
+<h3>Topology and M-theory</h3>
+<div><p>Which features depend only on how the manifold fits together? The integral topology calculation uses the underlying space. Conclusions about the metric depend on the 1/250 construction. Changing the scale requires checking those inputs again.</p>
+<div class="refs"><a href="https://github.com/patrickiben/joyce-g2-mtheory/blob/main/manuscript/paper2_v6.pdf">Read the M-theory paper</a><a href="https://github.com/patrickiben/joyce-g2-mtheory/tree/main/public_kit">Exact arithmetic kit</a></div></div>
+</article>
+</section>
+</main>
+<footer><div class="wrap"><a href="https://github.com/patrickiben">Patrick Iben on GitHub</a><a href="https://github.com/patrickiben/patrickiben/blob/main/RESEARCH_MAP.md">Research map</a><a href="https://github.com/patrickiben/patrickiben/tree/main/docs/g2">Page source</a></div></footer>
+<script>
+const figure = document.getElementById('diagram')
+const buttons = Array.from(document.querySelectorAll('#terms button'))
+const labels = ['lie on the left edge','lie on the right edge','lie on the vertical line','lie along the base','lie on the line from the lower left corner to the opposite edge','lie on the line from the lower right corner to the opposite edge','are the three midpoints on the circle']
+buttons.forEach((button,index) => button.addEventListener('click', () => {
+  const key = button.textContent.slice(1)
+  const negative = button.hasAttribute('data-neg')
+  buttons.forEach(b => b.setAttribute('aria-pressed', String(b === button)))
+  figure.classList.toggle('minus',negative)
+  figure.querySelectorAll('.track').forEach(t => t.classList.toggle('on',t.id==='l'+key))
+  figure.querySelectorAll('.point').forEach(p => p.classList.toggle('on',key.includes(p.textContent)))
+  document.getElementById('readout').textContent = (negative?'Negative':'Positive')+' term '+key+'. Directions '+key[0]+', '+key[1]+' and '+key[2]+' '+labels[index]+'.'
+}))
+</script>
+</body>
+</html>

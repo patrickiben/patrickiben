@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 177" width="1120" height="177" role="img" aria-labelledby="title desc">
+<title id="title">The seven terms of the canonical flat G₂ three-form</title>
+<desc id="desc">Each diagram highlights one signed triple. The corners are 1 at top, 2 at left and 4 at right. The left, right and bottom midpoints are 3, 5 and 6. The center is 7.</desc>
+<rect width="1120" height="177" fill="#101c2e"/>
+<g transform="translate(92,4)">
+<title>+123</title>
+<g fill="none" stroke="#566c85" stroke-width="1.5">
+<path d="M 0.000 18 L 57.158 117"/>
+<path d="M 0.000 18 L 0.000 117"/>
+<path d="M -57.158 117 L 57.158 117"/>
+<path d="M -57.158 117 L 28.579 67.5"/>
+<path d="M -28.579 67.5 L 57.158 117"/>
+<circle cx="0" cy="84" r="33"/>
+</g>
+<g fill="none" stroke="#85d9ff" stroke-width="3.6">
+<path d="M 0.000 18 L -57.158 117"/>
+</g>
+<circle cx="0.000" cy="18" r="6" fill="#85d9ff" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="-57.158" cy="117" r="6" fill="#85d9ff" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="-28.579" cy="67.5" r="6" fill="#85d9ff" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="57.158" cy="117" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="28.579" cy="67.5" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="0.000" cy="117" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="0.000" cy="84" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<text text-anchor="middle" y="155" fill="#85d9ff" font-family="Georgia,serif" font-size="24" font-weight="bold" letter-spacing="1">+ 123</text>
+</g>
+<g transform="translate(248,4)">
+<title>+145</title>
+<g fill="none" stroke="#566c85" stroke-width="1.5">
+<path d="M 0.000 18 L -57.158 117"/>
+<path d="M 0.000 18 L 0.000 117"/>
+<path d="M -57.158 117 L 57.158 117"/>
+<path d="M -57.158 117 L 28.579 67.5"/>
+<path d="M -28.579 67.5 L 57.158 117"/>
+<circle cx="0" cy="84" r="33"/>
+</g>
+<g fill="none" stroke="#85d9ff" stroke-width="3.6">
+<path d="M 0.000 18 L 57.158 117"/>
+</g>
+<circle cx="0.000" cy="18" r="6" fill="#85d9ff" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="-57.158" cy="117" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="-28.579" cy="67.5" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="57.158" cy="117" r="6" fill="#85d9ff" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="28.579" cy="67.5" r="6" fill="#85d9ff" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="0.000" cy="117" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="0.000" cy="84" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<text text-anchor="middle" y="155" fill="#85d9ff" font-family="Georgia,serif" font-size="24" font-weight="bold" letter-spacing="1">+ 145</text>
+</g>
+<g transform="translate(404,4)">
+<title>+167</title>
+<g fill="none" stroke="#566c85" stroke-width="1.5">
+<path d="M 0.000 18 L -57.158 117"/>
+<path d="M 0.000 18 L 57.158 117"/>
+<path d="M -57.158 117 L 57.158 117"/>
+<path d="M -57.158 117 L 28.579 67.5"/>
+<path d="M -28.579 67.5 L 57.158 117"/>
+<circle cx="0" cy="84" r="33"/>
+</g>
+<g fill="none" stroke="#85d9ff" stroke-width="3.6">
+<path d="M 0.000 18 L 0.000 117"/>
+</g>
+<circle cx="0.000" cy="18" r="6" fill="#85d9ff" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="-57.158" cy="117" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="-28.579" cy="67.5" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="57.158" cy="117" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="28.579" cy="67.5" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="0.000" cy="117" r="6" fill="#85d9ff" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="0.000" cy="84" r="6" fill="#85d9ff" stroke="#101c2e" stroke-width="1.4"/>
+<text text-anchor="middle" y="155" fill="#85d9ff" font-family="Georgia,serif" font-size="24" font-weight="bold" letter-spacing="1">+ 167</text>
+</g>
+<g transform="translate(560,4)">
+<title>+246</title>
+<g fill="none" stroke="#566c85" stroke-width="1.5">
+<path d="M 0.000 18 L -57.158 117"/>
+<path d="M 0.000 18 L 57.158 117"/>
+<path d="M 0.000 18 L 0.000 117"/>
+<path d="M -57.158 117 L 28.579 67.5"/>
+<path d="M -28.579 67.5 L 57.158 117"/>
+<circle cx="0" cy="84" r="33"/>
+</g>
+<g fill="none" stroke="#85d9ff" stroke-width="3.6">
+<path d="M -57.158 117 L 57.158 117"/>
+</g>
+<circle cx="0.000" cy="18" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="-57.158" cy="117" r="6" fill="#85d9ff" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="-28.579" cy="67.5" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="57.158" cy="117" r="6" fill="#85d9ff" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="28.579" cy="67.5" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="0.000" cy="117" r="6" fill="#85d9ff" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="0.000" cy="84" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<text text-anchor="middle" y="155" fill="#85d9ff" font-family="Georgia,serif" font-size="24" font-weight="bold" letter-spacing="1">+ 246</text>
+</g>
+<g transform="translate(716,4)">
+<title>-257</title>
+<g fill="none" stroke="#566c85" stroke-width="1.5">
+<path d="M 0.000 18 L -57.158 117"/>
+<path d="M 0.000 18 L 57.158 117"/>
+<path d="M 0.000 18 L 0.000 117"/>
+<path d="M -57.158 117 L 57.158 117"/>
+<path d="M -28.579 67.5 L 57.158 117"/>
+<circle cx="0" cy="84" r="33"/>
+</g>
+<g fill="none" stroke="#ffca79" stroke-width="3.6">
+<path d="M -57.158 117 L 28.579 67.5"/>
+</g>
+<circle cx="0.000" cy="18" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="-57.158" cy="117" r="6" fill="#ffca79" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="-28.579" cy="67.5" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="57.158" cy="117" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="28.579" cy="67.5" r="6" fill="#ffca79" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="0.000" cy="117" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="0.000" cy="84" r="6" fill="#ffca79" stroke="#101c2e" stroke-width="1.4"/>
+<text text-anchor="middle" y="155" fill="#ffca79" font-family="Georgia,serif" font-size="24" font-weight="bold" letter-spacing="1">− 257</text>
+</g>
+<g transform="translate(872,4)">
+<title>-347</title>
+<g fill="none" stroke="#566c85" stroke-width="1.5">
+<path d="M 0.000 18 L -57.158 117"/>
+<path d="M 0.000 18 L 57.158 117"/>
+<path d="M 0.000 18 L 0.000 117"/>
+<path d="M -57.158 117 L 57.158 117"/>
+<path d="M -57.158 117 L 28.579 67.5"/>
+<circle cx="0" cy="84" r="33"/>
+</g>
+<g fill="none" stroke="#ffca79" stroke-width="3.6">
+<path d="M -28.579 67.5 L 57.158 117"/>
+</g>
+<circle cx="0.000" cy="18" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="-57.158" cy="117" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="-28.579" cy="67.5" r="6" fill="#ffca79" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="57.158" cy="117" r="6" fill="#ffca79" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="28.579" cy="67.5" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="0.000" cy="117" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="0.000" cy="84" r="6" fill="#ffca79" stroke="#101c2e" stroke-width="1.4"/>
+<text text-anchor="middle" y="155" fill="#ffca79" font-family="Georgia,serif" font-size="24" font-weight="bold" letter-spacing="1">− 347</text>
+</g>
+<g transform="translate(1028,4)">
+<title>-356</title>
+<g fill="none" stroke="#566c85" stroke-width="1.5">
+<path d="M 0.000 18 L -57.158 117"/>
+<path d="M 0.000 18 L 57.158 117"/>
+<path d="M 0.000 18 L 0.000 117"/>
+<path d="M -57.158 117 L 57.158 117"/>
+<path d="M -57.158 117 L 28.579 67.5"/>
+<path d="M -28.579 67.5 L 57.158 117"/>
+</g>
+<g fill="none" stroke="#ffca79" stroke-width="3.6">
+<circle cx="0" cy="84" r="33"/>
+</g>
+<circle cx="0.000" cy="18" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="-57.158" cy="117" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="-28.579" cy="67.5" r="6" fill="#ffca79" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="57.158" cy="117" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="28.579" cy="67.5" r="6" fill="#ffca79" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="0.000" cy="117" r="6" fill="#ffca79" stroke="#101c2e" stroke-width="1.4"/>
+<circle cx="0.000" cy="84" r="3.5" fill="#9baec5" stroke="#101c2e" stroke-width="1.4"/>
+<text text-anchor="middle" y="155" fill="#ffca79" font-family="Georgia,serif" font-size="24" font-weight="bold" letter-spacing="1">− 356</text>
+</g>
+</svg>
