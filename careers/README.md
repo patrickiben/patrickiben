@@ -11,4 +11,4 @@ Updated **14 December 2026**.
 
 The resume highlights professional clinical biostatistics experience, computer-assisted proof and formal verification kits, selected research software, and twelve manuscripts. The full CV details those twelve studies (five formal/exact-arithmetic proofs and seven empirical/statistical manuscripts), permanent Zenodo DOIs, teaching companions, scientific software, and clinical expertise.
 
-[Manuscripts, code and applications (13 studies)](../RESEARCH_MAP.md) · [GitHub profile](https://github.com/patrickiben) · [Email Patrick](mailto:patrickiben@gmail.com)
+[Manuscripts, code and applications](../RESEARCH_MAP.md) · [GitHub profile](https://github.com/patrickiben) · [Email Patrick](mailto:patrickiben@gmail.com)
