@@ -12,11 +12,7 @@ I build computer-assisted proofs and statistical tools. I want readers to be abl
 
 **How small is “sufficiently small”?** Joyce’s construction gives metrics with full G₂ holonomy when the resolution scale is small enough. My [computer-assisted proof](https://github.com/patrickiben/joyce-g2-a300) establishes existence at **a = 1/300** on a specific closed seven-dimensional manifold. It combines geometric arguments, rigorous numerical bounds and Lean 4 proofs of selected steps.
 
-<a href="https://patrickiben.github.io/patrickiben/g2/"><picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/patrickiben/patrickiben/main/profile/g2-compact.svg">
-  <img src="https://raw.githubusercontent.com/patrickiben/patrickiben/main/profile/g2-form.svg" alt="Seven signed coordinate triples of the flat G₂ form. Positive terms 123, 145, 167 and 246. Negative terms 257, 347 and 356." width="100%">
-</picture></a>
-
+<a href="https://patrickiben.github.io/patrickiben/g2/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/patrickiben/patrickiben/main/profile/g2-compact.svg"><img src="https://raw.githubusercontent.com/patrickiben/patrickiben/main/profile/g2-form.svg" alt="Seven signed coordinate triples of the flat G₂ form. Positive terms 123, 145, 167 and 246. Negative terms 257, 347 and 356." width="100%"></picture></a>
 <sub>The seven terms of the [flat three-form](https://github.com/patrickiben/joyce-g2-a300/blob/a10c8fb8c9c0232e5af12fce7826f85bca34328c/manuscript/paper_a300.tex#L195-L198). Select the diagram to trace each term. The top vertex is coordinate 1.</sub>
 
 **[Read the 1/300 paper](https://github.com/patrickiben/joyce-g2-a300/blob/main/manuscript/paper_a300.pdf)** · [Plain-language companion](https://github.com/patrickiben/joyce-g2-a300/blob/main/education/G2_A300_Companion.pdf) · [Run the checks](https://github.com/patrickiben/joyce-g2-a300#one-command-end-to-end-verification) · [Archived kit](https://doi.org/10.5281/zenodo.25029991)
