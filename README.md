@@ -4,7 +4,7 @@
 
 I build computer-assisted proofs and statistical tools. I want readers to be able to change an assumption, rerun a calculation and see exactly which conclusions survive.
 
-[Research map](https://github.com/patrickiben/patrickiben/blob/main/RESEARCH_MAP.md) · [Project directory](https://github.com/patrickiben/patrickiben/blob/main/PORTFOLIO.md) · [Video tutorials](#video-tutorials) · [Résumé](https://github.com/patrickiben/patrickiben/blob/main/careers/Patrick_Iben_Resume.pdf) · [CV](https://github.com/patrickiben/patrickiben/blob/main/careers/Patrick_Iben_CV.pdf) · [ORCID](https://orcid.org/0009-0005-2443-7973) · [LinkedIn](https://www.linkedin.com/in/patrickiben) · [Email](mailto:patrickiben@gmail.com)
+[Research map](https://github.com/patrickiben/patrickiben/blob/main/RESEARCH_MAP.md) · [Project directory](https://github.com/patrickiben/patrickiben/blob/main/PORTFOLIO.md) · [Video tutorials](#user-content-video-tutorials) · [Résumé](https://github.com/patrickiben/patrickiben/blob/main/careers/Patrick_Iben_Resume.pdf) · [CV](https://github.com/patrickiben/patrickiben/blob/main/careers/Patrick_Iben_CV.pdf) · [ORCID](https://orcid.org/0009-0005-2443-7973) · [LinkedIn](https://www.linkedin.com/in/patrickiben) · [Email](mailto:patrickiben@gmail.com)
 
 ## The G₂ research program
 

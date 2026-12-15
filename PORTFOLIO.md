@@ -1,6 +1,6 @@
 # Research and software directory
 
-[Patrick Iben](https://github.com/patrickiben) · [Papers and evidence](RESEARCH_MAP.md) · [Video tutorials](https://github.com/patrickiben/patrickiben#video-tutorials) · [Résumé and CV](careers/)
+[Patrick Iben](https://github.com/patrickiben) · [Papers and evidence](RESEARCH_MAP.md) · [Video tutorials](https://github.com/patrickiben/patrickiben#user-content-video-tutorials) · [Résumé and CV](careers/)
 
 [Mathematics](#mathematics-and-physics) · [Clinical work](#clinical-biostatistics) · [Data and studies](#data-and-studies) · [Callosum](#callosum) · [Evaluation and signals](#ai-evaluation-and-signal-tools)
 

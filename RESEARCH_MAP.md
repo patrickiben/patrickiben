@@ -2,7 +2,7 @@
 
 Fourteen papers are listed here, including preprints and manuscripts under review. The two E₈ papers have separate evidence packages. Use the kit linked in the same row as the paper.
 
-[G₂ research program](https://patrickiben.github.io/patrickiben/g2/) · [Profile](https://github.com/patrickiben) · [Project directory](PORTFOLIO.md) · [All eleven video tutorials](https://github.com/patrickiben/patrickiben#video-tutorials) · [Seven video tutorials with interactive lessons](https://patrickiben.github.io/patrickiben/studies/) · [Download lessons](https://github.com/patrickiben/patrickiben/releases/download/research-tutorials-2026-12-15/SevenResearchTutorials.zip) · [Watch the CellGemma audit](https://youtu.be/mqsvwC9OHnc)
+[G₂ research program](https://patrickiben.github.io/patrickiben/g2/) · [Profile](https://github.com/patrickiben) · [Project directory](PORTFOLIO.md) · [All eleven video tutorials](https://github.com/patrickiben/patrickiben#user-content-video-tutorials) · [Seven video tutorials with interactive lessons](https://patrickiben.github.io/patrickiben/studies/) · [Download lessons](https://github.com/patrickiben/patrickiben/releases/download/research-tutorials-2026-12-15/SevenResearchTutorials.zip) · [Watch the CellGemma audit](https://youtu.be/mqsvwC9OHnc)
 
 ## 1. Mathematics, physics and coding theory (6 papers)
 
