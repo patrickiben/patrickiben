@@ -1,0 +1,539 @@
+1
+00:00:00,099 --> 00:00:04,263
+Suppose three DNA changes at
+the same genomic position tie
+
+2
+00:00:04,443 --> 00:00:08,224
+for top discrepancy on predicted
+chromatin contact maps.
+
+3
+00:00:08,540 --> 00:00:11,998
+Subtract each map's mean,
+and suddenly one allele
+
+4
+00:00:11,998 --> 00:00:15,055
+snaps out in front, even
+though every persistence
+
+5
+00:00:15,055 --> 00:00:17,778
+interval keeps its exact same lifetime.
+
+6
+00:00:18,094 --> 00:00:20,402
+Did centering uncover better biology,
+
+7
+00:00:20,743 --> 00:00:24,734
+or did moving two diagram
+origins just break a tie?
+
+8
+00:00:25,569 --> 00:00:26,676
+Here's why that happens.
+
+9
+00:00:26,993 --> 00:00:31,813
+On predicted 512-bin contact
+maps, native persistence
+
+10
+00:00:31,813 --> 00:00:34,932
+coordinates use minus the
+predicted log enrichment.
+
+11
+00:00:35,260 --> 00:00:39,647
+Subtracting the mean of a map adds
+that constant to both birth and death,
+
+12
+00:00:40,087 --> 00:00:42,716
+leaving every interval's length untouched.
+
+13
+00:00:43,032 --> 00:00:46,157
+Common shifts cancel out,
+yet when reference and
+
+14
+00:00:46,157 --> 00:00:48,966
+alternate maps have different
+means, their relative
+
+15
+00:00:48,966 --> 00:00:53,137
+shift translates one diagram
+against the other and moves
+
+16
+00:00:53,137 --> 00:00:55,847
+bottleneck distance by up
+to the size of that shift.
+
+17
+00:00:56,151 --> 00:00:58,384
+Keep three boundaries fixed throughout:
+
+18
+00:00:58,750 --> 00:01:02,865
+this audits a preprocessing choice
+rather than physical chromatin
+
+19
+00:01:02,946 --> 00:01:06,776
+or clinical pathogenicity, the
+slider tracks a preprocessing
+
+20
+00:01:06,776 --> 00:01:09,486
+fraction rather than a
+biological trajectory,
+
+21
+00:01:09,777 --> 00:01:14,437
+and numerical bounds use a practical
+tolerance instead of an exact-real proof.
+
+22
+00:01:15,219 --> 00:01:18,801
+Let's watch this happen live
+on a clean synthetic control.
+
+23
+00:01:19,117 --> 00:01:22,663
+At centering fraction zero,
+all three alternates tie
+
+24
+00:01:22,694 --> 00:01:25,781
+at native distance one, so
+our illustrative target,
+
+25
+00:01:25,961 --> 00:01:29,296
+alternate B, shares
+one-third of the top credit.
+
+26
+00:01:29,625 --> 00:01:31,994
+Now glide the centering
+fraction up to one,
+
+27
+00:01:32,372 --> 00:01:35,249
+and watch the shifted
+point move parallel to the
+
+28
+00:01:35,249 --> 00:01:38,417
+diagonal while its lifetime
+stays frozen at four.
+
+29
+00:01:38,734 --> 00:01:41,759
+Because each alternate carries
+a different mean shift,
+
+30
+00:01:41,914 --> 00:01:43,578
+the three-way tie breaks apart:
+
+31
+00:01:43,969 --> 00:01:48,306
+the first alternate, A, climbs
+out in front as the unique winner,
+
+32
+00:01:48,486 --> 00:01:50,521
+while alternate B drops to zero credit.
+
+33
+00:01:50,838 --> 00:01:53,628
+Widen the tie tolerance,
+and top-set membership
+
+34
+00:01:53,659 --> 00:01:57,291
+changes immediately without
+moving a single distance.
+
+35
+00:01:58,064 --> 00:02:00,818
+A natural shortcut is
+to assume the mean shift
+
+36
+00:02:00,818 --> 00:02:03,095
+alone tells you which
+way a distance moves.
+
+37
+00:02:03,411 --> 00:02:07,241
+Switch to the opposite-response
+control and that shortcut fails:
+
+38
+00:02:07,421 --> 00:02:11,696
+both alternates start at distance
+one and receive the exact same shift,
+
+39
+00:02:12,037 --> 00:02:13,974
+yet one rises while the other falls,
+
+40
+00:02:13,974 --> 00:02:16,733
+because they sit on opposite
+sides of the reference interval.
+
+41
+00:02:17,062 --> 00:02:18,763
+Now switch to the turning path.
+
+42
+00:02:19,116 --> 00:02:21,535
+Here the distance equals
+one at both endpoints,
+
+43
+00:02:21,827 --> 00:02:25,545
+so a straight line between
+endpoints looks completely flat.
+
+44
+00:02:25,849 --> 00:02:30,174
+Glide halfway to 0.5, and the
+distance plunges straight to
+
+45
+00:02:30,174 --> 00:02:33,701
+zero as the shifted point
+passes right over the reference.
+
+46
+00:02:34,017 --> 00:02:38,070
+Only the shaded endpoint envelope
+safely encloses that turn.
+
+47
+00:02:38,883 --> 00:02:42,688
+Two more geometric traps matter
+before we touch genomic results.
+
+48
+00:02:43,004 --> 00:02:46,661
+In the diagonal-cap control,
+distance climbs at first and
+
+49
+00:02:46,661 --> 00:02:50,300
+then snaps flat once matching
+a low-lifetime feature to the
+
+50
+00:02:50,300 --> 00:02:53,530
+diagonal becomes cheaper than
+matching across diagrams.
+
+51
+00:02:53,846 --> 00:02:56,451
+Next, switch to the multiplicity control,
+
+52
+00:02:56,742 --> 00:03:00,052
+where the reference carries two
+copies of the same interval.
+
+53
+00:03:00,368 --> 00:03:04,371
+At native origin zero, every
+point has a zero-distance neighbor
+
+54
+00:03:04,371 --> 00:03:08,060
+in the one-copy alternate, yet
+full bottleneck matching still
+
+55
+00:03:08,060 --> 00:03:11,995
+costs two because the extra
+copy must match the diagonal.
+
+56
+00:03:12,324 --> 00:03:15,287
+That gap explains why a simple
+nearest-neighbor witness
+
+57
+00:03:15,356 --> 00:03:19,161
+cannot replace complete
+matching, and why bounds abstain
+
+58
+00:03:19,161 --> 00:03:21,995
+whenever a rival sits
+inside the remaining margin.
+
+59
+00:03:22,785 --> 00:03:25,006
+Now scroll down to the genomic study
+
+60
+00:03:25,037 --> 00:03:28,545
+across two AlphaGenome contact tracks.
+
+61
+00:03:28,837 --> 00:03:33,298
+On the first cell line, across
+discovery and new-locus replication,
+
+62
+00:03:33,663 --> 00:03:37,592
+every single comparison numerically
+saturated, and mean centering
+
+63
+00:03:37,592 --> 00:03:42,172
+resolved nearly every native tie
+while preserving every strict leader.
+
+64
+00:03:42,488 --> 00:03:46,182
+Yet sharper rankings did not mean
+better clinical discrimination:
+
+65
+00:03:46,572 --> 00:03:49,894
+on new-locus replication,
+credit for the selected allele
+
+66
+00:03:49,963 --> 00:03:53,013
+actually fell after
+centering, and none of the 16
+
+67
+00:03:53,013 --> 00:03:55,847
+discovery tests survived
+multiple-testing correction.
+
+68
+00:03:56,593 --> 00:04:00,311
+Next, predictions were locked up
+front on a second cell-line track,
+
+69
+00:04:00,664 --> 00:04:05,621
+IMR-90, across those exact
+same 84 replication sites.
+
+70
+00:04:05,949 --> 00:04:09,730
+Stronger native bounds
+identified 49 centered leaders
+
+71
+00:04:09,761 --> 00:04:14,903
+versus just 7 with simple bounds,
+adding 42 decisions across
+
+72
+00:04:14,903 --> 00:04:19,148
+6 genes with zero contradictions
+and 35 unresolved sites.
+
+73
+00:04:19,476 --> 00:04:23,331
+Just as importantly, 3 sites
+broke endpoint saturation,
+
+74
+00:04:23,647 --> 00:04:28,430
+proving saturation isn't universal, and
+simple root-mean-square map baselines
+
+75
+00:04:28,585 --> 00:04:32,316
+still outperformed persistence credit
+after centering on both tracks.
+
+76
+00:04:33,126 --> 00:04:36,251
+You can run the exact same
+audit on your own finite
+
+77
+00:04:36,251 --> 00:04:40,001
+persistence diagrams without
+uploading anything to a server.
+
+78
+00:04:40,329 --> 00:04:45,174
+Paste a small JSON record with your
+reference diagram, alternate diagrams,
+
+79
+00:04:45,292 --> 00:04:49,060
+and declared shifts right into
+the local editor, click Run audit,
+
+80
+00:04:49,413 --> 00:04:52,253
+and everything executes
+directly inside your browser.
+
+81
+00:04:52,607 --> 00:04:56,572
+For larger cohorts, the
+dependency-free Python package runs
+
+82
+00:04:56,572 --> 00:05:00,607
+locally from the command line
+on up to 128 points per diagram,
+
+83
+00:05:00,936 --> 00:05:03,974
+with optional Hera mode
+scaling up to 20,000 points.
+
+84
+00:05:04,777 --> 00:05:08,236
+To check that those saturation
+exceptions weren't an artifact of
+
+85
+00:05:08,236 --> 00:05:12,617
+one persistence library, a separate
+Julia implementation rebuilt
+
+86
+00:05:12,617 --> 00:05:17,134
+72 full diagrams across
+9 sites on both tracks,
+
+87
+00:05:17,524 --> 00:05:23,384
+reproducing over 847,000 persistence intervals
+and all three exceptions identically,
+
+88
+00:05:23,799 --> 00:05:27,097
+though bottleneck matching
+still uses the same solver.
+
+89
+00:05:27,401 --> 00:05:31,144
+Earlier profile controls also
+showed ClinVar alleles ranking
+
+90
+00:05:31,144 --> 00:05:36,429
+first at 88% of nonsense sites
+versus 38% of missense sites,
+
+91
+00:05:36,794 --> 00:05:39,684
+underscoring how molecular
+consequence shapes rankings.
+
+92
+00:05:40,000 --> 00:05:41,936
+Keep four guardrails in view:
+
+93
+00:05:42,438 --> 00:05:46,058
+removing a tie proves
+decisiveness rather than biology,
+
+94
+00:05:46,448 --> 00:05:49,461
+equal lifetimes don't
+guarantee equal distances,
+
+95
+00:05:49,641 --> 00:05:52,270
+practical tolerances
+aren't exact-real proofs,
+
+96
+00:05:52,438 --> 00:05:55,426
+and predicted maps aren't
+measured chromatin contacts.
+
+97
+00:05:56,263 --> 00:05:59,994
+Putting this together gives
+any genomics team a 4-step
+
+98
+00:05:59,994 --> 00:06:04,165
+checklist before trusting
+preprocessing-sensitive rankings.
+
+99
+00:06:04,531 --> 00:06:08,299
+First, lock your filtration
+conventions and declare every
+
+100
+00:06:08,299 --> 00:06:12,259
+relative shift up front, without
+silently dropping intervals.
+
+101
+00:06:12,588 --> 00:06:16,739
+Second, preserve duplicate
+points and test more than one tie
+
+102
+00:06:16,739 --> 00:06:19,945
+tolerance so you see which
+splits depend on the threshold.
+
+103
+00:06:20,323 --> 00:06:24,858
+Third, lock witness bounds from
+native diagrams alone before peeking
+
+104
+00:06:24,858 --> 00:06:28,942
+at centered scores, and report
+every unresolved site openly.
+
+105
+00:06:29,308 --> 00:06:32,952
+Fourth, always benchmark
+against simple root-mean-square
+
+106
+00:06:32,952 --> 00:06:36,455
+map baselines and
+consequence controls before
+
+107
+00:06:36,455 --> 00:06:39,116
+calling sharper rankings a biological win.
+
+108
+00:06:39,913 --> 00:06:43,891
+You can explore all five synthetic
+controls right in your browser,
+
+109
+00:06:44,182 --> 00:06:47,913
+paste your own persistence
+diagrams, or run the dependency-free
+
+110
+00:06:47,913 --> 00:06:51,404
+Python auditor locally, all from
+the links in the description below.
+
+111
+00:06:51,732 --> 00:06:52,517
+Thanks for watching.

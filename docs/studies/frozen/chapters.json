@@ -1,0 +1,72 @@
+[
+  {
+    "id": "s01_intro_card",
+    "title": "The Core Conflict: Learning Under Frozen Rules",
+    "start": 0.0,
+    "mmss": "00:00",
+    "text": "Suppose a decision-support tool keeps learning from reported outcomes after release, yet must keep safety rules locked against bad shortcuts. Cap every learned adjustment at a hard bound B, and one single number suddenly controls everything. What does that bound actually protect, what does it cost when the rules are wrong, and do complex adaptive modules even beat simple learners inside it?"
+  },
+  {
+    "id": "s02_architecture_and_scope",
+    "title": "Architecture and Strict Boundaries",
+    "start": 23.898,
+    "mmss": "00:23",
+    "text": "We audited an eight-level modular system with no language model writing plans. Levels zero and seven hold hash-pinned safety rules and domain knowledge that only human releases can edit, while levels one through six handle intake, questions, planning, allocation, ranking, and bounded updates. Keep two boundaries fixed from the start: every result here is computational with no physical system tested, and no optional component earned deployment admission."
+  },
+  {
+    "id": "s03_2b_margin_attack",
+    "title": "Proposition 2: The Exact 2B Margin",
+    "start": 53.604,
+    "mmss": "00:53",
+    "text": "Here's the paper's central proof in action. When fixed rule scores don't read learned values and each option's bias stays within plus or minus B, learning can swap two options only if their rule scores sit within two B. With B at five hundredths, any gap above one tenth is locked tight: under fabricated success reports, bounded learners chose the bad option zero times, while unbounded Thompson sampling picked it eight hundred fourteen times out of fifteen hundred. Now glide the gap inside two B, and protection vanishes immediately."
+  },
+  {
+    "id": "s04_2b_wrong_prior",
+    "title": "The Flip Side: Locked Wrong Priors",
+    "start": 88.806,
+    "mmss": "01:28",
+    "text": "That exact same proof cuts both ways. Switch to a scenario where the fixed rule is mistakenly wrong, and push the gap beyond two B. Now even thousands of honest outcome reports can never lift the better option into first place. In simulation, that locked prior cost nearly three tenths in regret against Thompson sampling, which means prior rules outside two B have to be validated independently."
+  },
+  {
+    "id": "s05_silent_bug_and_mutants",
+    "title": "Passing 76 Tests While Changing Zero Decisions",
+    "start": 115.2,
+    "mmss": "01:55",
+    "text": "Before this audit, the released code passed all seventy-six tests in its registry, including a check that feedback engaged learning. Yet after fifteen hundred straight successes, the released rule reached less than one percent of its bound and changed zero decisions, because accidental double retention shrank its scale a thousandfold. Mutation testing exposed a second blind spot: authored mutants caught ninety-eight percent, yet exhaustive scans found one hundred twenty-seven unexercised material-limit thresholds."
+  },
+  {
+    "id": "s06_clipping_trap",
+    "title": "Why Independent Clipping Broke Learning",
+    "start": 148.122,
+    "mmss": "02:28",
+    "text": "In the first full-loop simulation and in the Hope module, another subtle failure appeared. Drag a shared negative offset below minus five hundredths, and watch what independent clipping does: every single action gets pinned flat at the lower bound, wiping out all ranking differences in over seventy-two percent of multi-option episodes. Subtracting the mean across eligible actions before clipping, called a centered read, restores clean contrasts inside the exact same envelope."
+  },
+  {
+    "id": "s07_ijk_explorer",
+    "title": "Experiments I, J, and K: Simple Learners Held the Lead",
+    "start": 177.9,
+    "mmss": "02:57",
+    "text": "Now let's inspect the three pre-specified full-loop studies on fresh histories, measured in expected net utility per episode. In Experiment I, the original full system scored nearly three hundredths below a simple keyed moving average. Switch to Experiment J's ablations: centering and auditing fixed every invalid allocation and lifted the full system by over two hundredths, yet it still trailed a simple keyed Beta baseline. Finally, in Experiment K's shared-preference setting, full minus a simple pooled moving average crossed zero, showing no established advantage."
+  },
+  {
+    "id": "s08_admission_collapse",
+    "title": "The Collinear Admission Blind Spot",
+    "start": 217.83,
+    "mmss": "03:37",
+    "text": "Component admission uncovered one more surprise. A leave-one-out Brier rule kept false alarms down at just over one percent across five useless solvers, and admitted one strong solver over eighty-three percent of the time. Put two nearly identical strong solvers in the same pool, though, and admission collapsed to just two percent. Dropping one duplicate leaves the other behind, so leave-one-out can't tell uselessness from redundancy."
+  },
+  {
+    "id": "s09_quiz_and_browser",
+    "title": "Checking Understanding and Exploring Passages",
+    "start": 246.216,
+    "mmss": "04:06",
+    "text": "You can test every concept interactively right in the browser. Click an answer on the twelve-item transfer quiz for immediate feedback on core theorems, scope boundaries, and engineering transfer cases. Below it, type any topic like Proposition 2 into the passage browser to jump straight to plain-language explanations, evidence labels, and explicit nonclaims for all twenty-eight passages."
+  },
+  {
+    "id": "s10_outro_card",
+    "title": "Four Engineering Takeaways and Open Artifacts",
+    "start": 271.77,
+    "mmss": "04:31",
+    "text": "Four practical priorities stand out: test update magnitude rather than plumbing alone, center adjustments before clipping, benchmark against strong keyed and pooled simple learners inside the same bound, and test correlated components as groups. Because simple learners inherit the exact same two-B protection from the bound, complex modules have to earn their keep on decision quality. All code, minimal verification data, and Zenodo archives are open at the links on screen."
+  }
+]

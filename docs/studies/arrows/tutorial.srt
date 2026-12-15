@@ -1,0 +1,331 @@
+1
+00:00:05,142 --> 00:00:09,019
+Imagine you can support just one
+of three units in a network.
+
+2
+00:00:09,115 --> 00:00:11,779
+The middle unit has the
+biggest problem right now.
+
+3
+00:00:11,875 --> 00:00:15,479
+The one on the left looks
+quiet, but its problems travel.
+
+4
+00:00:15,588 --> 00:00:19,539
+If you want to limit the next wave of
+disruption, which one should you choose?
+
+5
+00:00:19,635 --> 00:00:21,742
+Let's keep both possibilities in view.
+
+6
+00:00:23,749 --> 00:00:25,101
+Select current burden.
+
+7
+00:00:25,185 --> 00:00:27,725
+The middle unit stands out immediately.
+
+8
+00:00:27,821 --> 00:00:31,636
+A response based on current damage
+would give it the most attention,
+
+9
+00:00:31,756 --> 00:00:34,693
+and that can make perfect
+sense for immediate relief.
+
+10
+00:00:34,789 --> 00:00:36,982
+Our question asks for something different.
+
+11
+00:00:37,103 --> 00:00:41,475
+How far could a change at each unit travel
+through the network in the next step?
+
+12
+00:00:43,544 --> 00:00:45,181
+Follow the arrows from the left.
+
+13
+00:00:45,265 --> 00:00:48,423
+Eight units of influence
+go out, and two come back.
+
+14
+00:00:48,519 --> 00:00:50,663
+That leaves a net export of six.
+
+15
+00:00:50,760 --> 00:00:55,193
+The most affected unit and the largest
+net exporter are different here.
+
+16
+00:00:55,277 --> 00:00:58,794
+We're using simple arrow
+weights to build intuition
+
+17
+00:00:58,804 --> 00:01:02,124
+before looking at how the
+study estimated transmission.
+
+18
+00:01:08,621 --> 00:01:12,213
+Try reversing every arrow
+without changing its weight.
+
+19
+00:01:12,309 --> 00:01:15,270
+The total amount of traffic
+is exactly the same,
+
+20
+00:01:15,465 --> 00:01:18,241
+yet the left unit has
+become a net receiver.
+
+21
+00:01:18,337 --> 00:01:21,507
+A single number describing how
+much the network is connected
+
+22
+00:01:21,517 --> 00:01:24,144
+couldn't have warned us
+about that reversal.
+
+23
+00:01:24,252 --> 00:01:26,471
+It lost the information about direction.
+
+24
+00:01:28,470 --> 00:01:32,842
+Return to the original direction
+and move halfway toward symmetry.
+
+25
+00:01:32,913 --> 00:01:35,799
+On each link, transfer half the distance
+
+26
+00:01:35,809 --> 00:01:38,547
+toward the average of the
+two opposing weights.
+
+27
+00:01:38,643 --> 00:01:40,466
+The total stays fixed again.
+
+28
+00:01:40,562 --> 00:01:43,571
+Our left unit still exports
+more than it receives,
+
+29
+00:01:43,581 --> 00:01:46,072
+but its net advantage
+has been cut in half.
+
+30
+00:01:48,070 --> 00:01:53,259
+Go all the way. Every pair now sends
+the same amount in both directions.
+
+31
+00:01:53,367 --> 00:01:57,454
+The network is still connected,
+and a disturbance can still move.
+
+32
+00:01:57,550 --> 00:02:01,018
+But there's no unique net
+exporter left in this example.
+
+33
+00:02:01,115 --> 00:02:03,568
+If a strategy relied on that distinction,
+
+34
+00:02:03,652 --> 00:02:06,588
+we'd expect its special advantage to fade.
+
+35
+00:02:13,088 --> 00:02:16,173
+In the paper, arrows aren't
+supplied with the data.
+
+36
+00:02:16,281 --> 00:02:19,229
+The researchers fit a
+model of how changes at
+
+37
+00:02:19,239 --> 00:02:22,249
+one unit predict later
+changes across the system.
+
+38
+00:02:22,358 --> 00:02:24,996
+Then they ask how much
+of each unit's forecast
+
+39
+00:02:25,006 --> 00:02:27,955
+uncertainty comes from shocks elsewhere.
+
+40
+00:02:28,051 --> 00:02:32,237
+That extra step matters when you compare
+the paper with our three node example.
+
+41
+00:02:34,249 --> 00:02:37,383
+Now compare two policies
+using the fitted system.
+
+42
+00:02:37,492 --> 00:02:40,044
+One directs support according to damage.
+
+43
+00:02:40,152 --> 00:02:43,113
+The other targets the
+estimated transmitter.
+
+44
+00:02:43,197 --> 00:02:46,949
+You can have a highly connected system
+where those choices are similar
+
+45
+00:02:46,959 --> 00:02:50,168
+because the same unit stands
+out for both reasons.
+
+46
+00:02:50,276 --> 00:02:54,029
+In that case, learning the
+direction may buy you very little.
+
+47
+00:02:56,074 --> 00:02:59,257
+Here's the stronger test.
+Take the fitted dynamics
+
+48
+00:02:59,267 --> 00:03:02,834
+toward their symmetric version
+and run the comparisons again.
+
+49
+00:03:02,930 --> 00:03:05,681
+It's important to recalculate performance.
+
+50
+00:03:05,777 --> 00:03:08,824
+Just making the diagram look
+balanced wouldn't tell us
+
+51
+00:03:08,834 --> 00:03:11,955
+whether the original improvement
+depended on direction.
+
+52
+00:03:12,039 --> 00:03:16,683
+Even with total weight held fixed, the
+paths through the network can change.
+
+53
+00:03:23,221 --> 00:03:24,907
+Before looking at the outcomes,
+
+54
+00:03:24,917 --> 00:03:28,373
+the study committed to
+predictions about new settings.
+
+55
+00:03:28,469 --> 00:03:31,566
+Look at the full scorecard
+for the five outside tests.
+
+56
+00:03:31,662 --> 00:03:35,823
+Two predictions held up, one
+needed refinement, and two failed.
+
+57
+00:03:35,919 --> 00:03:39,016
+Keeping the misses visible
+tells us how hard it is
+
+58
+00:03:39,026 --> 00:03:42,940
+to guess the structure of an
+unfamiliar network in advance.
+
+59
+00:03:44,949 --> 00:03:47,873
+You may also see five out
+of seven in the paper.
+
+60
+00:03:47,981 --> 00:03:49,271
+That's a different question.
+
+61
+00:03:49,355 --> 00:03:51,857
+It asks how often the analysis recovered a
+
+62
+00:03:51,867 --> 00:03:55,113
+historical origin across
+the seven networks.
+
+63
+00:03:55,221 --> 00:03:59,159
+It would be a mistake to describe
+that fraction as the success rate
+
+64
+00:03:59,169 --> 00:04:03,578
+of the advance predictions, or as evidence
+that an intervention worked in practice.
+
+65
+00:04:05,570 --> 00:04:09,026
+Go back and name the unit you'd
+pick for immediate relief.
+
+66
+00:04:09,122 --> 00:04:13,147
+Then pick the net exporter and
+balance every pair of arrows.
+
+67
+00:04:13,243 --> 00:04:15,956
+If the advantage of targeting
+a transmitter survived
+
+68
+00:04:15,966 --> 00:04:18,642
+that test, what else might explain it?
+
+69
+00:04:18,751 --> 00:04:21,971
+That's the question to take away
+when someone shows you a very
+
+70
+00:04:21,981 --> 00:04:25,363
+connected network and
+recommends acting early.
