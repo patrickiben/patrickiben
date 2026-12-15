@@ -8,7 +8,7 @@ I build computer-assisted proofs and statistical tools. I want readers to be abl
 
 ## The G₂ research program
 
-**[Explore the interactive guide](https://patrickiben.github.io/patrickiben/g2/)** · [Papers and verification kits](https://patrickiben.github.io/patrickiben/g2/#papers)
+**[Watch the G₂ tutorial · 5:16](https://patrickiben.github.io/patrickiben/g2/tutorial/transcript.html)** · [Interactive guide](https://patrickiben.github.io/patrickiben/g2/) · [Transcript and captions](https://patrickiben.github.io/patrickiben/g2/tutorial/transcript.html) · [Papers and verification kits](https://patrickiben.github.io/patrickiben/g2/#papers)
 
 **How small is “sufficiently small”?** Joyce’s construction gives metrics with full G₂ holonomy when the resolution scale is small enough. My [computer-assisted proof](https://github.com/patrickiben/joyce-g2-a300) establishes existence at **a = 1/300** on a specific closed seven-dimensional manifold. It combines geometric arguments, rigorous numerical bounds and Lean 4 proofs of selected steps.
 
@@ -38,6 +38,7 @@ Choose a project for the code, a video for the walkthrough, or a PDF for the pri
 
 | Project | Try it |
 | :--- | :--- |
+| **[G₂ geometry](https://github.com/patrickiben/joyce-g2-a300)** · How small is small enough on a Joyce manifold? | [Video](https://patrickiben.github.io/patrickiben/g2/tutorial/transcript.html) · [Demo](https://patrickiben.github.io/patrickiben/g2/) · [Lab](https://patrickiben.github.io/patrickiben/g2/tutorial/lab.html#sec-sandbox) · [PDF](https://github.com/patrickiben/joyce-g2-a300/blob/main/education/G2_A300_Companion.pdf) |
 | **[Stellarator](https://github.com/patrickiben/stellarator-mhd-cap)** · Do both ripples survive the error bounds? | [Video](https://youtu.be/GJ5-mfIPD3U) · [Demo](https://patrickiben.github.io/stellarator-mhd-cap/) · [PDF](https://github.com/patrickiben/stellarator-mhd-cap/blob/main/education/teaching/Stellarator_JMP_Companion.pdf) |
 | **[CellGemma](https://github.com/patrickiben/cellgemma-matching-bounds)** · Can wrong donor matches leave all decisions intact? | [Video](https://youtu.be/mqsvwC9OHnc) · [Demo](https://patrickiben.github.io/cellgemma-matching-bounds/education/CellGemma_Interactive_Lab.html) · [PDF](https://github.com/patrickiben/cellgemma-matching-bounds/blob/main/education/CellGemma_Companion.pdf) |
 | **[Clinical trials](https://github.com/patrickiben/crt-design-demo)** · Can spillover reverse a result? | [Video](https://youtu.be/4LwNf_aYYk8) · [Demo](https://patrickiben.github.io/patrickiben/studies/trials/) · [PDF](https://github.com/patrickiben/crt-design-demo/blob/main/education/COMPANION.pdf) |

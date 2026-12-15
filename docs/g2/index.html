@@ -71,11 +71,16 @@ nav{padding:.5rem 0}
 }
 @media(max-width:480px){nav a:first-child{width:100%}h1{font-size:2.65rem}.study{padding-top:1.5rem}.lead{margin-bottom:.6rem}button{min-width:21%}}
 @media(forced-colors:active){.track{stroke:GrayText}.track.on{stroke:CanvasText}.point circle{fill:Canvas;stroke:CanvasText}.point text{fill:CanvasText}.point.on circle{fill:CanvasText}.point.on text{fill:Canvas}button[aria-pressed=true]{border:4px double ButtonText}}
+.film{background:#eef4fa;border-bottom:1px solid #d0dbe7}
+.film .wrap{display:grid;grid-template-columns:38% 1fr;align-items:center;gap:5%;padding:3.2rem 0}
+.film img{width:100%;display:block;height:auto}.film h2{font-size:clamp(2rem,3.2vw,2.7rem);margin:0}
+.film .refs{gap:.25rem 1.2rem}.film p{margin:.7rem 0}
+@media(max-width:750px){.film .wrap{display:block;padding:2rem 0}.film img{margin-bottom:1.5rem}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
-<header><nav class="wrap" aria-label="Main"><a href="https://github.com/patrickiben">Patrick Iben</a><a href="#papers">Papers and kits</a></nav></header>
+<header><nav class="wrap" aria-label="Main"><a href="https://github.com/patrickiben">Patrick Iben</a><a href="https://patrickiben.github.io/patrickiben/g2/tutorial/transcript.html">Watch the tutorial</a><a href="#papers">Papers and kits</a></nav></header>
 <main id="main" tabindex="-1">
 <section class="plate" aria-labelledby="heading">
 <div class="wrap study">
@@ -120,6 +125,12 @@ nav{padding:.5rem 0}
 </div>
 </div>
 </section>
+<section class="film" aria-labelledby="film"><div class="wrap">
+<a href="https://patrickiben.github.io/patrickiben/g2/tutorial/transcript.html" aria-label="Watch G₂ Geometry, 5 minutes 16 seconds"><img src="tutorial/cover.png" width="1280" height="720" alt=""></a>
+<div><h2 id="film">How small is small enough?</h2>
+<p>Carry an arrow around a globe to see holonomy in action. Then change two estimates in the lab to see what the proof at <i>a</i> = 1/300 has to control.</p>
+<div class="refs"><a href="https://patrickiben.github.io/patrickiben/g2/tutorial/transcript.html"><strong>Watch the tutorial · 5:16</strong></a><a href="tutorial/lab.html#sec-sandbox">Try the lab</a></div></div>
+</div></section>
 <section class="wrap" id="papers" aria-labelledby="public">
 <h2 id="public">From the formula to a metric</h2>
 <p>The diagram describes the flat starting point. The hard part comes after resolving the singularities of a quotient of the seven-dimensional torus. Can we correct the approximate geometry on that smooth space, and how large can the correction be?</p>
