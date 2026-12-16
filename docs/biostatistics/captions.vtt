@@ -1,0 +1,2287 @@
+WEBVTT
+
+00:00:01.212 --> 00:00:03.728
+A study team sends you a spreadsheet.
+
+00:00:04.335 --> 00:00:07.033
+Three people finished a cohort of four.
+
+00:00:07.640 --> 00:00:11.231
+Who belongs in the denominator?
+Where do you check that?
+
+00:00:11.838 --> 00:00:15.321
+And which files would let somebody
+else reproduce your answer?
+
+00:00:15.928 --> 00:00:19.566
+Let's take that question into
+the Trial Biostatistics Toolkit,
+
+00:00:19.588 --> 00:00:23.745
+then follow the work from Phase
+I through long-term follow-up.
+
+00:00:27.691 --> 00:00:31.514
+Think of the toolkit as a
+collection of workspaces.
+
+00:00:32.111 --> 00:00:34.519
+You can enter at the point
+where you need help.
+
+00:00:35.116 --> 00:00:40.562
+Before a study starts, you may need a
+sample size or a list of deliverables.
+
+00:00:41.159 --> 00:00:44.704
+During the study, you may
+need to check incoming data.
+
+00:00:45.301 --> 00:00:49.817
+Later, you may be producing
+tables, reviewing a draft report,
+
+00:00:50.044 --> 00:00:52.702
+or handing the work to
+another statistician.
+
+00:00:56.173 --> 00:00:58.720
+There are three useful
+ways to get oriented.
+
+00:00:59.280 --> 00:01:03.064
+The Biostatistics page
+groups the scientific work.
+
+00:01:03.624 --> 00:01:08.938
+Operations is a good place to start for
+study oversight, staffing, and handoffs.
+
+00:01:09.498 --> 00:01:12.178
+The full catalog lets
+you search across both.
+
+00:01:12.738 --> 00:01:17.812
+A module might open a tool, a worked
+example, or a reference guide.
+
+00:01:18.372 --> 00:01:21.278
+Check which one you have
+before you bring in a file.
+
+00:01:24.726 --> 00:01:29.800
+In Phase I, the first question might be
+who was observed after a single dose.
+
+00:01:30.360 --> 00:01:35.022
+With repeated dosing, we can ask how
+exposure changed within each person.
+
+00:01:35.582 --> 00:01:39.619
+Our oncology example begins
+with a fixed dose expansion.
+
+00:01:40.179 --> 00:01:44.331
+We'll then follow response in
+Phase II, time to progression or
+
+00:01:44.341 --> 00:01:48.537
+death in Phase III, and
+delayed events in Phase IV.
+
+00:01:52.440 --> 00:01:55.745
+There are three different starting
+points for early-phase work.
+
+00:01:56.305 --> 00:02:00.834
+To prepare for a cohort review,
+open the deliverables register.
+
+00:02:01.394 --> 00:02:06.867
+If you already have analysis datasets and
+need a table, use the program library.
+
+00:02:07.427 --> 00:02:11.596
+To study how concentration measurements
+become exposure estimates,
+
+00:02:11.735 --> 00:02:14.017
+use the worked crossover study.
+
+00:02:14.577 --> 00:02:17.084
+Each choice changes what
+you'll need to bring.
+
+00:02:20.528 --> 00:02:23.370
+Look at how the design changes the work.
+
+00:02:23.948 --> 00:02:29.032
+In a sequential trial, we plan when
+to look at accumulating events.
+
+00:02:29.611 --> 00:02:31.881
+In a response-adaptive trial,
+
+00:02:32.043 --> 00:02:36.257
+outcomes from the first group can
+change how the next group is assigned.
+
+00:02:36.835 --> 00:02:39.190
+And if we randomize whole clinics,
+
+00:02:39.200 --> 00:02:42.843
+we have to account for patients
+who share the same clinic.
+
+00:02:43.422 --> 00:02:46.005
+We'll work through examples of all three.
+
+00:02:49.440 --> 00:02:51.827
+The study file also carries context.
+
+00:02:52.387 --> 00:02:56.580
+You can combine phases, describe
+a study without a drug phase,
+
+00:02:56.590 --> 00:03:00.706
+and specify therapeutic areas
+and review authorities.
+
+00:03:01.266 --> 00:03:03.228
+In the oncology example,
+
+00:03:03.407 --> 00:03:06.978
+one review question concerns
+the response benchmark.
+
+00:03:07.538 --> 00:03:10.338
+Another concerns regional representation.
+
+00:03:10.898 --> 00:03:12.714
+These are prompts for the study team.
+
+00:03:13.274 --> 00:03:16.934
+Record the advice you
+actually receive and resolve
+
+00:03:16.944 --> 00:03:20.050
+any differences before
+finalizing the plan.
+
+00:03:23.506 --> 00:03:28.235
+Once data start arriving, it
+helps to separate three jobs.
+
+00:03:28.795 --> 00:03:32.322
+The case report form tools
+help review coding candidates,
+
+00:03:32.332 --> 00:03:37.259
+possible identifiers, screening
+rules, and unusual patterns.
+
+00:03:37.819 --> 00:03:42.135
+Monitoring checks use study
+feeds and thresholds.
+
+00:03:42.695 --> 00:03:45.558
+The analysis workbench
+expects files that already
+
+00:03:45.568 --> 00:03:48.607
+meet the selected program's requirements.
+
+00:03:49.167 --> 00:03:54.201
+A matching column name alone can't tell
+you whether you have the right population.
+
+00:03:58.120 --> 00:04:01.491
+Here's a habit that
+prevents a lot of rework.
+
+00:04:02.051 --> 00:04:07.192
+Before choosing a file, finish the
+sentence, one row represents what?
+
+00:04:07.752 --> 00:04:10.844
+For a disposition table
+it's one participant.
+
+00:04:11.404 --> 00:04:15.135
+A concentration file has
+many samples per person.
+
+00:04:15.695 --> 00:04:20.570
+A report summary might have one
+row for an entire treatment group.
+
+00:04:21.130 --> 00:04:24.861
+We'll use all three levels, and
+check the difference on screen.
+
+00:04:28.293 --> 00:04:33.606
+If you need tables, listings, or figures,
+start with the program libraries.
+
+00:04:34.166 --> 00:04:36.089
+You can run the R code in your browser.
+
+00:04:36.649 --> 00:04:39.954
+The matching SAS code
+is there for reference.
+
+00:04:40.514 --> 00:04:45.029
+To follow a single study from its
+design through analysis and reporting,
+
+00:04:45.221 --> 00:04:47.569
+open the worked crossover example.
+
+00:04:48.129 --> 00:04:50.992
+For vaccine studies, use the dedicated
+
+00:04:51.002 --> 00:04:54.094
+workspace and review
+its data requirements.
+
+00:04:57.586 --> 00:04:59.243
+Here's how I'd divide the review.
+
+00:04:59.804 --> 00:05:02.738
+First, does the software
+behave as expected?
+
+00:05:03.298 --> 00:05:06.402
+The validation tools include
+deliberately introduced
+
+00:05:06.412 --> 00:05:09.346
+errors so you can see
+what the checks catch.
+
+00:05:09.906 --> 00:05:12.282
+Second, did we ask the right question?
+
+00:05:12.842 --> 00:05:15.865
+A paragraph can quote
+a percentage perfectly
+
+00:05:15.875 --> 00:05:18.091
+and still name the wrong treatment group.
+
+00:05:18.652 --> 00:05:21.373
+That's a separate check,
+and we'll do it together.
+
+00:05:24.780 --> 00:05:28.750
+Operations is where the analysis
+becomes recurring work.
+
+00:05:29.310 --> 00:05:33.227
+You can track milestones,
+test a randomization system,
+
+00:05:33.353 --> 00:05:37.429
+review safety signals, and compare
+planned hours with actual effort.
+
+00:05:37.989 --> 00:05:42.624
+There's also a practical question that
+tends to surface on a Friday afternoon.
+
+00:05:43.184 --> 00:05:48.045
+If the owner of a recurring job is away
+on Monday, who can actually run it?
+
+00:05:51.560 --> 00:05:54.852
+For this tour, all the data are fictional.
+
+00:05:55.412 --> 00:05:58.025
+The core examples run in a browser.
+
+00:05:58.585 --> 00:06:02.423
+Some tools need time to download
+a runtime on the first visit.
+
+00:06:02.983 --> 00:06:05.583
+Each workspace has its own storage rules.
+
+00:06:06.143 --> 00:06:10.087
+In the register, export your
+edits before closing the tab.
+
+00:06:10.647 --> 00:06:14.617
+In the analysis workspace,
+save the setup and results.
+
+00:06:15.177 --> 00:06:19.506
+Shared tracking and email
+require separate configuration.
+
+00:06:23.451 --> 00:06:27.175
+As you follow along, keep
+the catalog in one tab.
+
+00:06:27.825 --> 00:06:29.874
+Open the workspace beside it.
+
+00:06:30.524 --> 00:06:35.394
+That way you can check a field against the
+instructions without losing your place.
+
+00:06:36.044 --> 00:06:40.209
+Start with the synthetic data,
+write down the number you expect,
+
+00:06:40.394 --> 00:06:43.074
+and save a copy before
+you change a setting.
+
+00:06:43.724 --> 00:06:47.184
+We'll do that together,
+starting with a blank register.
+
+00:06:51.153 --> 00:06:52.827
+Now let's open the catalog.
+
+00:06:53.494 --> 00:06:57.051
+Take a moment to find the search
+box under Choose your tool.
+
+00:06:57.717 --> 00:07:00.811
+The menu on its right filters by category.
+
+00:07:01.478 --> 00:07:06.010
+If you're following along, leave
+that set to all categories,
+
+00:07:06.020 --> 00:07:08.666
+so we can find a tool by
+the work we want to do.
+
+00:07:12.173 --> 00:07:14.255
+Type deliverables register.
+
+00:07:14.815 --> 00:07:18.253
+You should see a single card
+under Templates and references.
+
+00:07:18.813 --> 00:07:22.504
+The description mentions
+the early-phase reference.
+
+00:07:23.064 --> 00:07:27.526
+The same workspace also accepts
+a study file you can customize.
+
+00:07:28.086 --> 00:07:30.408
+Choose Open browser workspace.
+
+00:07:30.968 --> 00:07:34.433
+I'll leave the catalog open
+so we can return to it later.
+
+00:07:37.880 --> 00:07:42.147
+Before you open anything, find
+Details and limits on the card.
+
+00:07:42.760 --> 00:07:45.814
+This panel tells you what can
+be changed, which outputs to
+
+00:07:45.824 --> 00:07:48.863
+expect, and how the tool saves your work.
+
+00:07:49.476 --> 00:07:51.272
+I check that last part first.
+
+00:07:51.885 --> 00:07:57.324
+A setting saved in one workspace won't
+automatically travel to the others.
+
+00:07:57.937 --> 00:08:00.821
+Close this panel to return to the catalog.
+
+00:08:04.293 --> 00:08:06.038
+Here's the blank register.
+
+00:08:06.646 --> 00:08:10.509
+Notice the two panels under
+Study setup and files.
+
+00:08:11.117 --> 00:08:13.984
+On the left, you can create one task,
+
+00:08:14.133 --> 00:08:17.534
+import a file, or load
+the starter checklist.
+
+00:08:18.141 --> 00:08:20.967
+On the right are the
+ways to save your work.
+
+00:08:21.574 --> 00:08:23.388
+If you're already working on a study,
+
+00:08:23.398 --> 00:08:26.406
+export a copy before you
+import anything else.
+
+00:08:30.293 --> 00:08:32.495
+Let's make one task from scratch.
+
+00:08:33.055 --> 00:08:36.077
+In a blank register,
+give the study a short
+
+00:08:36.087 --> 00:08:39.153
+label and choose Add deliverable.
+
+00:08:39.713 --> 00:08:43.005
+On the right you'll see
+a new record identifier.
+
+00:08:43.565 --> 00:08:46.808
+Keep it stable. Enter the study stage and
+
+00:08:46.818 --> 00:08:50.748
+a specific deliverable, such
+as a cohort review packet.
+
+00:08:51.308 --> 00:08:54.481
+A colleague should be able to
+tell when the job is finished.
+
+00:08:57.940 --> 00:09:02.269
+Scroll down the editor and separate
+the inputs from the outputs.
+
+00:09:02.829 --> 00:09:05.602
+Here, the input is a dated data cut.
+
+00:09:06.162 --> 00:09:09.521
+The output is the packet
+the reviewer will receive.
+
+00:09:10.081 --> 00:09:13.599
+Name the owner and write a check
+that someone else can repeat.
+
+00:09:14.159 --> 00:09:17.584
+Choose Save deliverable,
+then export the register.
+
+00:09:18.144 --> 00:09:21.263
+Keep that file before
+starting the next exercise.
+
+00:09:24.740 --> 00:09:27.327
+Let's see what happens if
+you remove the wrong task.
+
+00:09:27.887 --> 00:09:31.990
+With our practice record selected,
+choose Remove deliverable.
+
+00:09:32.550 --> 00:09:34.087
+The row disappears.
+
+00:09:34.647 --> 00:09:37.602
+Now choose Undo last change and check that
+
+00:09:37.612 --> 00:09:40.598
+the identifier and the review
+instructions come back.
+
+00:09:41.158 --> 00:09:43.426
+Undo covers the last change.
+
+00:09:43.986 --> 00:09:47.385
+It's a good reason to keep an
+export before a major import.
+
+00:09:50.874 --> 00:09:54.506
+Now open the register in a
+fresh tab and load the starter.
+
+00:09:55.072 --> 00:09:58.049
+This is the original early-phase library.
+
+00:09:58.614 --> 00:10:03.853
+Each record describes a piece of work, the
+person responsible, and how to review it.
+
+00:10:04.418 --> 00:10:07.061
+To narrow the list to dose escalation,
+
+00:10:07.243 --> 00:10:10.324
+enter the three letters ESC
+
+00:10:10.334 --> 00:10:13.833
+followed by a hyphen in Search all fields.
+
+00:10:17.740 --> 00:10:19.692
+Open the sentinel review record.
+
+00:10:20.254 --> 00:10:22.752
+In this first-in-human example,
+
+00:10:22.931 --> 00:10:26.269
+a small group is reviewed
+before the rest of the cohort.
+
+00:10:26.830 --> 00:10:30.231
+Look for the observation
+window, the version of the data
+
+00:10:30.241 --> 00:10:33.072
+available at review, and who was present.
+
+00:10:33.634 --> 00:10:37.438
+The study protocol and the review
+charter govern that decision.
+
+00:10:37.999 --> 00:10:40.284
+The register helps you document it.
+
+00:10:43.731 --> 00:10:47.157
+Next, open the data package
+for a single cohort.
+
+00:10:47.755 --> 00:10:52.738
+A participant who stopped early could be
+the most important person in the review.
+
+00:10:53.336 --> 00:10:55.540
+Check that the package accounts for them.
+
+00:10:56.139 --> 00:10:58.509
+The decision record has a different job.
+
+00:10:59.107 --> 00:11:03.979
+It ties the decision to the exact
+packet and rule the committee reviewed.
+
+00:11:04.577 --> 00:11:06.697
+That's why these are separate records.
+
+00:11:10.179 --> 00:11:12.048
+Let's build one of those tables.
+
+00:11:12.654 --> 00:11:15.714
+Return to the catalog and
+clear your last search.
+
+00:11:16.320 --> 00:11:20.752
+Look for the paired program libraries
+and open the browser workspace.
+
+00:11:21.358 --> 00:11:25.203
+Choose the R table, listing
+and figure library.
+
+00:11:25.809 --> 00:11:30.087
+Select Open workspace and give the
+browser time to prepare the form.
+
+00:11:30.693 --> 00:11:34.790
+We'll use a small fictional file so
+you can check the answer by hand.
+
+00:11:38.693 --> 00:11:41.666
+In the first step, enter
+a study identifier
+
+00:11:41.831 --> 00:11:44.060
+and choose Single ascending dose.
+
+00:11:44.620 --> 00:11:47.163
+Choose the design before
+you pick an output,
+
+00:11:47.173 --> 00:11:50.212
+because it determines which
+programs are available.
+
+00:11:50.772 --> 00:11:54.742
+Find the table for participant
+disposition by dose cohort.
+
+00:11:55.302 --> 00:11:56.826
+Select just that table.
+
+00:11:57.386 --> 00:12:02.845
+We want one row per participant in our
+input, even when someone left early.
+
+00:12:06.287 --> 00:12:08.541
+Pause here to prepare the practice file.
+
+00:12:09.107 --> 00:12:11.616
+Start from the twelve row
+example in the guide.
+
+00:12:12.181 --> 00:12:17.113
+Keep the header row, and save it as plain
+text with commas between the columns.
+
+00:12:17.678 --> 00:12:19.799
+Follow the last participant across.
+
+00:12:20.364 --> 00:12:24.051
+They enrolled, received
+treatment, then withdrew.
+
+00:12:24.616 --> 00:12:28.852
+Their row stays in the file even
+though they didn't complete the study.
+
+00:12:32.276 --> 00:12:33.696
+Open the second step.
+
+00:12:34.279 --> 00:12:37.843
+Here the program asks for
+one subject level file.
+
+00:12:38.426 --> 00:12:41.421
+Use the file picker to load
+the practice spreadsheet
+
+00:12:41.431 --> 00:12:44.135
+saved as a comma-separated file.
+
+00:12:44.718 --> 00:12:47.353
+Read the row count next to the file name.
+
+00:12:47.937 --> 00:12:51.118
+The preview shows only
+the first few records.
+
+00:12:51.702 --> 00:12:55.430
+If your file has twelve
+people and you only see five,
+
+00:12:55.567 --> 00:12:58.530
+check the count before
+assuming anything was lost.
+
+00:13:01.994 --> 00:13:05.160
+Let's leave one mapping
+unfinished on purpose.
+
+00:13:05.726 --> 00:13:10.593
+Choose Validate setup and read the
+message about the participant identifier.
+
+00:13:11.160 --> 00:13:14.031
+The program knows the column it requires.
+
+00:13:14.597 --> 00:13:18.313
+It doesn't know that our local
+file calls that column Subject.
+
+00:13:18.879 --> 00:13:21.429
+A failed check like this
+tells you where to go back.
+
+00:13:21.995 --> 00:13:25.804
+It also keeps the analysis from
+running with an incomplete setup.
+
+00:13:29.693 --> 00:13:31.589
+Return to the input step.
+
+00:13:32.149 --> 00:13:37.529
+Find the participant identifier shown
+here and choose Subject in its menu.
+
+00:13:38.089 --> 00:13:40.982
+The destination name
+belongs to the program.
+
+00:13:41.542 --> 00:13:44.421
+The value you select is
+a column in your file.
+
+00:13:44.981 --> 00:13:49.843
+Check that the identifiers are unique
+and that they still match across files.
+
+00:13:50.403 --> 00:13:53.841
+Then verify the treatment
+label and the enrollment flag.
+
+00:13:57.293 --> 00:14:00.146
+Now inspect the population settings.
+
+00:14:00.706 --> 00:14:04.131
+The positive value has to
+match the actual source.
+
+00:14:04.691 --> 00:14:06.760
+If your Y means yes, keep it.
+
+00:14:07.320 --> 00:14:11.888
+If your data use a different
+code, map that value explicitly.
+
+00:14:12.448 --> 00:14:15.391
+Even a perfect column match
+can produce the wrong
+
+00:14:15.401 --> 00:14:18.666
+population if its values
+mean something different.
+
+00:14:19.226 --> 00:14:22.917
+For this table, keep enrollment
+and completion distinct.
+
+00:14:26.373 --> 00:14:30.144
+On the final step, confirm your
+review and validate again.
+
+00:14:30.704 --> 00:14:34.045
+This time we can run.
+Read the warning first.
+
+00:14:34.605 --> 00:14:37.764
+The practice file omits
+a study identifier,
+
+00:14:37.849 --> 00:14:41.554
+so the program can't tell whether
+the rows belong together.
+
+00:14:42.114 --> 00:14:44.608
+Here we've checked a
+single fictional study.
+
+00:14:45.168 --> 00:14:49.710
+If you can't establish that for your
+source, resolve it before you proceed.
+
+00:14:53.173 --> 00:14:55.707
+Choose Run selected analyses.
+
+00:14:56.267 --> 00:15:01.181
+When it finishes, open the report
+and look at Execution status first.
+
+00:15:01.741 --> 00:15:05.379
+A completed program means you
+have an output to inspect.
+
+00:15:05.939 --> 00:15:10.069
+In the Report or file menu,
+find the disposition table.
+
+00:15:10.629 --> 00:15:14.586
+I'll show you the result and the
+calculation I would use to check it.
+
+00:15:18.026 --> 00:15:20.055
+Read down the Cohort 2 column.
+
+00:15:20.615 --> 00:15:24.226
+Four enrolled, three
+completed, and one withdrew.
+
+00:15:24.786 --> 00:15:28.078
+Three divided by four gives 75%.
+
+00:15:28.638 --> 00:15:31.634
+If you filtered to the people in
+the pharmacokinetic population
+
+00:15:31.644 --> 00:15:34.523
+first, you'd report three out of three.
+
+00:15:35.083 --> 00:15:37.617
+That's the wrong denominator
+for this question.
+
+00:15:38.177 --> 00:15:41.735
+Across the whole study,
+eleven of twelve finished.
+
+00:15:45.207 --> 00:15:47.266
+Save two things before you leave.
+
+00:15:47.834 --> 00:15:51.731
+Download the complete results
+for the run you just reviewed.
+
+00:15:52.299 --> 00:15:56.505
+Then go back to the top of the form
+and download the setup profile.
+
+00:15:57.073 --> 00:16:00.675
+The profile is useful when
+another data cut arrives.
+
+00:16:01.243 --> 00:16:03.046
+It saves the choices you made.
+
+00:16:03.614 --> 00:16:07.350
+It doesn't replace the
+underlying data or the results.
+
+00:16:11.253 --> 00:16:12.951
+Here's how to use that profile.
+
+00:16:13.512 --> 00:16:18.484
+Open the same module in a fresh tab
+and choose Import setup profile.
+
+00:16:19.045 --> 00:16:21.688
+Check the design and the selected program.
+
+00:16:22.249 --> 00:16:25.304
+Return to the input step
+and supply the file again.
+
+00:16:25.865 --> 00:16:29.054
+If a source column has
+changed, correct the mapping.
+
+00:16:29.615 --> 00:16:32.631
+Confirm the review,
+validate and run again.
+
+00:16:33.191 --> 00:16:36.274
+Keep the new results
+separate from the first run.
+
+00:16:39.726 --> 00:16:43.191
+Now switch to a multiple
+ascending dose example.
+
+00:16:43.751 --> 00:16:45.740
+Start in a fresh workspace.
+
+00:16:46.300 --> 00:16:51.454
+Choose Multiple ascending dose before
+you load the synthetic example.
+
+00:16:52.014 --> 00:16:56.622
+Clear the default disposition selection
+and choose the accumulation table.
+
+00:16:57.182 --> 00:17:00.182
+This question is about
+change within a person.
+
+00:17:00.742 --> 00:17:05.683
+We need to know which measurements belong
+to the same participant on different days.
+
+00:17:09.560 --> 00:17:10.937
+Open the inputs.
+
+00:17:11.497 --> 00:17:16.119
+One file contains concentrations
+at individual sampling times.
+
+00:17:16.679 --> 00:17:19.465
+The other contains derived parameters,
+
+00:17:19.551 --> 00:17:22.750
+such as the peak concentration
+for each occasion.
+
+00:17:23.310 --> 00:17:28.517
+Look at the participant, parameter
+code, study day, and unit together.
+
+00:17:29.077 --> 00:17:33.060
+Two rows for the same person can
+represent different quantities.
+
+00:17:33.620 --> 00:17:36.646
+Comparing them by row
+position would be a mistake.
+
+00:17:40.093 --> 00:17:43.634
+In the model settings, check
+the first and last comparison
+
+00:17:43.644 --> 00:17:46.696
+days and the parameter
+codes for each occasion.
+
+00:17:47.256 --> 00:17:50.522
+There's a separate confirmation
+for the area under the curve.
+
+00:17:51.082 --> 00:17:53.386
+Leave it clear unless you've established
+
+00:17:53.396 --> 00:17:56.222
+that the integration
+intervals are comparable.
+
+00:17:56.782 --> 00:17:59.010
+We'll look at the peak
+concentrations here.
+
+00:17:59.570 --> 00:18:03.966
+Review, validate, and run
+the table just as before.
+
+00:18:07.380 --> 00:18:09.276
+Open the accumulation file.
+
+00:18:09.836 --> 00:18:12.516
+Each active group has six matched pairs.
+
+00:18:13.076 --> 00:18:18.535
+Divide the day 14 peak by the
+day one peak within each person.
+
+00:18:19.095 --> 00:18:23.305
+Here every ratio is 1.3, by construction.
+
+00:18:23.865 --> 00:18:26.811
+That explains why the
+intervals look so narrow.
+
+00:18:27.371 --> 00:18:30.557
+The empty results below have
+a different explanation.
+
+00:18:31.117 --> 00:18:34.954
+We haven't confirmed comparable
+intervals for total exposure.
+
+00:18:38.440 --> 00:18:42.304
+There's another way to learn the workflow
+without bringing your own files.
+
+00:18:42.864 --> 00:18:47.206
+Open the worked bioequivalence
+study in the methods workspace.
+
+00:18:47.766 --> 00:18:50.074
+Let the browser finish starting R.
+
+00:18:50.634 --> 00:18:54.458
+If startup stops here, check the
+message about site permissions.
+
+00:18:55.018 --> 00:18:57.326
+This workspace needs a service worker.
+
+00:18:57.886 --> 00:19:01.271
+Once the page says Ready,
+scroll down to the form.
+
+00:19:05.206 --> 00:19:07.966
+Select the worked study
+with all six stages.
+
+00:19:08.526 --> 00:19:10.050
+This is a fixed example.
+
+00:19:10.610 --> 00:19:13.432
+Each participant is
+scheduled to receive both
+
+00:19:13.442 --> 00:19:16.375
+formulations, in one of two orders.
+
+00:19:16.935 --> 00:19:20.134
+Read the study assumptions,
+check the review box,
+
+00:19:20.260 --> 00:19:22.701
+then choose Run selected R workflow.
+
+00:19:23.261 --> 00:19:25.662
+Leave this tab open while it works.
+
+00:19:26.222 --> 00:19:28.437
+Reloading would clear the results.
+
+00:19:31.893 --> 00:19:34.875
+Under Review and download,
+open the computed
+
+00:19:34.885 --> 00:19:38.084
+table menu and choose Population counts.
+
+00:19:38.644 --> 00:19:41.710
+Forty participants contributed to safety.
+
+00:19:42.270 --> 00:19:45.589
+Thirty eight entered the
+bioequivalence population.
+
+00:19:46.149 --> 00:19:48.958
+Before comparing treatments, find out why
+
+00:19:48.968 --> 00:19:51.754
+two people dropped out
+of that calculation.
+
+00:19:52.314 --> 00:19:55.247
+We'll trace them in the files
+you can download from this page.
+
+00:19:58.706 --> 00:20:01.799
+Switch the table to
+Bioequivalence estimates.
+
+00:20:02.359 --> 00:20:05.624
+Follow the first row,
+for peak concentration.
+
+00:20:06.184 --> 00:20:09.171
+Nineteen people started
+with the test formulation,
+
+00:20:09.323 --> 00:20:11.325
+and nineteen with the reference.
+
+00:20:11.885 --> 00:20:14.618
+Scroll across the table to the ratio.
+
+00:20:15.178 --> 00:20:17.992
+Check its direction
+before you interpret it.
+
+00:20:18.552 --> 00:20:23.240
+Here the test formulation is on top
+and the reference is underneath.
+
+00:20:26.673 --> 00:20:29.061
+Now select the quality control ledger.
+
+00:20:29.621 --> 00:20:32.616
+In the first row, look for
+the quantity compared,
+
+00:20:32.626 --> 00:20:35.905
+the number of profiles,
+and the mismatch count.
+
+00:20:36.465 --> 00:20:39.646
+There are seventy nine
+profiles for forty people
+
+00:20:39.656 --> 00:20:42.962
+because one person never
+started the second period.
+
+00:20:43.522 --> 00:20:46.016
+These checks were written
+by the same author.
+
+00:20:46.576 --> 00:20:48.871
+Keep an independent review in your plan.
+
+00:20:52.326 --> 00:20:55.512
+Download the complete review
+package and extract it.
+
+00:20:56.072 --> 00:20:59.816
+Open the analysis data folder
+and start with the subject file.
+
+00:21:00.376 --> 00:21:03.708
+Filter the bioequivalence flag to N.
+
+00:21:04.268 --> 00:21:06.390
+Participant 017 withdrew.
+
+00:21:06.950 --> 00:21:10.158
+Participant 029 completed both periods,
+
+00:21:10.168 --> 00:21:14.617
+but the parameter file gives an
+exclusion reason for period two.
+
+00:21:15.177 --> 00:21:20.570
+Completing the visits and qualifying for
+this comparison are different things.
+
+00:21:24.040 --> 00:21:25.470
+Let's check one measurement.
+
+00:21:26.030 --> 00:21:31.117
+In the concentration file, filter to the
+first participant and the first period.
+
+00:21:31.677 --> 00:21:35.049
+Keep concentrations in
+nanograms per milliliter.
+
+00:21:35.609 --> 00:21:38.555
+The dose record in
+milligrams has to come out.
+
+00:21:39.115 --> 00:21:42.314
+Find the largest concentration,
+one hundred and twenty.
+
+00:21:42.874 --> 00:21:47.935
+In the parameter file, the peak for that
+same participant and period should match.
+
+00:21:51.397 --> 00:21:55.588
+To read the treatment comparison,
+start with the eligible pairs.
+
+00:21:56.181 --> 00:22:01.325
+The model compares log peaks within people
+and accounts for the order of treatment.
+
+00:22:01.917 --> 00:22:05.943
+Back on the ratio scale,
+we get about 1.01.
+
+00:22:06.536 --> 00:22:08.775
+The 90% interval runs from about
+
+00:22:08.785 --> 00:22:12.329
+0.99 to 1.03.
+
+00:22:12.921 --> 00:22:15.609
+That's for this endpoint in this example.
+
+00:22:19.073 --> 00:22:20.729
+Let's return to study planning.
+
+00:22:21.289 --> 00:22:24.382
+Open the deliverables
+register in a fresh tab.
+
+00:22:24.942 --> 00:22:27.835
+This time we'll import
+a study specification.
+
+00:22:28.395 --> 00:22:31.953
+The file describes the design
+and the questions we're asking.
+
+00:22:32.513 --> 00:22:36.536
+The register uses those instructions
+to build the list of work.
+
+00:22:37.096 --> 00:22:42.303
+A saved register, by contrast, brings
+back the records you've already edited.
+
+00:22:46.195 --> 00:22:48.798
+Move down to Study examples, on the right.
+
+00:22:49.379 --> 00:22:52.976
+Download the oncology file
+and keep the original.
+
+00:22:53.558 --> 00:22:56.790
+This is a small text file
+that describes a program from
+
+00:22:56.800 --> 00:23:00.289
+early dose expansion through
+longer-term follow-up.
+
+00:23:00.870 --> 00:23:05.557
+The other three links each isolate
+a particular design choice.
+
+00:23:06.138 --> 00:23:07.950
+We'll come back to those in a moment.
+
+00:23:11.378 --> 00:23:15.774
+Scroll back up to Import and use
+it to select the oncology file.
+
+00:23:16.375 --> 00:23:18.459
+Look for 38 records.
+
+00:23:19.060 --> 00:23:22.063
+On the left, each row has an identifier,
+
+00:23:22.250 --> 00:23:24.682
+a study stage, and an owner.
+
+00:23:25.283 --> 00:23:28.523
+Selecting a row opens the
+details on the right.
+
+00:23:29.124 --> 00:23:33.910
+This is where you can trace a deliverable
+back to the assumptions behind it.
+
+00:23:37.373 --> 00:23:41.436
+In Search all fields, enter the
+first record code shown here.
+
+00:23:41.996 --> 00:23:45.315
+Open the sizing row for
+the expansion cohort.
+
+00:23:45.875 --> 00:23:49.748
+The question is whether we'll
+observe at least one prespecified
+
+00:23:49.758 --> 00:23:52.624
+toxicity within 28 days.
+
+00:23:53.184 --> 00:23:58.511
+Read the assumed risk, then the fraction
+expected to complete observation.
+
+00:23:59.071 --> 00:24:02.150
+The two percentages play
+very different roles.
+
+00:24:05.593 --> 00:24:10.876
+At a 5% risk, the chance of
+missing every event is 0.95
+
+00:24:10.886 --> 00:24:15.361
+multiplied by itself once for
+each independent participant.
+
+00:24:15.921 --> 00:24:21.407
+We need fifty nine fully observed
+people to bring that chance below 5%.
+
+00:24:21.967 --> 00:24:26.749
+At 95% expected completion,
+plan for sixty three.
+
+00:24:27.309 --> 00:24:31.532
+At 2% risk, that rises to 157.
+
+00:24:35.006 --> 00:24:38.099
+Replace the search with the
+second part's estimand code.
+
+00:24:38.659 --> 00:24:41.499
+Open the row and scroll
+through the description.
+
+00:24:42.059 --> 00:24:47.332
+We're looking for a confirmed response by
+week 16 in the biomarker positive group.
+
+00:24:47.892 --> 00:24:50.781
+Death or a new anticancer treatment before
+
+00:24:50.791 --> 00:24:53.485
+response counts as nonresponse here.
+
+00:24:54.045 --> 00:24:56.433
+A missing scan still needs its own rule.
+
+00:24:56.993 --> 00:24:59.181
+Write that rule before you count.
+
+00:25:03.093 --> 00:25:07.050
+In Search all fields, type a
+dash followed by the word size.
+
+00:25:07.610 --> 00:25:10.711
+Four rows remain. Select the second one.
+
+00:25:11.271 --> 00:25:16.638
+The team is asking whether enough
+people respond to justify further work.
+
+00:25:17.198 --> 00:25:20.606
+For this example, the rule
+is at least 6 responses
+
+00:25:20.616 --> 00:25:25.131
+among 25 people we can evaluate,
+with one planned analysis.
+
+00:25:28.606 --> 00:25:29.651
+Why six?
+
+00:25:30.211 --> 00:25:34.341
+Imagine the underlying
+response rate really is 10%.
+
+00:25:34.901 --> 00:25:40.174
+With this rule, the chance of reaching
+the threshold is just over three percent.
+
+00:25:40.734 --> 00:25:43.264
+If the response rate is 30%,
+
+00:25:43.274 --> 00:25:46.141
+that chance rises to about 81%.
+
+00:25:46.701 --> 00:25:49.115
+Those are properties of the proposed rule.
+
+00:25:49.675 --> 00:25:52.701
+We haven't observed any
+patient responses here.
+
+00:25:56.140 --> 00:25:58.381
+Keep the oncology register open.
+
+00:25:58.941 --> 00:26:03.443
+In a second tab import the respiratory
+study file from the guide.
+
+00:26:04.003 --> 00:26:07.229
+Search for Compare and
+select the first comparison.
+
+00:26:07.789 --> 00:26:10.416
+The endpoint is response at week 12.
+
+00:26:10.976 --> 00:26:14.268
+In each group of a hundred,
+ten outcomes are missing.
+
+00:26:14.828 --> 00:26:18.359
+Look at the denominators before
+you read the difference.
+
+00:26:22.260 --> 00:26:25.295
+Among people with known
+outcomes, thirty six of
+
+00:26:25.305 --> 00:26:28.757
+ninety responded compared
+with twenty seven of ninety.
+
+00:26:29.317 --> 00:26:34.311
+Now give all ten missing responses to
+the second group and none to the first.
+
+00:26:34.871 --> 00:26:37.591
+The difference turns slightly negative.
+
+00:26:38.151 --> 00:26:42.560
+Reverse those assignments and it
+reaches nineteen percentage points.
+
+00:26:43.120 --> 00:26:46.359
+These limits describe the
+impact of missing data.
+
+00:26:46.919 --> 00:26:48.881
+They aren't a confidence interval.
+
+00:26:52.362 --> 00:26:56.904
+Return to the oncology tab and leave
+the respiratory study separate.
+
+00:26:57.481 --> 00:26:58.648
+Clear the search.
+
+00:26:59.225 --> 00:27:02.127
+Enter a dash followed by size again.
+
+00:27:02.704 --> 00:27:04.928
+Check the stage label on the third row.
+
+00:27:05.505 --> 00:27:07.133
+This one is Phase III.
+
+00:27:07.710 --> 00:27:11.046
+We'll use it twice, first
+to plan the event count
+
+00:27:11.180 --> 00:27:14.109
+and then to examine an
+example of follow-up.
+
+00:27:18.009 --> 00:27:22.439
+Now select the third row and stay on
+the first line of the description.
+
+00:27:23.020 --> 00:27:27.205
+This part of the study compares
+time to progression or death.
+
+00:27:27.786 --> 00:27:33.102
+The planning calculation calls
+for 380 events across both arms.
+
+00:27:33.684 --> 00:27:37.596
+The enrollment figure alongside
+it answers a different question.
+
+00:27:38.177 --> 00:27:41.803
+How many people would we need
+to observe that many events?
+
+00:27:45.248 --> 00:27:48.159
+The example assumes equal allocation and a
+
+00:27:48.169 --> 00:27:50.859
+constant hazard ratio over time.
+
+00:27:51.485 --> 00:27:55.155
+Under the original
+timeline, we expect 60% of
+
+00:27:55.165 --> 00:27:58.214
+participants to have an
+event by the cutoff.
+
+00:27:58.840 --> 00:28:01.659
+Dividing the event target by that fraction
+
+00:28:01.689 --> 00:28:04.508
+gives just over 633.
+
+00:28:05.134 --> 00:28:10.273
+We round up to the next even total
+so the two groups are the same size.
+
+00:28:13.740 --> 00:28:18.122
+Suppose later openings leave
+less time to observe events.
+
+00:28:18.682 --> 00:28:21.695
+Let's try a lower yield
+as a sensitivity check.
+
+00:28:22.255 --> 00:28:25.547
+Open a copy of the original
+file in a text editor.
+
+00:28:26.107 --> 00:28:29.093
+Find the third stage,
+then look under sizing.
+
+00:28:29.653 --> 00:28:32.573
+Change only the yield from 60 to 50.
+
+00:28:33.133 --> 00:28:35.388
+Save the copy with a different name.
+
+00:28:38.826 --> 00:28:42.012
+Import the revised file
+and repeat the search.
+
+00:28:42.572 --> 00:28:46.436
+On the first line, the
+event target is unchanged.
+
+00:28:46.996 --> 00:28:49.995
+Enrollment is now 760.
+
+00:28:50.555 --> 00:28:52.863
+That's another 126 people.
+
+00:28:53.423 --> 00:28:56.596
+The second line tests a
+different hazard ratio,
+
+00:28:56.734 --> 00:29:01.609
+so comparing the first line with the
+second would mix up two different changes.
+
+00:29:05.073 --> 00:29:08.015
+Before accepting the new
+number, I'd ask the design
+
+00:29:08.025 --> 00:29:11.610
+statistician to check it against
+the revised opening dates,
+
+00:29:11.709 --> 00:29:14.974
+expected follow-up, and
+loss to observation.
+
+00:29:15.534 --> 00:29:17.656
+In the editor, enter the owner.
+
+00:29:18.216 --> 00:29:21.451
+Write that question in the
+review field, set the status
+
+00:29:21.461 --> 00:29:24.899
+to In progress, and
+choose Save deliverable.
+
+00:29:28.800 --> 00:29:34.199
+Clear the search and use the planning
+status filter to find work in progress.
+
+00:29:34.825 --> 00:29:37.145
+Only one row is visible.
+
+00:29:37.771 --> 00:29:42.153
+This is a useful way to check your
+edits before you leave the workspace.
+
+00:29:42.779 --> 00:29:46.101
+Saving the row updates
+the register in this tab.
+
+00:29:46.727 --> 00:29:49.691
+There's still one more
+step to keep a copy.
+
+00:29:53.147 --> 00:29:58.659
+Scroll back up to the panel on
+the right and choose Export JSON.
+
+00:29:59.277 --> 00:30:03.170
+It saves the complete register,
+even with that filter on.
+
+00:30:03.788 --> 00:30:09.030
+When I import the download in a
+fresh tab, all 38 rows come back.
+
+00:30:09.649 --> 00:30:12.150
+Keep the original specification too.
+
+00:30:12.768 --> 00:30:15.667
+That's the file to edit
+for a new calculation.
+
+00:30:19.126 --> 00:30:21.966
+Clear the filters and search for Compare.
+
+00:30:22.526 --> 00:30:24.768
+Choose the comparison for part three.
+
+00:30:25.328 --> 00:30:29.923
+Scroll down the description to find
+the starting counts and the exit rows.
+
+00:30:30.483 --> 00:30:34.799
+Each line gives a month, the number
+of events, and the number censored.
+
+00:30:35.359 --> 00:30:39.675
+This is a tiny worked dataset, separate
+from the enrollment projection.
+
+00:30:43.593 --> 00:30:45.928
+In group A, four people start.
+
+00:30:46.488 --> 00:30:51.548
+At month one, one event leaves a
+survival factor of three quarters.
+
+00:30:52.108 --> 00:30:53.871
+One other person is censored.
+
+00:30:54.431 --> 00:30:56.978
+That leaves two at risk before month two.
+
+00:30:57.538 --> 00:31:00.737
+One event among two gives
+a factor of one half.
+
+00:31:01.297 --> 00:31:05.773
+Multiply the two factors to get 37.5%.
+
+00:31:09.240 --> 00:31:11.721
+Now search for the estimand in part four.
+
+00:31:12.281 --> 00:31:13.977
+Notice the words To define.
+
+00:31:14.537 --> 00:31:18.906
+The protocol question concerns
+delayed events after exposure,
+
+00:31:19.058 --> 00:31:22.310
+but the population and
+comparison still need work.
+
+00:31:22.870 --> 00:31:27.585
+Agree on who enters, when the clock
+starts, and when follow-up ends.
+
+00:31:28.145 --> 00:31:30.972
+You can't recover those
+decisions from an event count.
+
+00:31:34.875 --> 00:31:38.427
+Let's make the rate calculation
+in a separate practice study.
+
+00:31:39.003 --> 00:31:42.650
+Import the Phase IV rates
+file in a blank register,
+
+00:31:42.757 --> 00:31:46.065
+search for Compare and
+open the first comparison.
+
+00:31:46.641 --> 00:31:49.340
+We've supplied two independent groups.
+
+00:31:49.916 --> 00:31:53.902
+There are six first events in
+group A and nine in group B.
+
+00:31:54.478 --> 00:31:56.214
+Which group has the higher rate?
+
+00:31:59.640 --> 00:32:02.985
+Group A contributes three
+hundred person-years.
+
+00:32:03.545 --> 00:32:07.262
+Divide six by three hundred
+and multiply by a hundred.
+
+00:32:07.822 --> 00:32:10.476
+That's two events per 100 person-years.
+
+00:32:11.036 --> 00:32:13.584
+Group B has twice the observation time,
+
+00:32:13.736 --> 00:32:17.107
+so nine events give a lower
+rate of one and a half.
+
+00:32:17.668 --> 00:32:19.377
+These are unadjusted rates.
+
+00:32:19.937 --> 00:32:22.484
+They don't establish a treatment effect.
+
+00:32:25.940 --> 00:32:29.804
+Suppose we reconcile an
+omitted block of follow-up.
+
+00:32:30.364 --> 00:32:32.419
+Open a copy of the study file.
+
+00:32:32.979 --> 00:32:35.473
+Under comparison, find inputs.
+
+00:32:36.033 --> 00:32:41.240
+Change the time for group A from three
+hundred to four hundred and save the copy.
+
+00:32:41.800 --> 00:32:42.831
+Import it again.
+
+00:32:43.391 --> 00:32:47.322
+The two rates now agree, even
+though neither event count changed.
+
+00:32:50.777 --> 00:32:53.277
+Let's turn to the other study examples.
+
+00:32:53.866 --> 00:32:56.593
+In a blank register, import Sequential
+
+00:32:56.603 --> 00:32:59.598
+survival and open the sizing record.
+
+00:33:00.188 --> 00:33:03.059
+The first look comes after 120 events.
+
+00:33:03.649 --> 00:33:06.506
+Notice the separate
+upper and lower limits.
+
+00:33:07.096 --> 00:33:12.498
+They tell us how strong the evidence would
+have to be to stop early under this plan.
+
+00:33:16.473 --> 00:33:20.018
+Follow the observed statistic
+across the three looks.
+
+00:33:20.578 --> 00:33:24.096
+At the first two, it lies
+between the stopping limits.
+
+00:33:24.656 --> 00:33:25.634
+We continue.
+
+00:33:26.194 --> 00:33:30.749
+At the final look, after 400
+events, it clears the upper limit.
+
+00:33:31.309 --> 00:33:36.263
+This example has a schedule and an
+error spending rule set in advance.
+
+00:33:36.823 --> 00:33:39.876
+An extra look would need
+its own justification.
+
+00:33:43.327 --> 00:33:47.010
+The adaptive response example
+changes something else.
+
+00:33:47.575 --> 00:33:50.776
+Everyone in the first cohort
+has a response assessment
+
+00:33:50.851 --> 00:33:53.250
+before the next group is assigned.
+
+00:33:53.815 --> 00:33:56.412
+We see 11 responses out of 20 in one
+
+00:33:56.422 --> 00:33:59.584
+arm and 6 out of 20 in the other.
+
+00:34:00.149 --> 00:34:02.936
+That's a lead of 25 percentage points.
+
+00:34:03.501 --> 00:34:06.301
+What should happen to the
+next sixty assignments?
+
+00:34:09.760 --> 00:34:13.597
+A lead of at least 15 percentage
+points triggers a change.
+
+00:34:14.157 --> 00:34:18.500
+So the leading arm gets 40 places
+and the other arm gets twenty.
+
+00:34:19.060 --> 00:34:21.992
+Below that threshold, each would get 30.
+
+00:34:22.552 --> 00:34:25.871
+The final test combines
+evidence from both cohorts.
+
+00:34:26.431 --> 00:34:29.470
+Here it falls short of
+the required threshold.
+
+00:34:30.030 --> 00:34:34.639
+The allocation changed, but the
+trial didn't meet its objective.
+
+00:34:38.093 --> 00:34:42.502
+In the clinic example, the
+clinic is the unit we randomize.
+
+00:34:43.062 --> 00:34:46.660
+Patients at the same clinic
+may have similar outcomes.
+
+00:34:47.220 --> 00:34:50.778
+In the description, compare
+the two planning scenarios.
+
+00:34:51.338 --> 00:34:55.636
+When we assume a stronger correlation
+within clinics, the plan goes from
+
+00:34:55.646 --> 00:35:00.348
+36 to 54 clinics per arm for
+the same precision target.
+
+00:35:03.806 --> 00:35:08.668
+Now set that projection aside and look at
+the eight clinics in the small example.
+
+00:35:09.228 --> 00:35:13.557
+Each clinic gets the same weight,
+even if it enrolled more patients.
+
+00:35:14.117 --> 00:35:17.179
+Average the four percentages
+in each arm and we get
+
+00:35:17.189 --> 00:35:20.441
+65% versus 45%.
+
+00:35:21.001 --> 00:35:23.628
+The difference is 20 percentage points.
+
+00:35:24.188 --> 00:35:29.102
+The interval includes zero, so there's
+still considerable uncertainty.
+
+00:35:32.573 --> 00:35:34.788
+Let's set the study examples aside.
+
+00:35:35.348 --> 00:35:38.853
+Suppose you're responsible
+for a weekly query report.
+
+00:35:39.413 --> 00:35:42.652
+In the catalog, search for
+monitoring automation.
+
+00:35:43.212 --> 00:35:47.222
+Open the browser workspace and
+load the synthetic example.
+
+00:35:47.782 --> 00:35:51.619
+In step two, leave only
+Query aging selected.
+
+00:35:52.179 --> 00:35:56.229
+This is a useful way to see
+precisely which input a check needs.
+
+00:36:00.126 --> 00:36:01.344
+Go to step three.
+
+00:36:01.904 --> 00:36:06.419
+You need two fields, an open
+flag and an age in days.
+
+00:36:06.979 --> 00:36:11.375
+You can download an empty template
+here to see the required headings.
+
+00:36:11.935 --> 00:36:15.068
+In the preview, the older query is closed.
+
+00:36:15.628 --> 00:36:20.622
+Only the open query, aged 31
+days, should be eligible.
+
+00:36:21.182 --> 00:36:23.370
+Make that prediction before running.
+
+00:36:26.826 --> 00:36:29.560
+Step four sets the alert thresholds.
+
+00:36:30.120 --> 00:36:34.875
+Find the amber threshold for query
+age and leave it at 30 days.
+
+00:36:35.435 --> 00:36:37.916
+Read the comparison rule printed above it.
+
+00:36:38.476 --> 00:36:40.877
+A query must be older than the threshold.
+
+00:36:41.437 --> 00:36:43.399
+Step five is your review.
+
+00:36:43.959 --> 00:36:49.033
+Confirm the settings, validate the
+setup and run the selected analysis.
+
+00:36:52.493 --> 00:36:55.515
+Open the file menu under
+results and select the query
+
+00:36:55.525 --> 00:36:58.232
+output ending in .csv.
+
+00:36:58.792 --> 00:37:00.422
+Read across the data row.
+
+00:37:00.982 --> 00:37:06.282
+One open query, one past the
+threshold, 30 days, amber.
+
+00:37:06.842 --> 00:37:08.392
+Download the results.
+
+00:37:08.952 --> 00:37:12.018
+We'll want a record of this
+run before we change the rule.
+
+00:37:15.473 --> 00:37:19.390
+Return to step four and
+set the threshold to 31.
+
+00:37:19.950 --> 00:37:22.218
+The old confirmation clears.
+
+00:37:22.778 --> 00:37:25.738
+Repeat the review, validation and run.
+
+00:37:26.298 --> 00:37:27.967
+Open the same result file.
+
+00:37:28.527 --> 00:37:32.803
+One query is still open, but now
+zero are past the threshold.
+
+00:37:33.363 --> 00:37:35.725
+No flag means this check didn't fire.
+
+00:37:36.285 --> 00:37:38.327
+It doesn't mean the query was resolved.
+
+00:37:41.812 --> 00:37:43.434
+Let's switch to a different job.
+
+00:37:44.043 --> 00:37:46.900
+Someone has sent you
+an adverse event table
+
+00:37:46.910 --> 00:37:49.248
+and a paragraph for the study report.
+
+00:37:49.857 --> 00:37:55.133
+In the catalog, search for number
+validator and open the browser workspace.
+
+00:37:55.742 --> 00:37:59.387
+Look for the aggregate summary
+option under Choose a module.
+
+00:37:59.996 --> 00:38:03.936
+Then choose Open workspace and
+let the browser load its tools.
+
+00:38:07.831 --> 00:38:10.282
+Choose Load synthetic example.
+
+00:38:10.885 --> 00:38:14.676
+We're starting a separate example
+here, with a single treatment arm.
+
+00:38:15.279 --> 00:38:20.201
+Across the top of the form, the numbered
+steps show how the result will be built.
+
+00:38:20.804 --> 00:38:23.464
+The first step identifies the study.
+
+00:38:24.067 --> 00:38:26.584
+The next two tell the
+program what the summary
+
+00:38:26.594 --> 00:38:29.562
+represents and where to find the numbers.
+
+00:38:33.009 --> 00:38:35.776
+In step two, check the summary type,
+
+00:38:35.786 --> 00:38:38.510
+the arm label, and the denominator.
+
+00:38:39.091 --> 00:38:41.283
+The test arm has ten participants.
+
+00:38:41.864 --> 00:38:44.982
+The file already contains
+counts by category,
+
+00:38:45.118 --> 00:38:48.631
+so it's appropriate to confirm
+that these are aggregate results.
+
+00:38:49.211 --> 00:38:54.331
+If your file has a row for every event,
+you'll need to prepare the summary first.
+
+00:38:57.760 --> 00:39:01.464
+In step three, look across
+the first row of the preview.
+
+00:39:02.024 --> 00:39:06.167
+The category is any
+treatment-emergent adverse event.
+
+00:39:06.727 --> 00:39:09.992
+Five people had at least
+one, out of ten in the arm.
+
+00:39:10.552 --> 00:39:11.943
+That's 50%.
+
+00:39:12.503 --> 00:39:14.953
+You can't add the rows to find the total,
+
+00:39:14.963 --> 00:39:19.133
+because one participant may
+appear in several categories.
+
+00:39:22.608 --> 00:39:24.910
+In step four, match the labels in the
+
+00:39:24.920 --> 00:39:27.693
+source to the categories
+used in the report.
+
+00:39:28.262 --> 00:39:32.864
+Pay attention to the two rows
+for severe and serious events.
+
+00:39:33.433 --> 00:39:36.744
+In this example, each
+count happens to be one.
+
+00:39:37.314 --> 00:39:42.681
+Swapping those labels could go unnoticed
+if all you checked was the arithmetic.
+
+00:39:46.153 --> 00:39:48.978
+Step five lets you enter a draft.
+
+00:39:49.644 --> 00:39:52.518
+Leave it blank for this
+run so we can inspect
+
+00:39:52.528 --> 00:39:55.398
+the text the program
+builds from the table.
+
+00:39:56.064 --> 00:40:00.891
+For an edited draft, come back to this
+field after you've seen the preview.
+
+00:40:01.558 --> 00:40:05.130
+Changing a setting means
+you'll need to validate again.
+
+00:40:08.606 --> 00:40:11.898
+At the final step, review
+the configuration.
+
+00:40:12.458 --> 00:40:17.000
+Once you've checked the mappings, confirm
+the review and choose Validate setup.
+
+00:40:17.560 --> 00:40:20.028
+Read the warnings before moving on.
+
+00:40:20.588 --> 00:40:24.000
+The preview identifies
+the arm and denominator,
+
+00:40:24.165 --> 00:40:27.883
+then reports the number and percentage
+of participants with an event.
+
+00:40:28.443 --> 00:40:30.378
+Let's try a quick editorial check.
+
+00:40:33.864 --> 00:40:36.964
+Here are two sentences
+with the same numbers.
+
+00:40:37.602 --> 00:40:41.408
+Which one would you send back?
+Take a look at the treatment name.
+
+00:40:42.046 --> 00:40:44.827
+The table only describes the test arm.
+
+00:40:45.465 --> 00:40:50.118
+We have no basis for attributing
+that percentage to the control arm.
+
+00:40:50.756 --> 00:40:55.945
+That's why a successful number check still
+needs a reader who understands the source.
+
+00:40:59.426 --> 00:41:01.947
+Choose Run selected analyses.
+
+00:41:02.507 --> 00:41:07.382
+Once the run finishes, check the
+execution status and open the report.
+
+00:41:07.942 --> 00:41:12.244
+In this run, R recomputed the
+facts from the aggregate table.
+
+00:41:12.804 --> 00:41:16.145
+Download the complete results
+if you want to keep the inputs,
+
+00:41:16.155 --> 00:41:18.463
+setup, and output together.
+
+00:41:19.023 --> 00:41:22.036
+The setup profile alone
+won't give you that record.
+
+00:41:25.506 --> 00:41:28.891
+Let's return to the denominator
+question from the beginning.
+
+00:41:29.451 --> 00:41:32.611
+Open the offline version
+of Open Study Tracker.
+
+00:41:33.171 --> 00:41:37.207
+Choose Add deliverable and
+enter a stable identifier.
+
+00:41:37.767 --> 00:41:42.469
+Give the task a title, owner,
+status and progress value.
+
+00:41:43.029 --> 00:41:45.310
+Keep these notes operational.
+
+00:41:45.870 --> 00:41:50.904
+The tracker needs a description of the
+check, without any participant records.
+
+00:41:54.806 --> 00:41:56.184
+Save the deliverable.
+
+00:41:56.744 --> 00:42:00.833
+Search for the identifier and
+check that just one row remains.
+
+00:42:01.393 --> 00:42:04.685
+When the review is complete,
+choose Edit on that row.
+
+00:42:05.245 --> 00:42:09.495
+Change the status to Done
+and progress to 100%.
+
+00:42:10.055 --> 00:42:13.848
+Save again. If you added
+a second task instead,
+
+00:42:13.987 --> 00:42:16.375
+the earlier one would
+still look unfinished.
+
+00:42:19.826 --> 00:42:23.118
+Look at the history for
+the same identifier.
+
+00:42:23.678 --> 00:42:26.518
+Check both the earlier
+state and the change.
+
+00:42:27.078 --> 00:42:29.825
+Export the tracker as a separate file.
+
+00:42:30.385 --> 00:42:33.318
+The tracker records operational progress.
+
+00:42:33.878 --> 00:42:36.993
+The study register holds
+the review instructions,
+
+00:42:37.003 --> 00:42:40.255
+and the analysis download
+contains the evidence.
+
+00:42:40.815 --> 00:42:44.360
+A handoff should tell your
+colleague where to find all three.
+
+00:42:47.806 --> 00:42:50.819
+Now imagine you're responsible
+for the weekly review,
+
+00:42:51.011 --> 00:42:52.521
+and you'll be out next week.
+
+00:42:53.081 --> 00:42:57.809
+Back in the catalog, open the
+continuity and handoff workspace.
+
+00:42:58.369 --> 00:43:01.914
+Under Scenario, look at the
+fictional leave example.
+
+00:43:02.474 --> 00:43:05.873
+Alex will be away, and Blair
+has been named as cover.
+
+00:43:06.433 --> 00:43:09.060
+Let's check what that
+means for individual jobs.
+
+00:43:12.960 --> 00:43:14.656
+Open the coverage matrix.
+
+00:43:15.216 --> 00:43:18.335
+Find the daily safety
+monitor in the first row.
+
+00:43:18.895 --> 00:43:23.756
+The letter B under Blair's name means
+Blair is already listed as a backup.
+
+00:43:24.316 --> 00:43:27.635
+Now find the randomization reconciliation.
+
+00:43:28.195 --> 00:43:30.290
+There's a C in that same column.
+
+00:43:30.850 --> 00:43:32.941
+Blair is the proposed cover,
+
+00:43:32.951 --> 00:43:36.150
+but hasn't been listed as a
+trained backup for that job.
+
+00:43:39.593 --> 00:43:44.241
+Open Risks and read the job name
+alongside the recommended action.
+
+00:43:44.801 --> 00:43:47.176
+The heartbeat check depends on one person.
+
+00:43:47.736 --> 00:43:52.225
+A different job, the lab range
+refresh, has no owner at all.
+
+00:43:52.785 --> 00:43:54.508
+Those need different fixes.
+
+00:43:55.068 --> 00:43:58.785
+For the first, arrange a
+backup and a practice run.
+
+00:43:59.345 --> 00:44:02.983
+For the second, find out whether
+the job is still needed.
+
+00:44:06.443 --> 00:44:11.016
+After you've checked the assignments, use
+the checklists to rehearse the handoff.
+
+00:44:11.604 --> 00:44:13.526
+Then open Handoff packet.
+
+00:44:14.114 --> 00:44:16.406
+You can print it or download a copy.
+
+00:44:16.995 --> 00:44:19.884
+I'd ask the person covering
+to find the inputs,
+
+00:44:19.894 --> 00:44:23.724
+run one job, and show me
+where the output lands.
+
+00:44:24.313 --> 00:44:28.996
+That's a more useful test than asking
+if the instructions look clear.
+
+00:44:32.450 --> 00:44:36.766
+To try this yourself, pick one decision
+from the study you're working on.
+
+00:44:37.407 --> 00:44:41.199
+Start with a synthetic example
+and change one assumption.
+
+00:44:41.840 --> 00:44:44.261
+Before you run it, predict
+which result should
+
+00:44:44.271 --> 00:44:47.248
+change and which should stay the same.
+
+00:44:47.889 --> 00:44:52.525
+Then ask a colleague to reconstruct
+the decision from the files you saved.
+
+00:44:53.166 --> 00:44:56.217
+The toolkit and the
+examples are linked below.
