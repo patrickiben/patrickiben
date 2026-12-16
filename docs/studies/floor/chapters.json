@@ -1,702 +1,114 @@
 [
   {
-    "id": "vxf0",
-    "chapter": "Can zero errors rule out a limit?",
-    "chapter_start": true,
-    "action": [
-      [
-        "0",
-        "@",
-        "One count, two conclusions.",
-        0.0
-      ],
-      [
-        "zero errors",
-        "!t1",
-        "Keep the lower benchmark fixed.",
-        3.353958
-      ],
-      [
-        "6",
-        "!full",
-        "One comparison places the upper bound below the line.",
-        6.0
-      ],
-      [
-        "could have",
-        "!family",
-        "What if several results were available?",
-        11.12625
-      ],
-      [
-        "line just",
-        "art",
-        "Watch the reference at 4.13%.",
-        13.341583
-      ]
-    ],
-    "narration": "Here's a puzzle. Two analysts can look at exactly the same zero errors in a hundred and fifty cases, and reach different conclusions about an earlier claim. The difference is how many other results they could have chosen to report. Keep an eye on the line just above four percent.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "ec7fcedbd1691dd346cdca50419c57dc060b3a90da60f2265228b8560fe0476b",
-    "frame": 0,
-    "frames": 493,
     "start": 0.0,
-    "duration": 16.433333333333334,
-    "reading_hold": 0.0,
-    "still": "stills/vxf0.jpg",
-    "transcript": "Here's a puzzle. Two analysts can look at exactly the same zero errors in a hundred and fifty cases, and reach different conclusions about an earlier claim. The difference is how many other results they could have chosen to report. Keep an eye on the line just above four percent."
+    "name": "Can the Data Set a Limit?",
+    "text": "How many methods have to fail before you'd call a problem impossible? In an earlier study of mushroom photographs, about fifteen approaches ran into trouble. The conclusion was that the photographs themselves lacked enough information. The next study asked a different question. What did all those methods have in common?",
+    "id": "floor00",
+    "source": "A Claim Put to the Test"
   },
   {
-    "id": "floor0",
-    "chapter": "When the representation loses a clue",
-    "chapter_start": true,
-    "action": [
-      [
-        "0",
-        "!t0",
-        "Four tiles with two labels.",
-        0.0
-      ],
-      [
-        "outline",
-        "art",
-        "Look at both the outline and the mark.",
-        5.556916
-      ],
-      [
-        "mark tells",
-        "box1",
-        "Which feature determines the label?",
-        7.821791
-      ],
-      [
-        "computer",
-        "regimeNote",
-        "What does the rule get to see?",
-        13.490083
-      ]
-    ],
-    "narration": "Suppose I show you four tiles, and ask you to sort them into two groups. Every tile has an outline and a mark inside it. The mark tells you which group it belongs to. Before we try to classify anything, pay attention to what the computer actually gets to see.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "a0341763527cb286fa5071a84609e27c08e080e94f1a72ee08e4d266dca96499",
-    "frame": 493,
-    "frames": 491,
-    "start": 16.433333333333334,
-    "duration": 16.366666666666667,
-    "reading_hold": 0.0,
-    "still": "stills/floor0.jpg",
-    "transcript": "Suppose I show you four tiles, and ask you to sort them into two groups. Every tile has an outline and a mark inside it. The mark tells you which group it belongs to. Before we try to classify anything, pay attention to what the computer actually gets to see."
+    "start": 18.7,
+    "name": "What Was the Mistake?",
+    "text": "Every one of those methods had inherited a decision made much earlier. Before the classifier saw anything, the same image model had already turned pixels into a list of numbers. Imagine testing fifteen readers on the same blurry photocopy. Even if every reader misses the same word, what have you learned about the original page?",
+    "id": "floor01",
+    "source": "Introduction · Why repeated failure cannot establish impossibility"
   },
   {
-    "id": "floor1",
-    "chapter": "When the representation loses a clue",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!shape",
-        "Keep the outline only.",
-        0.0
-      ],
-      [
-        "both squares",
-        "art",
-        "Each shape occurs with both labels.",
-        3.75
-      ],
-      [
-        "same answer",
-        "box2",
-        "Two inputs remain.",
-        9.009916
-      ],
-      [
-        "two mistakes",
-        "box3",
-        "At most two classifications can be right.",
-        12.029708
-      ]
-    ],
-    "narration": "Choose the outline view. Now both circles look alike, and both squares look alike, even though each pair has two different labels. Any rule giving the same answer for the same input has to make at least two mistakes. That's a genuine limit for the information we kept.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "df60780d8778b7c2226efa0a40bbc7885644abb05d0210db6347b6af2854002e",
-    "frame": 984,
-    "frames": 512,
-    "start": 32.8,
-    "duration": 17.066666666666666,
-    "reading_hold": 0.0,
-    "still": "stills/floor1.jpg",
-    "transcript": "Choose the outline view. Now both circles look alike, and both squares look alike, even though each pair has two different labels. Any rule giving the same answer for the same input has to make at least two mistakes. That's a genuine limit for the information we kept."
+    "start": 41.1667,
+    "name": "One Error Matters More",
+    "text": "The task made one kind of error especially costly. Among images labeled as deadly specimens, how many did the system wrongly clear as edible? The easy way to get zero is to clear nothing. So we have to track a second number, the fraction of the edible class that the system lets through.",
+    "id": "floor02",
+    "source": "Methods · Research only. Never use a classifier for foraging."
   },
   {
-    "id": "floor2",
-    "chapter": "When the representation loses a clue",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!mark",
-        "Restore the deciding feature.",
-        0.0
-      ],
-      [
-        "four answers",
-        "art",
-        "The orientation of the mark separates the labels.",
-        1.881208
-      ],
-      [
-        "deciding clue",
-        "rows",
-        "Same examples, different information.",
-        8.552
-      ],
-      [
-        "investigation",
-        "regimeNote",
-        "Can a limitation of one description look universal?",
-        13.118791
-      ]
-    ],
-    "narration": "Switch to the mark instead. All four answers are available again. The puzzle didn't change, but our first way of describing it had thrown away the deciding clue. The paper asks whether a similar mistake led the original investigation to claim a limit on what any photograph could reveal.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "585cf22cec3503c4cc828365a966f95e0ccad61351d0270469562e522f0ffe04",
-    "frame": 1496,
-    "frames": 558,
-    "start": 49.86666666666667,
-    "duration": 18.6,
-    "reading_hold": 0.0,
-    "still": "stills/floor2.jpg",
-    "transcript": "Switch to the mark instead. All four answers are available again. The puzzle didn't change, but our first way of describing it had thrown away the deciding clue. The paper asks whether a similar mistake led the original investigation to claim a limit on what any photograph could reveal."
+    "start": 60.3667,
+    "name": "An Old Count Becomes a Benchmark",
+    "text": "The old comparison involved field mushrooms and destroying angels. On the split behind the claim, the rule cleared 7 of 81 deadly specimens. That's nearly 9% on that split. The figure near 5% came from a broader summary. To challenge the claim fairly, the paper went back to the actual count.",
+    "id": "floor03",
+    "source": "Table 2 · Seven errors highlighted. Order is illustrative."
   },
   {
-    "id": "floor3",
-    "chapter": "How to read a zero",
-    "chapter_start": true,
-    "action": [
-      [
-        "0",
-        "!t1",
-        "Original pipeline  ·  Seven errors in 81.",
-        0.0
-      ],
-      [
-        "lower confidence",
-        "box2",
-        "The reference is a lower bound.",
-        7.339125
-      ],
-      [
-        "benchmark",
-        "art",
-        "Keep the direction of the inequality in view.",
-        11.349
-      ],
-      [
-        "upper bound",
-        "rows",
-        "A counterexample needs a smaller upper bound.",
-        17.339125
-      ]
-    ],
-    "narration": "The original study concerned a high stakes identification task. Seven errors among eighty one cases gave a lower confidence bound just over four percent. That's the benchmark on the screen. To challenge the broad claim, the authors looked for a different pipeline whose upper bound came in below that line.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "4178d299271c36833b45dfba35ea758694e1407db907be66a1e70dc3b2427b92",
-    "frame": 2054,
-    "frames": 608,
-    "start": 68.46666666666667,
-    "duration": 20.266666666666666,
-    "reading_hold": 0.0,
-    "still": "stills/floor3.jpg",
-    "transcript": "The original study concerned a high stakes identification task. Seven errors among eighty one cases gave a lower confidence bound just over four percent. That's the benchmark on the screen. To challenge the broad claim, the authors looked for a different pipeline whose upper bound came in below that line."
+    "start": 80.9667,
+    "name": "How Low Would Be Low Enough?",
+    "text": "Seven errors is a small count. Repeat the experiment and the rate could easily change. A one-sided, 95% confidence limit puts the low end at just over 4%. Here's the challenge for a new method. Get its upper limit below that line, while still clearing at least the same share of edible examples.",
+    "id": "floor04",
+    "source": "The counterexample · One-sided 95% limits"
   },
   {
-    "id": "vxf1",
-    "chapter": "How to read a zero",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!t2",
-        "A fair comparison needs a target yield.",
-        0.0
-      ],
-      [
-        "declining",
-        "box0",
-        "Fix the fraction of decisions on the target class.",
-        5.556916
-      ],
-      [
-        "eighty percent",
-        "regimeNote",
-        "Keep the 80% target visible.",
-        10.420791
-      ],
-      [
-        "less often",
-        "copy",
-        "An error rate alone can hide abstention.",
-        18.861375
-      ]
-    ],
-    "narration": "One more condition matters before we compare error rates. A system could avoid mistakes by declining every difficult decision. The study fixes a target yield of eighty percent for the class of interest. Keep that target visible. Otherwise, a smaller error rate might simply mean the system answers less often.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "f15068204c396f0381b6eb472686e8581be1e0a4a83619fc440100c78aff38b4",
-    "frame": 2662,
-    "frames": 618,
-    "start": 88.73333333333333,
-    "duration": 20.6,
-    "reading_hold": 0.0,
-    "still": "stills/vxf1.jpg",
-    "transcript": "One more condition matters before we compare error rates. A system could avoid mistakes by declining every difficult decision. The study fixes a target yield of eighty percent for the class of interest. Keep that target visible. Otherwise, a smaller error rate might simply mean the system answers less often."
+    "start": 101.9333,
+    "name": "Changing What the Classifier Sees",
+    "text": "This time, change the model that turns a photograph into numbers. That's the encoder. Each one sees the same split of the photographs, 70% for training and 30% for testing. Use only the training data to compress those numbers into 48 dimensions. Then train 12 small networks and combine their predictions.",
+    "id": "floor05",
+    "source": "Methods · 70% training and 30% testing for each split"
   },
   {
-    "id": "floor4",
-    "chapter": "How to read a zero",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!t1",
-        "Start with a hypothetical sample.",
-        0.0
-      ],
-      [
-        "1",
-        "!small",
-        "No observed errors in thirty cases.",
-        1.0
-      ],
-      [
-        "perfect run",
-        "box1",
-        "Zero observed errors leaves room for uncertainty.",
-        7.4505
-      ],
-      [
-        "unlikely",
-        "art",
-        "An upper limit asks how surprising a perfect run would be.",
-        13.960416
-      ]
-    ],
-    "narration": "Start with a small sample and imagine that every prediction is correct. A system that sometimes fails can still have a perfect run. The useful question is how high the underlying error rate could be before a run like that becomes very unlikely. That's what the upper bound helps us read.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "7f39f68ff4905d7df256a23594002fde415417d93d692d9cbaf51f21d8c5200d",
-    "frame": 3280,
-    "frames": 534,
-    "start": 109.33333333333333,
-    "duration": 17.8,
-    "reading_hold": 0.0,
-    "still": "stills/floor4.jpg",
-    "transcript": "Start with a small sample and imagine that every prediction is correct. A system that sometimes fails can still have a perfect run. The useful question is how high the underlying error rate could be before a run like that becomes very unlikely. That's what the upper bound helps us read."
+    "start": 124.3667,
+    "name": "How to Compare at the Same Yield",
+    "text": "There's a catch when you compare error rates. A system can look safer just by refusing more cases. So for each test split, set the cutoff to clear 80% of the edible examples. The deadly examples play no role in choosing it. That beats the earlier rule on yield for this comparison, without promising the same yield on a fresh batch.",
+    "id": "floor06",
+    "source": "Methods · Most permissive reconstructed yield vs. empirical test yield"
   },
   {
-    "id": "floor5",
-    "chapter": "How to read a zero",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "~150,2,24",
-        "Increase the sample to 150 observations.",
-        0.0
-      ],
-      [
-        "observed errors",
-        "row2",
-        "The count is zero in 150.",
-        2.611375
-      ],
-      [
-        "two percent",
-        "box1",
-        "The one-sided upper bound is just under 2%.",
-        6.633666
-      ],
-      [
-        "perfect run",
-        "row3",
-        "One independent comparison.",
-        12.042083
-      ]
-    ],
-    "narration": "Move to a hundred and fifty cases. With no observed errors, the upper limit for one comparison is now about two percent. You can check it by asking which error rate would give a five percent chance of seeing a perfect run. The limit is positive even though the count is zero.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "12e94e131d82cb80a1d0a3d20a54933bd327a55cff2c868c165e0c42b0a22400",
-    "frame": 3814,
-    "frames": 519,
-    "start": 127.13333333333334,
-    "duration": 17.3,
-    "reading_hold": 0.0,
-    "still": "stills/floor5.jpg",
-    "transcript": "Move to a hundred and fifty cases. With no observed errors, the upper limit for one comparison is now about two percent. You can check it by asking which error rate would give a five percent chance of seeing a perfect run. The limit is positive even though the count is zero."
+    "start": 146.5333,
+    "name": "The Counterexample Came from Another Pair",
+    "text": "The decisive test came from a different pair of species. Honey mushrooms on one side, deadly Galerina on the other. With the new encoder, each of ten test splits gave the same result. Zero false clearances in 150 deadly examples. That puts the upper limit for one split at about 2%, well below the earlier benchmark.",
+    "id": "floor07",
+    "source": "Table 2 · Held-out deadly examples in one split"
   },
   {
-    "id": "vxf2",
-    "chapter": "How to read a zero",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "rows",
-        "Read the zero-event calculation from the bottom row.",
-        0.0
-      ],
-      [
-        "subtract",
-        "row3",
-        "Begin with the probability of a correct answer.",
-        3.861375
-      ],
-      [
-        "independent case",
-        "row2",
-        "Multiply one factor per independent case.",
-        10.297041
-      ],
-      [
-        "five percent",
-        "row1",
-        "The perfect run has probability 0.05 at the limit.",
-        15.742583
-      ]
-    ],
-    "narration": "Here's the check behind the slider. Pick a possible error rate. Subtract it from one to get the chance of a correct decision, then multiply that chance by itself once for each independent case. At the upper limit for a single comparison, the chance of a perfect run is five percent.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "b268aabd8ab73bb983b9dac914f4bc84572fffde4c74ca250ccdda22ae2b13db",
-    "frame": 4333,
-    "frames": 533,
-    "start": 144.43333333333334,
-    "duration": 17.766666666666666,
-    "reading_hold": 0.0,
-    "still": "stills/vxf2.jpg",
-    "transcript": "Here's the check behind the slider. Pick a possible error rate. Subtract it from one to get the chance of a correct decision, then multiply that chance by itself once for each independent case. At the upper limit for a single comparison, the chance of a perfect run is five percent."
+    "start": 168.5333,
+    "name": "Why Ten Zeros Still Mean Uncertainty",
+    "text": "Why count just one split? Because the same photograph can turn up in several of them. Ten perfect runs don't give you 1,500 independent examples. Suppose the system makes this mistake 2% of the time. Over 150 independent cases, there's still about a one in twenty chance of seeing no errors at all.",
+    "id": "floor08",
+    "source": "The counterexample · Probability of zero under a hypothetical rate"
   },
   {
-    "id": "floor6",
-    "chapter": "How many chances were there?",
-    "chapter_start": true,
-    "action": [
-      [
-        "0",
-        "!family",
-        "Keep zero errors in the same 150 observations.",
-        0.0
-      ],
-      [
-        "tried six",
-        "~6,1.25,16",
-        "Count six possible comparisons.",
-        0.519791
-      ],
-      [
-        "allowance",
-        "row1",
-        "Share the error allowance across the family.",
-        9.814375
-      ],
-      [
-        "upper limit",
-        "box1",
-        "The upper bound rises to about 3.1%.",
-        12.821791
-      ]
-    ],
-    "narration": "Suppose we tried six different ways of representing a photograph and highlighted the one that worked best. That gives us more chances to find a lucky result. Divide the error allowance across those six comparisons. The upper limit moves up, although it's still below the benchmark in this example.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "3cde3f8108baf36d0bc1533179fc13fce58dce5797188e3eff6d99183f9dbec1",
-    "frame": 4866,
-    "frames": 543,
-    "start": 162.2,
-    "duration": 18.1,
-    "reading_hold": 0.0,
-    "still": "stills/floor6.jpg",
-    "transcript": "Suppose we tried six different ways of representing a photograph and highlighted the one that worked best. That gives us more chances to find a lucky result. Divide the error allowance across those six comparisons. The upper limit moves up, although it's still below the benchmark in this example."
+    "start": 188.1,
+    "name": "How Many Chances Were There to Win?",
+    "text": "There's another way a perfect score can fool us. Try enough models and sooner or later one may get lucky. Adjust for six encoders and the upper limit still beats the benchmark. Count 15 comparisons and it just makes it. At 30 it crosses the line. The study hadn't settled in advance how many comparisons to count.",
+    "id": "floor09",
+    "source": "The counterexample · Bonferroni sensitivity"
   },
   {
-    "id": "floor7",
-    "chapter": "How many chances were there?",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "~15,1.6,18",
-        "Count fifteen possible comparisons.",
-        0.0
-      ],
-      [
-        "stays at zero",
-        "box0",
-        "The count stays fixed.",
-        5.853958
-      ],
-      [
-        "accounting",
-        "box3",
-        "Only the comparison family has changed.",
-        9.628708
-      ],
-      [
-        "little room",
-        "art",
-        "The upper limit is close to the reference.",
-        15.618791
-      ]
-    ],
-    "narration": "Now include fifteen comparisons, the intermediate family discussed in the paper. The count stays at zero, and every image stays the same. Only the accounting for how many opportunities we had to select a striking result has changed. Watch how little room remains between the two bounds.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "dc737f9148e65db0ffb1cf50f2661d44c93bcdfeebe0e6558d260809296f5101",
-    "frame": 5409,
-    "frames": 567,
-    "start": 180.3,
-    "duration": 18.9,
-    "reading_hold": 0.0,
-    "still": "stills/floor7.jpg",
-    "transcript": "Now include fifteen comparisons, the intermediate family discussed in the paper. The count stays at zero, and every image stays the same. Only the accounting for how many opportunities we had to select a striking result has changed. Watch how little room remains between the two bounds."
-  },
-  {
-    "id": "floor8",
-    "chapter": "How many chances were there?",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "~30,2.1,23",
-        "Expand to thirty comparisons.",
-        0.0
-      ],
-      [
-        "crosses",
-        "art",
-        "The upper bound passes 4.13%.",
-        2.834166
-      ],
-      [
-        "separation",
-        "headline",
-        "Strict separation no longer holds.",
-        9.839125
-      ],
-      [
-        "in advance",
-        "regimeNote",
-        "The family was not fixed in advance.",
-        12.37625
-      ]
-    ],
-    "narration": "Try all thirty comparisons. Our upper limit crosses the line. That doesn't erase the observed counterexample, but it changes how strongly we can claim numerical separation. Since the family wasn't fixed in advance, a careful reading keeps these alternatives visible instead of choosing the one that gives the nicest result.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "447888530c08d030559297a4e5c08c0a59fc8d979034b60c987ab635b4d802be",
-    "frame": 5976,
-    "frames": 615,
-    "start": 199.2,
-    "duration": 20.5,
-    "reading_hold": 0.0,
-    "still": "stills/floor8.jpg",
-    "transcript": "Try all thirty comparisons. Our upper limit crosses the line. That doesn't erase the observed counterexample, but it changes how strongly we can claim numerical separation. Since the family wasn't fixed in advance, a careful reading keeps these alternatives visible instead of choosing the one that gives the nicest result."
-  },
-  {
-    "id": "floor9",
-    "chapter": "The original pair still matters",
-    "chapter_start": true,
-    "action": [
-      [
-        "0",
-        "!t2",
-        "Separate the original pair from the counterexample.",
-        0.0
-      ],
-      [
-        "perfect count",
-        "!other",
-        "The zero came from a different pair.",
-        2.772291
-      ],
-      [
-        "on the original pair",
-        "!original",
-        "Two errors in the worst split on the original pair.",
-        5.631208
-      ],
-      [
-        "above",
-        "row2",
-        "A small difference matters for a strict comparison.",
-        10.990083
-      ]
-    ],
-    "narration": "There's another distinction that matters here. The perfect count came from a different difficult pair. On the original pair the worst split produced two errors, and the upper bound landed just above our benchmark. A challenge to a general statement can leave a narrower question about the original pair open.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "32d3847aa261a1b613030b7147864bd0efc73fe631c9aab3aec0b3f9db6418d2",
-    "frame": 6591,
-    "frames": 562,
-    "start": 219.7,
-    "duration": 18.733333333333334,
-    "reading_hold": 0.0,
-    "still": "stills/floor9.jpg",
-    "transcript": "There's another distinction that matters here. The perfect count came from a different difficult pair. On the original pair the worst split produced two errors, and the upper bound landed just above our benchmark. A challenge to a general statement can leave a narrower question about the original pair open."
-  },
-  {
-    "id": "vxf3",
-    "chapter": "The original pair still matters",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!precision",
-        "Watch what rounding hides.",
-        0.0
-      ],
-      [
-        "one decimal",
-        "art",
-        "Both bounds display as 4.1%.",
-        3.403458
-      ],
-      [
-        "one more",
-        "~2,0.65,8",
-        "Restore the hundredths place.",
-        7.5
-      ],
-      [
-        "short",
-        "rows",
-        "4.14% is just above the 4.13% reference.",
-        11.12625
-      ],
-      [
-        "strictly",
-        "headline",
-        "The upper bound must be strictly smaller.",
-        15.1485
-      ]
-    ],
-    "narration": "Watch the two numbers as I change the precision. At one decimal place, both read four point one percent. Show one more digit, and you can see why the original pair falls just short. To pass this comparison, the upper bound has to sit strictly below the reference.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "9db689fd52e78352f8d6e0f2992c1efe15b9c0269ed324aea33cb2fdfde114e4",
-    "frame": 7153,
-    "frames": 542,
-    "start": 238.43333333333334,
-    "duration": 18.066666666666666,
-    "reading_hold": 0.0,
-    "still": "stills/vxf3.jpg",
-    "transcript": "Watch the two numbers as I change the precision. At one decimal place, both read four point one percent. Show one more digit, and you can see why the original pair falls just short. To pass this comparison, the upper bound has to sit strictly below the reference."
-  },
-  {
+    "start": 208.7667,
+    "name": "Return to the Original Pair",
+    "text": "What about the very comparison that started this? On the original pair the worst split produced two errors. Both confidence limits round to 4.1%. Keep another digit and the challenger's upper limit is actually higher. The ten split result leaves the narrower claim about that pair unresolved.",
     "id": "floor10",
-    "chapter": "The original pair still matters",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!splits",
-        "Ten runs can reuse the same photographs.",
-        0.0
-      ],
-      [
-        "collection",
-        "art",
-        "The overlap is schematic.",
-        4.702958
-      ],
-      [
-        "changing",
-        "regimeNote",
-        "Different splits test sensitivity.",
-        6.460416
-      ],
-      [
-        "independent",
-        "rows",
-        "Reuse does not multiply the sample size by ten.",
-        13.960416
-      ]
-    ],
-    "narration": "Why didn't we pool the ten runs and claim a much bigger sample? They draw from the same collection of photographs. Changing the split helps us see whether the result depends on one lucky division of the data. It doesn't give us a fresh set of independent specimens each time.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "c659977c5d598fdb6d3aaa469180e8646f74c56ff576714f12cfd0d27e7608ba",
-    "frame": 7695,
-    "frames": 512,
-    "start": 256.5,
-    "duration": 17.066666666666666,
-    "reading_hold": 0.0,
-    "still": "stills/floor10.jpg",
-    "transcript": "Why didn't we pool the ten runs and claim a much bigger sample? They draw from the same collection of photographs. Changing the split helps us see whether the result depends on one lucky division of the data. It doesn't give us a fresh set of independent specimens each time."
+    "source": "Table 2 · Original species pair, worst split"
   },
   {
+    "start": 229.2,
+    "name": "A Second Analysis, with a Different Status",
+    "text": "There was a second test on the original pair. This time each of 500 destroying angels got one prediction from a model trained without that example. None was cleared. Two reasons to keep this result separate. The test was added after seeing the first results, and the models shared much of their training data.",
     "id": "floor11",
-    "chapter": "The original pair still matters",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!other",
-        "Return to the scope of the counterexample.",
-        0.0
-      ],
-      [
-        "discarded",
-        "box1",
-        "One pair supplies the clean zero count.",
-        5.457916
-      ],
-      [
-        "target class",
-        "box0",
-        "Keep the target yield at 80%.",
-        11.311875
-      ],
-      [
-        "statistical",
-        "regimeNote",
-        "Statistical evidence cannot establish specimen safety.",
-        14.913375
-      ]
-    ],
-    "narration": "Next time someone says a problem has an unavoidable error rate, ask what was measured, what was discarded, and which alternatives were tested. Check that the rules make a decision equally often on the target class. This paper is about the limits of a statistical argument. It cannot establish that any individual specimen is safe.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 1.65,
-    "digest": "3e1353095be5408f5b7d94d4a52f01036e72ee1a35c3b41e3bf376c9b29398b0",
-    "frame": 8207,
-    "frames": 665,
-    "start": 273.56666666666666,
-    "duration": 22.166666666666668,
-    "reading_hold": 0.0,
-    "still": "stills/floor11.jpg",
-    "transcript": "Next time someone says a problem has an unavoidable error rate, ask what was measured, what was discarded, and which alternatives were tested. Check that the rules make a decision equally often on the target class. This paper is about the limits of a statistical argument. It cannot establish that any individual specimen is safe."
+    "source": "Results · Post hoc evidence with overlapping training sets"
+  },
+  {
+    "start": 248.5,
+    "name": "Why Leave Out a Perfect Score?",
+    "text": "Two specialist models reached a perfect ranking score in the reported comparison. Why leave them out of the main argument? They had learned from species labels and a source that also supplied evaluation images. An audit found 95 matching identifiers among the recovered images on the original pair. That establishes overlap, without telling us whether a model memorized anything.",
+    "id": "floor12",
+    "source": "Tables 4 and 5 · Specialist models had taxonomic supervision"
+  },
+  {
+    "start": 273.6667,
+    "name": "How Much Did the Original Process Discard?",
+    "text": "Even the earlier encoder improved when the analysis kept more dimensions. On the honey mushroom comparison, its average error fell from 3.5% to under two. Across the wider study, the newer model had lower average error on all 21 pairs. Some species recur, and some samples are tiny. Those aren't independent refutations.",
+    "id": "floor13",
+    "source": "Discussion · Honey mushroom vs. Galerina · 21 pairs in the wider comparison"
+  },
+  {
+    "start": 296.9333,
+    "name": "What Changed in the Science?",
+    "text": "The useful correction is about where to put the limit. A stubborn error can tell you a great deal about the system you tested and very little about every possible use of the original data. The paper tests a claim on sampled photographs. No part of this analysis can establish that a mushroom is safe to eat.",
+    "id": "floor14",
+    "source": "Discussion · This research is not a foraging guide."
+  },
+  {
+    "start": 316.3667,
+    "name": "Read the Record in Both Directions",
+    "text": "To follow the argument, find the original count in the current preprint, then look at the species names beside each new count. Check the yield, the number of independent examples, and how many alternatives were tried. Before accepting an impossible result in your own field, ask what every unsuccessful attempt had in common.",
+    "id": "floor15",
+    "source": "Use the linked preprint. The bundled earlier paper is historical."
   }
 ]

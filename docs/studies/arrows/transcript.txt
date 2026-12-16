@@ -1,0 +1,51 @@
+Who Starts a Cascade? A Study of Seven Networks
+Anticipating Network Contagions: When Directedness Outperforms Connectedness
+Patrick Iben
+
+00:00  Two Crises with Almost the Same Score
+In the summer of 2023, smoke from Canadian wildfires crossed national borders. Flight delays can cross borders too. Measure how closely linked the places in each network were, and the two scores look remarkably similar. So why did the same strategy cut losses in the smoke simulation, yet do almost nothing for flight delays?
+
+00:22  Which Decision Are We Trying to Improve?
+Imagine you have enough support to reinforce one part of a network. You could put it where the damage is greatest today. Or you could look for the place sending trouble elsewhere. Those are different objectives. This paper asks about limiting the total cascade over time, which can pull resources away from the most visible loss.
+
+00:41  Seven Networks as Tests
+To test the idea, the study draws on two financial crises, two disease outbreaks, wildfire smoke, flight delays, and conflict. Each gives us a history of how trouble spread. What we don't have is a second history where someone spent the same budget differently. That's the question the simulations take on.
+
+01:01  Building a Network from a Time Series
+Take eight stock markets around the financial crisis. For each week, keep the size of each market's loss. If it gained, record a zero. Now ask how well last week's losses across all eight markets predict this week's loss in any one of them. The model allows a loss in one market to amplify trouble in another, but rules out a protective effect between markets.
+
+01:25  Where Do Surprises Come From?
+Even a good forecast leaves surprises. The next step asks how much of the uncertainty in one market's forecast can be attributed to shocks in each of the others. Read across a row to see what a market receives. Read down its column to see how much that market contributes to everyone else's uncertainty.
+
+01:44  What the Total Throws Away
+Imagine folding this table across its diagonal. Matching entries tell us how much goes each way between the same two markets. If we only add up the entries away from the diagonal, both directions count. Subtract what a market receives from what it sends and we can finally distinguish a source from a receiver.
+
+02:05  What a Reversal Preserves
+Here's the consequence in a small illustration. The place on the left sends eight units and gets two back. Reverse every link. Same total weight, same current damage, and the former sender now receives more than it sends. The paper estimates direction from forecast errors. The simple drawing explains why we need that extra information.
+
+02:27  The Comparison Needs a Common Baseline
+Now take the fitted system into a simulation. Scale its tendency to grow so a shock can build into a cascade. Give the two policies the same budget at each step and compare both with doing nothing. A reduction of 10% means the modeled cascade was a tenth smaller than the one without intervention.
+
+02:47  The Equity Result
+Which markets sent more risk than they received? In the equity model, there were four. The United States, Germany, the United Kingdom, and Brazil. Sharing support among those four reduced the simulated loss by about 42%. Prioritizing the hardest hit markets increased the loss by 7%. That's a gap of 49 percentage points on the same budget.
+
+03:12  What If We Remove the Direction?
+What would it take to erase that advantage? Take the two links between each pair of markets. Bring their strengths closer together, a little at a time, while holding the network's overall growth rate fixed. By the time every pair sends equally in both directions, the result has flipped. The rule that started 49 points ahead now trails by 23.
+
+03:36  Smoke and Flights Revisited
+Now compare smoke with flight delays. In the smoke network, other places accounted for roughly 82% of forecast uncertainty. For flights it was 77. The difference was direction. In the smoke simulation, supporting net senders cut losses by about 10%, compared with 4% for the reactive rule. Flight delays flowed both ways almost equally. Neither rule helped much.
+
+04:02  What Would Survive Another Sample?
+How much does the choice of dates matter? To find out, the study draws new samples in blocks, so neighboring observations stay together. Only the equity and held-out COVID results kept a clear advantage in the reported intervals. For smoke, the interval allows either rule to win. A striking example can still leave the policy choice uncertain.
+
+04:24  Five Calls, Including Two Misses
+The project records predictions for five new settings. The Asian currency crisis and wildfire smoke fit the predictions. Flight delays and conflict did not. Influenza taught a different lesson. When the main transmitter is also the worst hit, both rules can point to the same place. The analysis needed that extra condition.
+
+04:46  The Difference Between Finding and Helping
+You'll also see five successes in seven networks. That's a retrospective check of whether the estimated transmitter matched a proposed historical origin. It's separate from the five written predictions, which lack independent timestamps from before analysis. Neither count can tell us what would have happened if someone had actually intervened.
+
+05:07  What If the Source Moves?
+What happens if the source moves? In the COVID data, eight different states led at least once. In 18 of the 25 time windows, the leader differed from the one picked over the full period. In a separate simulation with a changing network, updating the target roughly tripled the reduction in losses.
+
+05:26  Reconstruct a Decision
+The repository includes the weekly equity data and a script that takes them through the headline comparison. Try tracing the United States from its row and column to the two policy results. Before using the same argument elsewhere, check whether a distinct sender exists, whether the estimate holds up over time, and what your intervention is meant to achieve.

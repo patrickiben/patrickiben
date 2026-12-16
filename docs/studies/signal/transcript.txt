@@ -1,0 +1,51 @@
+What Can 442 Neurons Tell Us About AI and Emotion?
+No Emotion-Specific Image-Computable Code in the Human Left Amygdala
+Patrick Iben
+
+00:00  The Risk of Naming a Brain Signal
+20 people watched the same romantic comedy in a brain scanner. A neural network trained to recognize emotion could predict part of the response in the left amygdala. That sounds like a win for the idea that this region represents emotion. So why did a separate experiment with individual neurons favor a network trained to recognize objects?
+
+00:22  Which Clue Does the Network Use?
+Think about the last time you recognized a friend's smile. You saw an expression. You also recognized a person, in a particular light, from a particular angle. A computer trained to label that face as happy can use any of those clues. So which clue connects its prediction to what the brain is doing?
+
+00:41  Two Tests of the Same Interpretation
+The study sets two tests. First, can a network trained to recognize emotion explain more of the brain signal than one trained to recognize objects? Then change how the network learns about emotion. One learned from whole scenes, the other from faces. Do the two help explain the same people's brain responses?
+
+01:01  Why Start with Individual Neurons?
+The strongest test came from recordings of individual neurons in patients with epilepsy. The study reanalyzed responses from 442 neurons in the amygdala, across 22 recording sessions. People were judging faces that ranged from fearful to happy, with seven stops along the way.
+
+01:22  What Does a Pattern Look Like?
+Imagine arranging those seven expressions along both edges of a square. Pick any two. How different were the patterns of firing they produced across neurons? Fill in the square, pair by pair, and you've drawn a map of the distinctions this population makes. Seven expressions give us 21 distinct comparisons.
+
+01:42  How the Models Compete
+Now show those faces to a computer. Rank all 21 pairs from the most alike to the most different, first using the computer's features, then using the firing patterns. Do the rankings agree? Score each model that way. Subtract the score for object recognition. Anything above zero now favors the emotion model.
+
+02:04  Why the Session Matters
+Several neurons recorded together can share the same conditions. Counting each as a fresh experiment would exaggerate the evidence. So the paper makes its main comparisons across recording sessions, requiring at least three units in the region. On the left, that leaves fourteen sessions contributing to the test.
+
+02:24  What the Left Side Showed
+Here's the result for the left amygdala. The object network won both comparisons. It led the face model by about 0.09 of a correlation unit, and the scene model by 0.07. On the right, both differences were close to zero. The clearest evidence in the study comes from the left, where both emotion models lost.
+
+02:46  How Large an Effect Could We Have Missed?
+Could we still be missing a large advantage? Pool the two sides and compare the best emotion model with the best object model. In a separate area, the medial frontal cortex, the estimated advantage was 0.1 of a correlation unit. That's an uncertain benchmark. In the amygdala, even the upper limit across sessions was below 0.01.
+
+03:08  A Different Instrument Gives a Surprise
+Now come back to those 20 people watching (500) Days of Summer. Here the scanner tracked changes in blood oxygenation. The analysis fit a prediction model for each person and tested it on held-out parts of the movie. One detail in processing those movie frames actually changed the answer.
+
+03:27  A Correction That Mattered
+The scene network expected pixel values running up to 255. An earlier pass scaled them down to one. With the expected input restored, the scene network had a small, statistically detectable edge over the object model on the left. It even kept an edge against a stronger general vision model.
+
+03:46  Who Benefits from Each Model?
+Switch to the model trained on faces and that small advantage disappears. Now pair up the results, viewer by viewer. When the scene model helps predict one person's brain activity, does the face model help too? In a visual area called the fusiform cortex, the answer is a clear yes. The two gains track each other closely.
+
+04:08  What the Uncertainty Allows
+In the left amygdala the estimate points the other way. But the uncertainty stretches across zero, so these data don't establish that the two models disagree systematically either. The distinction matters. There's a detectable gain for one model and too little evidence to call that gain a shared code for emotion.
+
+04:28  Faces, Voices and Uncertainty
+Two more checks help locate the limits. In a separate scan of 19 people viewing changing expressions, none of the models reliably matched the amygdala's pattern. On the movie soundtrack, a speech emotion model added information in auditory association cortex. Only one audio model was tested, so that comparison can't establish agreement across models.
+
+04:52  What the Neurons Did Track
+Go back to the faces. Across neurons, firing tended to be a little stronger at both emotional extremes than in the ambiguous middle. Some cells on the left also fired more when people were less confident in their decisions. Intensity and uncertainty offer clues about the response, without requiring a separate category for every emotion.
+
+05:15  How to Check the Interpretation
+The movie result survived a stronger test against a general vision model. Using a different way of recognizing emotion didn't reproduce that gain. You can see both comparisons in the project files. The lesson is about interpreting a prediction. Before naming a brain signal after the task a network learned, try changing the network.

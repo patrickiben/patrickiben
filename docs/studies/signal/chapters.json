@@ -1,616 +1,114 @@
 [
   {
-    "id": "vxs0",
-    "chapter": "What did the model recognize?",
-    "chapter_start": true,
-    "action": [
-      [
-        "0",
-        "@",
-        "Keep the scene fixed.",
-        0.0
-      ],
-      [
-        "expression changes",
-        "!t0",
-        "Several clues change together.",
-        4.9505
-      ],
-      [
-        "motion",
-        "art",
-        "The same shot offers more than one explanation.",
-        10.742583
-      ],
-      [
-        "doing the work",
-        "regimeNote",
-        "What does a good prediction tell us?",
-        14.863875
-      ]
-    ],
-    "narration": "Imagine watching the same shot twice. A face turns toward the camera, and the expression changes. A model that predicts your brain response could be using the face, its motion, or its expression. How could we tell which explanation is doing the work? Start by keeping the movie fixed.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "c117e1ed1d3c889c54b035728166214eddd5fd4ae547d8822e86bcb44946f95d",
-    "frame": 0,
-    "frames": 561,
     "start": 0.0,
-    "duration": 18.7,
-    "reading_hold": 0.0,
-    "still": "stills/vxs0.jpg",
-    "transcript": "Imagine watching the same shot twice. A face turns toward the camera, and the expression changes. A model that predicts your brain response could be using the face, its motion, or its expression. How could we tell which explanation is doing the work? Start by keeping the movie fixed."
+    "name": "The Risk of Naming a Brain Signal",
+    "text": "20 people watched the same romantic comedy in a brain scanner. A neural network trained to recognize emotion could predict part of the response in the left amygdala. That sounds like a win for the idea that this region represents emotion. So why did a separate experiment with individual neurons favor a network trained to recognize objects?",
+    "id": "signal00",
+    "source": "What Does an Emotion Model See?"
   },
   {
-    "id": "signal1",
-    "chapter": "What did the model recognize?",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!objectview",
-        "Compare against a model trained on objects.",
-        0.0
-      ],
-      [
-        "visual structure",
-        "art",
-        "Keep the movie fixed for both models.",
-        6.002458
-      ],
-      [
-        "equally",
-        "rows",
-        "Measure the increment in explained variance.",
-        8.019791
-      ],
-      [
-        "adds",
-        "box1",
-        "The baseline matters for interpreting the improvement.",
-        18.044541
-      ]
-    ],
-    "narration": "Bring in a second model trained to recognize objects. Both models have seen a lot of visual structure. If they make equally good predictions, the success of the first model alone gives us little reason to single out emotion as the explanation. We need to measure what that model adds.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "43e05630d299c001a540df91004f35298e78811ab8b83641d5c2fdbea2c42445",
-    "frame": 561,
-    "frames": 590,
-    "start": 18.7,
-    "duration": 19.666666666666668,
-    "reading_hold": 0.0,
-    "still": "stills/signal1.jpg",
-    "transcript": "Bring in a second model trained to recognize objects. Both models have seen a lot of visual structure. If they make equally good predictions, the success of the first model alone gives us little reason to single out emotion as the explanation. We need to measure what that model adds."
+    "start": 22.5667,
+    "name": "Which Clue Does the Network Use?",
+    "text": "Think about the last time you recognized a friend's smile. You saw an expression. You also recognized a person, in a particular light, from a particular angle. A computer trained to label that face as happy can use any of those clues. So which clue connects its prediction to what the brain is doing?",
+    "id": "signal01",
+    "source": "Introduction · Predicting a region"
   },
   {
-    "id": "signal2",
-    "chapter": "What did the model recognize?",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!twotests",
-        "One prediction, two tests.",
-        0.0
-      ],
-      [
-        "first",
-        "box1",
-        "Does the first model improve prediction?",
-        2.215333
-      ],
-      [
-        "second does",
-        "box2",
-        "Do independently trained models agree?",
-        7.809416
-      ],
-      [
-        "choice of model",
-        "art",
-        "The second check changes the interpretation.",
-        16.831666
-      ]
-    ],
-    "narration": "The study asks for two things. First, can a model trained on emotion improve on the matched visual comparison? Second, does the pattern hold up when we use a different model trained to recognize emotion? The point of that second check is to find out how much depends on our choice of model.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "d670a9997547f1a3c27944789319095463f54aeb2820396bd12dec757516dda9",
-    "frame": 1151,
-    "frames": 559,
-    "start": 38.36666666666667,
-    "duration": 18.633333333333333,
-    "reading_hold": 0.0,
-    "still": "stills/signal2.jpg",
-    "transcript": "The study asks for two things. First, can a model trained on emotion improve on the matched visual comparison? Second, does the pattern hold up when we use a different model trained to recognize emotion? The point of that second check is to find out how much depends on our choice of model."
+    "start": 41.2,
+    "name": "Two Tests of the Same Interpretation",
+    "text": "The study sets two tests. First, can a network trained to recognize emotion explain more of the brain signal than one trained to recognize objects? Then change how the network learns about emotion. One learned from whole scenes, the other from faces. Do the two help explain the same people's brain responses?",
+    "id": "signal02",
+    "source": "Introduction · Representation invariance"
   },
   {
-    "id": "signal3",
-    "chapter": "A small prediction gain",
-    "chapter_start": true,
-    "action": [
-      [
-        "0",
-        "!t1",
-        "Movie analysis  ·  Left amygdala.",
-        0.0
-      ],
-      [
-        "small",
-        "box3",
-        "The first model adds 0.0009 in explained variance.",
-        4.690583
-      ],
-      [
-        "significant",
-        "row2",
-        "A small increment can be detectable.",
-        6.361375
-      ],
-      [
-        "interpretation",
-        "regimeNote",
-        "An increment in prediction does not count selective neurons.",
-        13.465333
-      ]
-    ],
-    "narration": "Start with the movie experiment. In the left amygdala, the first model added a small but statistically significant amount of explained variation. That's a result worth keeping. The question now is whether we can safely carry the interpretation from this particular model over to the broader idea it was trained to recognize.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "9c11aefbe6def49a2587fad812eccc57358899726fc78dedabfd7b5fe6eb13fd",
-    "frame": 1710,
-    "frames": 606,
-    "start": 57.0,
-    "duration": 20.2,
-    "reading_hold": 0.0,
-    "still": "stills/signal3.jpg",
-    "transcript": "Start with the movie experiment. In the left amygdala, the first model added a small but statistically significant amount of explained variation. That's a result worth keeping. The question now is whether we can safely carry the interpretation from this particular model over to the broader idea it was trained to recognize."
+    "start": 61.3667,
+    "name": "Why Start with Individual Neurons?",
+    "text": "The strongest test came from recordings of individual neurons in patients with epilepsy. The study reanalyzed responses from 442 neurons in the amygdala, across 22 recording sessions. People were judging faces that ranged from fearful to happy, with seven stops along the way.",
+    "id": "signal03",
+    "source": "§2.3 · Reanalysis of recordings from patients with epilepsy"
   },
   {
-    "id": "signal4",
-    "chapter": "A small prediction gain",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!visual",
-        "Use one horizontal scale for both bars.",
-        0.0
-      ],
-      [
-        "same scale",
-        "art",
-        "The upper bar shows the left amygdala.",
-        5.297041
-      ],
-      [
-        "ten times",
-        "box3",
-        "Fusiform cortex  ·  The increment is 0.0105.",
-        11.27475
-      ],
-      [
-        "statistical",
-        "regimeNote",
-        "Interpret magnitude and detectability separately.",
-        14.220291
-      ]
-    ],
-    "narration": "Place that gain next to the one in a visual region called the fusiform cortex. Using the same scale for both bars makes the difference easy to see. The visual region has roughly ten times the gain. A result can be detectable in a statistical test and still be small on the scale of the comparison.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "739d164a810caa06772825b162b212293b00a4b601fe9ff07964b120b9f73930",
-    "frame": 2316,
-    "frames": 578,
-    "start": 77.2,
-    "duration": 19.266666666666666,
-    "reading_hold": 0.0,
-    "still": "stills/signal4.jpg",
-    "transcript": "Place that gain next to the one in a visual region called the fusiform cortex. Using the same scale for both bars makes the difference easy to see. The visual region has roughly ten times the gain. A result can be detectable in a statistical test and still be small on the scale of the comparison."
+    "start": 82.0333,
+    "name": "What Does a Pattern Look Like?",
+    "text": "Imagine arranging those seven expressions along both edges of a square. Pick any two. How different were the patterns of firing they produced across neurons? Fill in the square, pair by pair, and you've drawn a map of the distinctions this population makes. Seven expressions give us 21 distinct comparisons.",
+    "id": "signal04",
+    "source": "§4.5 · Schematic distances, no measured firing rates"
   },
   {
-    "id": "vxs1",
-    "chapter": "A small prediction gain",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!left",
-        "Hold the outcome and region fixed.",
-        0.0
-      ],
-      [
-        "replace",
-        "!generic",
-        "Try a different generic visual baseline.",
-        2.6485
-      ],
-      [
-        "survives",
-        "box3",
-        "The scene model still shows an advantage.",
-        8.75
-      ],
-      [
-        "change the emotion",
-        "!face",
-        "Change the affect model instead.",
-        12.6485
-      ],
-      [
-        "trained on faces",
-        "regimeNote",
-        "The scene-model result does not repeat here.",
-        15.866333
-      ]
-    ],
-    "narration": "Maybe the first comparison was too easy. Replace the object model with another general visual model. The small advantage for the scene model survives that change. Now keep the original comparison and change the emotion model instead. The second model, trained on faces, doesn't reproduce the advantage.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "6be459438ebcd9071f142cd34f1af69351e050dadf31d6714677dcbf2e10c717",
-    "frame": 2894,
-    "frames": 603,
-    "start": 96.46666666666667,
-    "duration": 20.1,
-    "reading_hold": 0.0,
-    "still": "stills/vxs1.jpg",
-    "transcript": "Maybe the first comparison was too easy. Replace the object model with another general visual model. The small advantage for the scene model survives that change. Now keep the original comparison and change the emotion model instead. The second model, trained on faces, doesn't reproduce the advantage."
+    "start": 102.9667,
+    "name": "How the Models Compete",
+    "text": "Now show those faces to a computer. Rank all 21 pairs from the most alike to the most different, first using the computer's features, then using the firing patterns. Do the rankings agree? Score each model that way. Subtract the score for object recognition. Anything above zero now favors the emotion model.",
+    "id": "signal05",
+    "source": "§4.5 · Spearman correlation of upper triangles"
   },
   {
-    "id": "signal5",
-    "chapter": "Do two models agree?",
-    "chapter_start": true,
-    "action": [
-      [
-        "0",
-        "!t2",
-        "Change the statistic.",
-        0.0
-      ],
-      [
-        "each person",
-        "art",
-        "Each person contributes a pair of gains.",
-        2.202958
-      ],
-      [
-        "larger contribution from one",
-        "box0",
-        "Ask whether the two gains rise together.",
-        8.514833
-      ],
-      [
-        "agreement question",
-        "rows",
-        "Correlation describes agreement across viewers.",
-        14.467833
-      ]
-    ],
-    "narration": "Now switch to the second check. For each person, ask how much each of the two emotion models contributes beyond the comparison. Do the people with a larger contribution from one model also tend to show a larger contribution from the other? That's an agreement question, and it uses a different statistic.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "72a632d4015c287e5634a95bfaa34b72c0046dfee4a0b1457c5e225ff2caf982",
-    "frame": 3497,
-    "frames": 559,
-    "start": 116.56666666666666,
-    "duration": 18.633333333333333,
-    "reading_hold": 0.0,
-    "still": "stills/signal5.jpg",
-    "transcript": "Now switch to the second check. For each person, ask how much each of the two emotion models contributes beyond the comparison. Do the people with a larger contribution from one model also tend to show a larger contribution from the other? That's an agreement question, and it uses a different statistic."
+    "start": 124.5,
+    "name": "Why the Session Matters",
+    "text": "Several neurons recorded together can share the same conditions. Counting each as a fresh experiment would exaggerate the evidence. So the paper makes its main comparisons across recording sessions, requiring at least three units in the region. On the left, that leaves fourteen sessions contributing to the test.",
+    "id": "signal06",
+    "source": "§4.5 · Sessions eligible for left-side inference"
   },
   {
-    "id": "signal6",
-    "chapter": "Do two models agree?",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!control",
-        "Start where agreement is detectable.",
-        0.0
-      ],
-      [
-        "dot",
-        "art",
-        "The dot is the correlation. The line shows uncertainty.",
-        2.153458
-      ],
-      [
-        "right of zero",
-        "box3",
-        "The entire fusiform interval is positive.",
-        9.863875
-      ],
-      [
-        "same precision",
-        "regimeNote",
-        "Precision may differ across regions.",
-        16.509916
-      ]
-    ],
-    "narration": "Start with the positive control. The dot gives the estimated correlation, and the line shows its uncertainty. In the visual region, that entire line falls to the right of zero. This tells us that the comparison can detect agreement somewhere in these data. It doesn't promise the same precision everywhere.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "86764618df6f814cfdf92896f3e1d5e5ced9a3e203897d0026698e00f9c45ead",
-    "frame": 4056,
-    "frames": 583,
-    "start": 135.2,
-    "duration": 19.433333333333334,
-    "reading_hold": 0.0,
-    "still": "stills/signal6.jpg",
-    "transcript": "Start with the positive control. The dot gives the estimated correlation, and the line shows its uncertainty. In the visual region, that entire line falls to the right of zero. This tells us that the comparison can detect agreement somewhere in these data. It doesn't promise the same precision everywhere."
+    "start": 144.8333,
+    "name": "What the Left Side Showed",
+    "text": "Here's the result for the left amygdala. The object network won both comparisons. It led the face model by about 0.09 of a correlation unit, and the scene model by 0.07. On the right, both differences were close to zero. The clearest evidence in the study comes from the left, where both emotion models lost.",
+    "id": "signal07",
+    "source": "§2.3 · Per-session differences in rank correlation"
   },
   {
-    "id": "signal7",
-    "chapter": "Do two models agree?",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!amyleft",
-        "Change only the region.",
-        0.0
-      ],
-      [
-        "negative side",
-        "box2",
-        "The estimate lies below zero.",
-        3.118791
-      ],
-      [
-        "across zero",
-        "row2",
-        "The interval contains negative and positive values.",
-        5.569291
-      ],
-      [
-        "reliably disagree",
-        "regimeNote",
-        "A negative point estimate alone cannot show reliable disagreement.",
-        12.277208
-      ]
-    ],
-    "narration": "Select the left amygdala. The dot has moved to the negative side, but the interval reaches across zero. If you covered up the line and reported only the dot, you might tell a story about models that reliably disagree. The uncertainty here gives us good reason to resist that story.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "ef911e928f0facf1a732fdfb09d1d0b6f25d725ec183e30aff0931552282c4fe",
-    "frame": 4639,
-    "frames": 568,
-    "start": 154.63333333333333,
-    "duration": 18.933333333333334,
-    "reading_hold": 0.0,
-    "still": "stills/signal7.jpg",
-    "transcript": "Select the left amygdala. The dot has moved to the negative side, but the interval reaches across zero. If you covered up the line and reported only the dot, you might tell a story about models that reliably disagree. The uncertainty here gives us good reason to resist that story."
+    "start": 166.4667,
+    "name": "How Large an Effect Could We Have Missed?",
+    "text": "Could we still be missing a large advantage? Pool the two sides and compare the best emotion model with the best object model. In a separate area, the medial frontal cortex, the estimated advantage was 0.1 of a correlation unit. That's an uncertain benchmark. In the amygdala, even the upper limit across sessions was below 0.01.",
+    "id": "signal08",
+    "source": "§2.3 · Medial-frontal benchmark is itself uncertain"
   },
   {
-    "id": "signal8",
-    "chapter": "Do two models agree?",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!amyright",
-        "Examine the other side.",
-        0.0
-      ],
-      [
-        "close to zero",
-        "box2",
-        "The central estimate is near zero.",
-        2.413375
-      ],
-      [
-        "wide range",
-        "row3",
-        "The interval extends from −0.63 to 0.59.",
-        5.061875
-      ],
-      [
-        "exact absence",
-        "art",
-        "The size of the underlying relationship is uncertain.",
-        15.853958
-      ]
-    ],
-    "narration": "Try the right side as well. The estimate is close to zero, and the interval includes a wide range of possibilities on both sides. Failure to establish reliable agreement leaves uncertainty about the underlying relationship. It doesn't mean we measured an exact absence of agreement in the population.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "8a3f4a3161ccd7b2e30aae080788ad17732dea1f3765a13000983e72f0e28bdb",
-    "frame": 5207,
-    "frames": 595,
-    "start": 173.56666666666666,
-    "duration": 19.833333333333332,
-    "reading_hold": 0.0,
-    "still": "stills/signal8.jpg",
-    "transcript": "Try the right side as well. The estimate is close to zero, and the interval includes a wide range of possibilities on both sides. Failure to establish reliable agreement leaves uncertainty about the underlying relationship. It doesn't mean we measured an exact absence of agreement in the population."
+    "start": 188.3667,
+    "name": "A Different Instrument Gives a Surprise",
+    "text": "Now come back to those 20 people watching (500) Days of Summer. Here the scanner tracked changes in blood oxygenation. The analysis fit a prediction model for each person and tested it on held-out parts of the movie. One detail in processing those movie frames actually changed the answer.",
+    "id": "signal09",
+    "source": "§2.1 · Movie fMRI · OpenNeuro ds002837"
   },
   {
-    "id": "vxs2",
-    "chapter": "Do two models agree?",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!dots",
-        "What happens if we show only the points?",
-        0.0
-      ],
-      [
-        "opposite stories",
-        "art",
-        "A negative and a positive estimate can look decisive.",
-        8.168333
-      ],
-      [
-        "bring the lines",
-        "!lines",
-        "Restore the uncertainty intervals.",
-        9.628708
-      ],
-      [
-        "same side",
-        "row1",
-        "Only the fusiform interval excludes zero.",
-        12.982666
-      ]
-    ],
-    "narration": "Try hiding the uncertainty intervals for a moment. A negative dot on the left and a positive one in the visual region look like two opposite stories. Bring the lines back. Only one of those estimates stays on the same side of zero across its entire interval.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "08fd1379cabdfc45259aba02173497ff579b20704cab369cbe0932779798d8f4",
-    "frame": 5802,
-    "frames": 515,
-    "start": 193.4,
-    "duration": 17.166666666666668,
-    "reading_hold": 0.0,
-    "still": "stills/vxs2.jpg",
-    "transcript": "Try hiding the uncertainty intervals for a moment. A negative dot on the left and a positive one in the visual region look like two opposite stories. Bring the lines back. Only one of those estimates stays on the same side of zero across its entire interval."
-  },
-  {
-    "id": "signal9",
-    "chapter": "What claim survives?",
-    "chapter_start": true,
-    "action": [
-      [
-        "0",
-        "!t3",
-        "Keep both checks in view.",
-        0.0
-      ],
-      [
-        "small improvement",
-        "box0",
-        "The predictive increment remains.",
-        2.153458
-      ],
-      [
-        "missing",
-        "box1",
-        "Agreement across the two models is uncertain.",
-        5.470291
-      ],
-      [
-        "different questions",
-        "art",
-        "The checks test different claims.",
-        15.556916
-      ]
-    ],
-    "narration": "Put the two checks side by side. The small improvement from the first model is still there. What's missing is the evidence that this improvement reflects a signal shared reliably across the different models of emotion. Those statements fit together because they answer different questions about the same experiment.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "cbbc06a53a6402e09ead9daee5e4b16293b8f4e3038f5d64c8dc4764be27dc29",
-    "frame": 6317,
-    "frames": 561,
-    "start": 210.56666666666666,
-    "duration": 18.7,
-    "reading_hold": 0.0,
-    "still": "stills/signal9.jpg",
-    "transcript": "Put the two checks side by side. The small improvement from the first model is still there. What's missing is the evidence that this improvement reflects a signal shared reliably across the different models of emotion. Those statements fit together because they answer different questions about the same experiment."
-  },
-  {
+    "start": 207.6333,
+    "name": "A Correction That Mattered",
+    "text": "The scene network expected pixel values running up to 255. An earlier pass scaled them down to one. With the expected input restored, the scene network had a small, statistically detectable edge over the object model on the left. It even kept an edge against a stronger general vision model.",
     "id": "signal10",
-    "chapter": "What claim survives?",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!modal",
-        "Other parts of the study ask different questions.",
-        0.0
-      ],
-      [
-        "sound",
-        "art",
-        "Different data require different comparisons.",
-        3.6015
-      ],
-      [
-        "everything",
-        "regimeNote",
-        "A movie analysis cannot establish what every neuron encodes.",
-        11.12625
-      ],
-      [
-        "particular models",
-        "src",
-        "Keep the scope of the claim visible.",
-        16.893583
-      ]
-    ],
-    "narration": "The paper also looks at faces, individual neurons, and sound. Each analysis has its own measurement and comparison, so we shouldn't turn this one correlation into a claim about everything the amygdala does. Our question here concerns the evidence from images and the particular models the researchers tested.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "85e986b7bf0def2d16444e6be9155d819db67a782fb7713f4d424a801186346a",
-    "frame": 6878,
-    "frames": 603,
-    "start": 229.26666666666668,
-    "duration": 20.1,
-    "reading_hold": 0.0,
-    "still": "stills/signal10.jpg",
-    "transcript": "The paper also looks at faces, individual neurons, and sound. Each analysis has its own measurement and comparison, so we shouldn't turn this one correlation into a claim about everything the amygdala does. Our question here concerns the evidence from images and the particular models the researchers tested."
+    "source": "§2.1 · Corrected EmoNet input range 0 to 255"
   },
   {
-    "id": "vxs3",
-    "chapter": "What claim survives?",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!next",
-        "A proposal for a follow-up experiment.",
-        0.0
-      ],
-      [
-        "learned from scenes",
-        "box2",
-        "The first model learned from scenes.",
-        4.467833
-      ],
-      [
-        "other learned",
-        "box3",
-        "The second model learned from faces.",
-        6.014833
-      ],
-      [
-        "second independent",
-        "art",
-        "Keep the training material comparable.",
-        7.846541
-      ],
-      [
-        "narrower",
-        "regimeNote",
-        "Could two independently trained scene models agree?",
-        16.42325
-      ]
-    ],
-    "narration": "There's a useful next experiment hiding in that mismatch. The first model learned from scenes. The other learned from faces. A second independent model trained on scenes could ask whether the result survives a change of model without also changing the kind of image it learned from. That's a narrower question we can actually test.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 1.65,
-    "digest": "315041f3a0f3e1331aa2fd681097d4ed4203e9d6de99b005200d98a87acff610",
-    "frame": 7481,
-    "frames": 621,
-    "start": 249.36666666666667,
-    "duration": 20.7,
-    "reading_hold": 0.0,
-    "still": "stills/vxs3.jpg",
-    "transcript": "There's a useful next experiment hiding in that mismatch. The first model learned from scenes. The other learned from faces. A second independent model trained on scenes could ask whether the result survives a change of model without also changing the kind of image it learned from. That's a narrower question we can actually test."
+    "start": 226.8,
+    "name": "Who Benefits from Each Model?",
+    "text": "Switch to the model trained on faces and that small advantage disappears. Now pair up the results, viewer by viewer. When the scene model helps predict one person's brain activity, does the face model help too? In a visual area called the fusiform cortex, the answer is a clear yes. The two gains track each other closely.",
+    "id": "signal11",
+    "source": "§2.1 · Same ResNet comparison, shared ViT baseline"
+  },
+  {
+    "start": 248.0,
+    "name": "What the Uncertainty Allows",
+    "text": "In the left amygdala the estimate points the other way. But the uncertainty stretches across zero, so these data don't establish that the two models disagree systematically either. The distinction matters. There's a detectable gain for one model and too little evidence to call that gain a shared code for emotion.",
+    "id": "signal12",
+    "source": "Fig. 3 · Agreement across viewers, left amygdala versus fusiform cortex"
+  },
+  {
+    "start": 268.2667,
+    "name": "Faces, Voices and Uncertainty",
+    "text": "Two more checks help locate the limits. In a separate scan of 19 people viewing changing expressions, none of the models reliably matched the amygdala's pattern. On the movie soundtrack, a speech emotion model added information in auditory association cortex. Only one audio model was tested, so that comparison can't establish agreement across models.",
+    "id": "signal13",
+    "source": "§§2.2 and 2.4 · Separate comparisons"
+  },
+  {
+    "start": 292.3333,
+    "name": "What the Neurons Did Track",
+    "text": "Go back to the faces. Across neurons, firing tended to be a little stronger at both emotional extremes than in the ambiguous middle. Some cells on the left also fired more when people were less confident in their decisions. Intensity and uncertainty offer clues about the response, without requiring a separate category for every emotion.",
+    "id": "signal14",
+    "source": "§2.5 · Schematic predictors, not fitted response curves"
+  },
+  {
+    "start": 315.9333,
+    "name": "How to Check the Interpretation",
+    "text": "The movie result survived a stronger test against a general vision model. Using a different way of recognizing emotion didn't reproduce that gain. You can see both comparisons in the project files. The lesson is about interpreting a prediction. Before naming a brain signal after the task a network learned, try changing the network.",
+    "id": "signal15",
+    "source": "The conclusion concerns these models and these data."
   }
 ]

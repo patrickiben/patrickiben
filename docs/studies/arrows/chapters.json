@@ -1,689 +1,114 @@
 [
   {
-    "id": "arrows0",
-    "chapter": "Who sends the shock and who feels it?",
-    "chapter_start": true,
-    "action": [
-      [
-        "0",
-        "@",
-        "Who gets one unit of support?",
-        0.0
-      ],
-      [
-        "middle unit",
-        "!t0",
-        "The numbers in the circles show current burden.",
-        4.096541
-      ],
-      [
-        "left",
-        "art",
-        "The quietest place can still influence its neighbors.",
-        7.178208
-      ],
-      [
-        "next wave",
-        "rows",
-        "Two decisions can point to different places.",
-        11.32425
-      ]
-    ],
-    "narration": "Imagine you can support just one of three units in a network. The middle unit has the biggest problem right now. The one on the left looks quiet, but its problems travel. If you want to limit the next wave of disruption, which one should you choose? Let's keep both possibilities in view.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "e3fc8efb6c9d89400efc0fb727a57589cc3b1623b17e804e94d77fae4f60374a",
-    "frame": 0,
-    "frames": 523,
     "start": 0.0,
-    "duration": 17.433333333333334,
-    "reading_hold": 0.0,
-    "still": "stills/arrows0.jpg",
-    "transcript": "Imagine you can support just one of three units in a network. The middle unit has the biggest problem right now. The one on the left looks quiet, but its problems travel. If you want to limit the next wave of disruption, which one should you choose? Let's keep both possibilities in view."
+    "name": "Two Crises with Almost the Same Score",
+    "text": "In the summer of 2023, smoke from Canadian wildfires crossed national borders. Flight delays can cross borders too. Measure how closely linked the places in each network were, and the two scores look remarkably similar. So why did the same strategy cut losses in the smoke simulation, yet do almost nothing for flight delays?",
+    "id": "arrows00",
+    "source": "Who Sends the Shock?"
   },
   {
-    "id": "arrows1",
-    "chapter": "Who sends the shock and who feels it?",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!burden",
-        "One unit has the highest load.",
-        0.0
-      ],
-      [
-        "immediately",
-        "box0",
-        "Current burden peaks in the middle.",
-        2.933166
-      ],
-      [
-        "immediate relief",
-        "art",
-        "A reaction rule starts with the harm we can see.",
-        9.752458
-      ],
-      [
-        "next step",
-        "rows",
-        "What happens downstream?",
-        16.967833
-      ]
-    ],
-    "narration": "Select current burden. The middle unit stands out immediately. A response based on current damage would give it the most attention, and that can make perfect sense for immediate relief. Our question asks for something different. How far could a change at each unit travel through the network in the next step?",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "1955d0159ca1c447c664c482dc22ec24335e1ffb1a6b191c453b7c749fe1a309",
-    "frame": 523,
-    "frames": 557,
-    "start": 17.433333333333334,
-    "duration": 18.566666666666666,
-    "reading_hold": 0.0,
-    "still": "stills/arrows1.jpg",
-    "transcript": "Select current burden. The middle unit stands out immediately. A response based on current damage would give it the most attention, and that can make perfect sense for immediate relief. Our question asks for something different. How far could a change at each unit travel through the network in the next step?"
+    "start": 22.0667,
+    "name": "Which Decision Are We Trying to Improve?",
+    "text": "Imagine you have enough support to reinforce one part of a network. You could put it where the damage is greatest today. Or you could look for the place sending trouble elsewhere. Those are different objectives. This paper asks about limiting the total cascade over time, which can pull resources away from the most visible loss.",
+    "id": "arrows01",
+    "source": "Introduction · Different objectives can select different places"
   },
   {
-    "id": "arrows2",
-    "chapter": "Who sends the shock and who feels it?",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!send",
-        "The arrows have weights and directions.",
-        0.0
-      ],
-      [
-        "eight",
-        "art",
-        "Follow the two arrows on the left.",
-        1.881208
-      ],
-      [
-        "net export",
-        "row1",
-        "Eight out, two back. The difference is six.",
-        5.495041
-      ],
-      [
-        "most affected",
-        "box1",
-        "Compare the largest transmitter with the largest burden.",
-        7.438125
-      ],
-      [
-        "intuition",
-        "src",
-        "The three places are a teaching example.",
-        14.517333
-      ]
-    ],
-    "narration": "Follow the arrows from the left. Eight units of influence go out, and two come back. That leaves a net export of six. The most affected unit and the largest net exporter are different here. We're using simple arrow weights to build intuition before looking at how the study estimated transmission.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "98b8a8a8c2655be6e697de67fb8d77c5e846a476cc47027ee5bace9c2cbf97db",
-    "frame": 1080,
-    "frames": 585,
-    "start": 36.0,
-    "duration": 19.5,
-    "reading_hold": 0.0,
-    "still": "stills/arrows2.jpg",
-    "transcript": "Follow the arrows from the left. Eight units of influence go out, and two come back. That leaves a net export of six. The most affected unit and the largest net exporter are different here. We're using simple arrow weights to build intuition before looking at how the study estimated transmission."
+    "start": 41.6,
+    "name": "Seven Networks as Tests",
+    "text": "To test the idea, the study draws on two financial crises, two disease outbreaks, wildfire smoke, flight delays, and conflict. Each gives us a history of how trouble spread. What we don't have is a second history where someone spent the same budget differently. That's the question the simulations take on.",
+    "id": "arrows02",
+    "source": "Methods · Historical data supply the fit. Interventions are simulated."
   },
   {
-    "id": "arrows3",
-    "chapter": "Reverse the arrows",
-    "chapter_start": true,
-    "action": [
-      [
-        "0",
-        "controls",
-        "Preserve total weight.",
-        0.0
-      ],
-      [
-        "1.05",
-        "~-1,2.4,24",
-        "Exchange the weights on each pair of arrows.",
-        1.05
-      ],
-      [
-        "exactly the same",
-        "box3",
-        "Total traffic still equals 16.",
-        5.235166
-      ],
-      [
-        "receiver",
-        "row1",
-        "The left node now receives more than it sends.",
-        8.762375
-      ],
-      [
-        "single number",
-        "art",
-        "The same total can hide opposite directions.",
-        9.87625
-      ]
-    ],
-    "narration": "Try reversing every arrow without changing its weight. The total amount of traffic is exactly the same, yet the left unit has become a net receiver. A single number describing how much the network is connected couldn't have warned us about that reversal. It lost the information about direction.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "a7fc6acaf1f962410beea5625f12af005d55b45fc378ee9d42a235c3cd49da6f",
-    "frame": 1665,
-    "frames": 561,
-    "start": 55.5,
-    "duration": 18.7,
-    "reading_hold": 0.0,
-    "still": "stills/arrows3.jpg",
-    "transcript": "Try reversing every arrow without changing its weight. The total amount of traffic is exactly the same, yet the left unit has become a net receiver. A single number describing how much the network is connected couldn't have warned us about that reversal. It lost the information about direction."
+    "start": 61.3333,
+    "name": "Building a Network from a Time Series",
+    "text": "Take eight stock markets around the financial crisis. For each week, keep the size of each market's loss. If it gained, record a zero. Now ask how well last week's losses across all eight markets predict this week's loss in any one of them. The model allows a loss in one market to amplify trouble in another, but rules out a protective effect between markets.",
+    "id": "arrows03",
+    "source": "Equity example · Weekly log losses, 181 changes from 182 complete weeks"
   },
   {
-    "id": "arrows4",
-    "chapter": "Reverse the arrows",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!send",
-        "Return to the original flow.",
-        0.0
-      ],
-      [
-        "2.55",
-        "~0.5,2.3,22",
-        "Move both weights halfway toward five.",
-        2.55
-      ],
-      [
-        "two opposing",
-        "art",
-        "The first pair still adds up to ten.",
-        8.279708
-      ],
-      [
-        "still exports",
-        "row1",
-        "The left node now sends 6.5 and receives 3.5.",
-        12.784666
-      ],
-      [
-        "cut in half",
-        "box1",
-        "Net export has dropped from six to three.",
-        16.472791
-      ]
-    ],
-    "narration": "Return to the original direction and move halfway toward symmetry. On each link, transfer half the distance toward the average of the two opposing weights. The total stays fixed again. Our left unit still exports more than it receives, but its net advantage has been cut in half.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "b97a669ff33b2b2d54fc3cc4b086a819ebadda6c5d13de84c6a4df04251c31d7",
-    "frame": 2226,
-    "frames": 554,
-    "start": 74.2,
-    "duration": 18.466666666666665,
-    "reading_hold": 0.0,
-    "still": "stills/arrows4.jpg",
-    "transcript": "Return to the original direction and move halfway toward symmetry. On each link, transfer half the distance toward the average of the two opposing weights. The total stays fixed again. Our left unit still exports more than it receives, but its net advantage has been cut in half."
+    "start": 85.4,
+    "name": "Where Do Surprises Come From?",
+    "text": "Even a good forecast leaves surprises. The next step asks how much of the uncertainty in one market's forecast can be attributed to shocks in each of the others. Read across a row to see what a market receives. Read down its column to see how much that market contributes to everyone else's uncertainty.",
+    "id": "arrows04",
+    "source": "Equity model · 10-step shares of forecast error variance, rounded to 0.1%"
   },
   {
-    "id": "arrows5",
-    "chapter": "Reverse the arrows",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "~0,1.24,16",
-        "Balance both directions.",
-        0.0
-      ],
-      [
-        "sends",
-        "art",
-        "Opposing arrows now have equal weights.",
-        2.685625
-      ],
-      [
-        "still connected",
-        "box3",
-        "Total weight is still 16.",
-        6.22525
-      ],
-      [
-        "unique net",
-        "rows",
-        "Every net export is zero.",
-        9.938125
-      ],
-      [
-        "advantage",
-        "regimeNote",
-        "A policy needs its own test.",
-        17.103958
-      ]
-    ],
-    "narration": "Go all the way. Every pair now sends the same amount in both directions. The network is still connected, and a disturbance can still move. But there's no unique net exporter left in this example. If a strategy relied on that distinction, we'd expect its special advantage to fade.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "c756e34b278c64c85c8d8d40a6586e8025c8e8c2ecb2c35e53b61fcf6d453b98",
-    "frame": 2780,
-    "frames": 581,
-    "start": 92.66666666666667,
-    "duration": 19.366666666666667,
-    "reading_hold": 0.0,
-    "still": "stills/arrows5.jpg",
-    "transcript": "Go all the way. Every pair now sends the same amount in both directions. The network is still connected, and a disturbance can still move. But there's no unique net exporter left in this example. If a strategy relied on that distinction, we'd expect its special advantage to fade."
+    "start": 104.9667,
+    "name": "What the Total Throws Away",
+    "text": "Imagine folding this table across its diagonal. Matching entries tell us how much goes each way between the same two markets. If we only add up the entries away from the diagonal, both directions count. Subtract what a market receives from what it sends and we can finally distinguish a source from a receiver.",
+    "id": "arrows05",
+    "source": "Equity model · Cross-market contribution sent minus received, in percentage points"
   },
   {
-    "id": "arrows6",
-    "chapter": "How to test two policies",
-    "chapter_start": true,
-    "action": [
-      [
-        "0",
-        "!t1",
-        "In the study, the arrows must be estimated.",
-        0.0
-      ],
-      [
-        "fit a model",
-        "art",
-        "Fit the series before ranking the locations.",
-        4.071791
-      ],
-      [
-        "forecast uncertainty",
-        "headline",
-        "How much comes from shocks elsewhere?",
-        11.089125
-      ],
-      [
-        "three node",
-        "src",
-        "The toy weights illustrate the idea.",
-        17.784666
-      ]
-    ],
-    "narration": "In the paper, arrows aren't supplied with the data. The researchers fit a model of how changes at one unit predict later changes across the system. Then they ask how much of each unit's forecast uncertainty comes from shocks elsewhere. That extra step matters when you compare the paper with our three node example.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "948fc1aa6f6594fb5f41041fad05c587bf57323541fe8addc4dc8f90ae7100b0",
-    "frame": 3361,
-    "frames": 600,
-    "start": 112.03333333333333,
-    "duration": 20.0,
-    "reading_hold": 0.0,
-    "still": "stills/arrows6.jpg",
-    "transcript": "In the paper, arrows aren't supplied with the data. The researchers fit a model of how changes at one unit predict later changes across the system. Then they ask how much of each unit's forecast uncertainty comes from shocks elsewhere. That extra step matters when you compare the paper with our three node example."
+    "start": 125.3,
+    "name": "What a Reversal Preserves",
+    "text": "Here's the consequence in a small illustration. The place on the left sends eight units and gets two back. Reverse every link. Same total weight, same current damage, and the former sender now receives more than it sends. The paper estimates direction from forecast errors. The simple drawing explains why we need that extra information.",
+    "id": "arrows06",
+    "source": "Illustration · Not an estimate from the historical data"
   },
   {
-    "id": "arrows7",
-    "chapter": "How to test two policies",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!policies",
-        "Equal budgets for two decisions.",
-        0.0
-      ],
-      [
-        "damage",
-        "box1",
-        "React to the largest burden.",
-        4.962875
-      ],
-      [
-        "transmitter",
-        "box2",
-        "Anticipate the estimated source.",
-        7.933166
-      ],
-      [
-        "similar",
-        "rows",
-        "Sometimes both rules pick the same place.",
-        12.042083
-      ]
-    ],
-    "narration": "Now compare two policies using the fitted system. One directs support according to damage. The other targets the estimated transmitter. You can have a highly connected system where those choices are similar because the same unit stands out for both reasons. In that case, learning the direction may buy you very little.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "cd66f8552f6c3c7264fd4b87020c244ff908edda74b75eea73d715571c854abf",
-    "frame": 3961,
-    "frames": 619,
-    "start": 132.03333333333333,
-    "duration": 20.633333333333333,
-    "reading_hold": 0.0,
-    "still": "stills/arrows7.jpg",
-    "transcript": "Now compare two policies using the fitted system. One directs support according to damage. The other targets the estimated transmitter. You can have a highly connected system where those choices are similar because the same unit stands out for both reasons. In that case, learning the direction may buy you very little."
+    "start": 147.5333,
+    "name": "The Comparison Needs a Common Baseline",
+    "text": "Now take the fitted system into a simulation. Scale its tendency to grow so a shock can build into a cascade. Give the two policies the same budget at each step and compare both with doing nothing. A reduction of 10% means the modeled cascade was a tenth smaller than the one without intervention.",
+    "id": "arrows07",
+    "source": "Budget of 2 per step · Shares before capping support at the current loss in each market"
   },
   {
-    "id": "arrows8",
-    "chapter": "How to test two policies",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!again",
-        "Average the fitted matrix with its transpose.",
-        0.0
-      ],
-      [
-        "run the comparisons",
-        "art",
-        "Recompute outcomes in the changed system.",
-        5.259916
-      ],
-      [
-        "diagram",
-        "regimeNote",
-        "A change in the picture alone proves nothing about performance.",
-        10.259916
-      ],
-      [
-        "paths",
-        "box3",
-        "Keep the budget fixed throughout.",
-        18.403458
-      ]
-    ],
-    "narration": "Here's the stronger test. Take the fitted dynamics toward their symmetric version and run the comparisons again. It's important to recalculate performance. Just making the diagram look balanced wouldn't tell us whether the original improvement depended on direction. Even with total weight held fixed, the paths through the network can change.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "840227d8d04e56c067959e1db6aa296a4389b2aa9bee4804ea3aee3d3c465280",
-    "frame": 4580,
-    "frames": 645,
-    "start": 152.66666666666666,
-    "duration": 21.5,
-    "reading_hold": 0.0,
-    "still": "stills/arrows8.jpg",
-    "transcript": "Here's the stronger test. Take the fitted dynamics toward their symmetric version and run the comparisons again. It's important to recalculate performance. Just making the diagram look balanced wouldn't tell us whether the original improvement depended on direction. Even with total weight held fixed, the paths through the network can change."
+    "start": 167.5333,
+    "name": "The Equity Result",
+    "text": "Which markets sent more risk than they received? In the equity model, there were four. The United States, Germany, the United Kingdom, and Brazil. Sharing support among those four reduced the simulated loss by about 42%. Prioritizing the hardest hit markets increased the loss by 7%. That's a gap of 49 percentage points on the same budget.",
+    "id": "arrows08",
+    "source": "2008 equity model · A negative reduction means a larger cascade"
   },
   {
-    "id": "vxa0",
-    "chapter": "Wildfire smoke and flight delays",
-    "chapter_start": true,
-    "action": [
-      [
-        "0",
-        "!t2",
-        "Two fitted systems with similar totals.",
-        0.0
-      ],
-      [
-        "smoke",
-        "box0",
-        "Smoke  ·  About 82% connectedness.",
-        3.539583
-      ],
-      [
-        "flight delays",
-        "box1",
-        "Flight delays  ·  About 77%.",
-        4.195541
-      ],
-      [
-        "percentages",
-        "art",
-        "How useful is the total by itself?",
-        11.509916
-      ],
-      [
-        "same result",
-        "rows",
-        "Check the directional structure.",
-        17.302
-      ]
-    ],
-    "narration": "The paper gives us a useful pair of cases. Look at wildfire smoke and flight delays. In both, a large share of forecast uncertainty comes from elsewhere in the network. The two percentages are close. If that single number could tell us when to act upstream, we'd expect much the same result in both cases.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "7b4aca7db7e4a993a9a88799fca824ea8dc8ef9c0bb426c89bc4da5db03f8963",
-    "frame": 5225,
-    "frames": 603,
-    "start": 174.16666666666666,
-    "duration": 20.1,
-    "reading_hold": 0.0,
-    "still": "stills/vxa0.jpg",
-    "transcript": "The paper gives us a useful pair of cases. Look at wildfire smoke and flight delays. In both, a large share of forecast uncertainty comes from elsewhere in the network. The two percentages are close. If that single number could tell us when to act upstream, we'd expect much the same result in both cases."
+    "start": 192.2333,
+    "name": "What If We Remove the Direction?",
+    "text": "What would it take to erase that advantage? Take the two links between each pair of markets. Bring their strengths closer together, a little at a time, while holding the network's overall growth rate fixed. By the time every pair sends equally in both directions, the result has flipped. The rule that started 49 points ahead now trails by 23.",
+    "id": "arrows09",
+    "source": "Fig. 1 · Rescale after each change to the fitted dynamics"
   },
   {
-    "id": "vxa1",
-    "chapter": "Wildfire smoke and flight delays",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!smoke",
-        "Compare the simulated reductions.",
-        0.0
-      ],
-      [
-        "ten percent",
-        "art",
-        "Targeting the transmitter  ·  About 10%.",
-        6.930708
-      ],
-      [
-        "damage",
-        "box3",
-        "Reaction  ·  About 4%.",
-        8.589125
-      ],
-      [
-        "uncertainty",
-        "regimeNote",
-        "The interval for the advantage includes zero.",
-        10.990083
-      ],
-      [
-        "flight model",
-        "!flights",
-        "The two policies stay near baseline.",
-        14.802
-      ]
-    ],
-    "narration": "Start with the smoke model. Directing support toward the estimated transmitter reduced the simulated cascade by about ten percent. Responding to damage reduced it by about four. The uncertainty interval for the advantage includes zero. And in the flight model, both policies stayed close to the baseline.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "4a6ab363da5c4191f023e3ab13e48cf8d532155eecaff8f90928486360409c2f",
-    "frame": 5828,
-    "frames": 584,
-    "start": 194.26666666666668,
-    "duration": 19.466666666666665,
-    "reading_hold": 0.0,
-    "still": "stills/vxa1.jpg",
-    "transcript": "Start with the smoke model. Directing support toward the estimated transmitter reduced the simulated cascade by about ten percent. Responding to damage reduced it by about four. The uncertainty interval for the advantage includes zero. And in the flight model, both policies stayed close to the baseline."
-  },
-  {
-    "id": "arrows9",
-    "chapter": "Keep the failed predictions",
-    "chapter_start": true,
-    "action": [
-      [
-        "0",
-        "!t3",
-        "What did the study predict in advance?",
-        0.0
-      ],
-      [
-        "scorecard",
-        "art",
-        "Five outside tests.",
-        5.891083
-      ],
-      [
-        "two predictions",
-        "box0",
-        "Two confirmed.",
-        8.539583
-      ],
-      [
-        "two failed",
-        "box2",
-        "Two failed. One needed refinement.",
-        11.658416
-      ]
-    ],
-    "narration": "Before looking at the outcomes, the study committed to predictions about new settings. Look at the full scorecard for the five outside tests. Two predictions held up, one needed refinement, and two failed. Keeping the misses visible tells us how hard it is to guess the structure of an unfamiliar network in advance.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "5dafefcc0ff0c032bb53a8a5d899ec36f49fab16443cbd37b383d196c1ba7ee4",
-    "frame": 6412,
-    "frames": 617,
-    "start": 213.73333333333332,
-    "duration": 20.566666666666666,
-    "reading_hold": 0.0,
-    "still": "stills/arrows9.jpg",
-    "transcript": "Before looking at the outcomes, the study committed to predictions about new settings. Look at the full scorecard for the five outside tests. Two predictions held up, one needed refinement, and two failed. Keeping the misses visible tells us how hard it is to guess the structure of an unfamiliar network in advance."
-  },
-  {
-    "id": "vxa2",
-    "chapter": "Keep the failed predictions",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!miss",
-        "Flight delays offer a useful miss.",
-        0.0
-      ],
-      [
-        "symmetric",
-        "art",
-        "The expected source did not stand out.",
-        8.341583
-      ],
-      [
-        "failed prediction",
-        "box2",
-        "A retrospective explanation cannot rescue a failed forecast.",
-        9.628708
-      ],
-      [
-        "influenza",
-        "regimeNote",
-        "Influenza changes the comparison.",
-        13.935625
-      ]
-    ],
-    "narration": "Flight delays are worth another look. The prediction called for a source that would stand apart. Instead, the fitted network came out nearly symmetric. That's a failed prediction, even if we can explain it after seeing the data. For influenza, the transmitter and the loudest unit coincided. That changes the comparison itself.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "ec1b251b822ec031739d45cf258adb24e1c8ed62a1a21497d20f039803158019",
-    "frame": 7029,
-    "frames": 639,
-    "start": 234.3,
-    "duration": 21.3,
-    "reading_hold": 0.0,
-    "still": "stills/vxa2.jpg",
-    "transcript": "Flight delays are worth another look. The prediction called for a source that would stand apart. Instead, the fitted network came out nearly symmetric. That's a failed prediction, even if we can explain it after seeing the data. For influenza, the transmitter and the loudest unit coincided. That changes the comparison itself."
-  },
-  {
+    "start": 216.1667,
+    "name": "Smoke and Flights Revisited",
+    "text": "Now compare smoke with flight delays. In the smoke network, other places accounted for roughly 82% of forecast uncertainty. For flights it was 77. The difference was direction. In the smoke simulation, supporting net senders cut losses by about 10%, compared with 4% for the reactive rule. Flight delays flowed both ways almost equally. Neither rule helped much.",
     "id": "arrows10",
-    "chapter": "Keep the failed predictions",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!origins",
-        "Five out of seven answers a different question.",
-        0.0
-      ],
-      [
-        "historical origin",
-        "box3",
-        "Recover a source in a historical network.",
-        7.017333
-      ],
-      [
-        "fraction",
-        "rows",
-        "The prediction scorecard has five cases.",
-        12.264833
-      ],
-      [
-        "practice",
-        "regimeNote",
-        "Neither count is a field test of an intervention.",
-        17.735166
-      ]
-    ],
-    "narration": "You may also see five out of seven in the paper. That's a different question. It asks how often the analysis recovered a historical origin across the seven networks. It would be a mistake to describe that fraction as the success rate of the advance predictions, or as evidence that an intervention worked in practice.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 0.69,
-    "digest": "f12bd121d963a0735662087f657e1c30f163c9b76b78c915079fa0af00923ac5",
-    "frame": 7668,
-    "frames": 585,
-    "start": 255.6,
-    "duration": 19.5,
-    "reading_hold": 0.0,
-    "still": "stills/arrows10.jpg",
-    "transcript": "You may also see five out of seven in the paper. That's a different question. It asks how often the analysis recovered a historical origin across the seven networks. It would be a mistake to describe that fraction as the success rate of the advance predictions, or as evidence that an intervention worked in practice."
+    "source": "Figs. 1 and 2 · Smoke is illustrative"
   },
   {
-    "id": "vxa3",
-    "chapter": "Keep the failed predictions",
-    "chapter_start": false,
-    "action": [
-      [
-        "0",
-        "!t0",
-        "Return to the same three places.",
-        0.0
-      ],
-      [
-        "today's burden",
-        "!burden",
-        "Immediate relief points to the middle.",
-        6.831666
-      ],
-      [
-        "without changing",
-        "!send",
-        "The largest net exporter is on the left.",
-        9.294541
-      ],
-      [
-        "hold the budget",
-        "!t1",
-        "Name the outcome. Hold the budget fixed.",
-        15.321791
-      ],
-      [
-        "policy could",
-        "!policies",
-        "Look for a case where your policy could lose.",
-        18.254958
-      ]
-    ],
-    "narration": "Go back to the three units. Imagine that our goal changes from limiting tomorrow's disruption to relieving today's burden. We can change our decision without changing a single arrow. Before acting on a network diagram, name the outcome, hold the budget fixed, and find a case where the proposed policy could lose.",
-    "edge_rate": "+1%",
-    "edge_voice": "en-US-AndrewMultilingualNeural",
-    "pause_after": 1.65,
-    "digest": "3c228ab65c8be9f2e0f40f5b09810857522b42b4fb041abf78aee154f7c07fc2",
-    "frame": 8253,
-    "frames": 646,
-    "start": 275.1,
-    "duration": 21.533333333333335,
-    "reading_hold": 0.0,
-    "still": "stills/vxa3.jpg",
-    "transcript": "Go back to the three units. Imagine that our goal changes from limiting tomorrow's disruption to relieving today's burden. We can change our decision without changing a single arrow. Before acting on a network diagram, name the outcome, hold the budget fixed, and find a case where the proposed policy could lose."
+    "start": 242.7,
+    "name": "What Would Survive Another Sample?",
+    "text": "How much does the choice of dates matter? To find out, the study draws new samples in blocks, so neighboring observations stay together. Only the equity and held-out COVID results kept a clear advantage in the reported intervals. For smoke, the interval allows either rule to win. A striking example can still leave the policy choice uncertain.",
+    "id": "arrows11",
+    "source": "Uncertainty analysis · Advantage over reactive targeting"
+  },
+  {
+    "start": 264.6333,
+    "name": "Five Calls, Including Two Misses",
+    "text": "The project records predictions for five new settings. The Asian currency crisis and wildfire smoke fit the predictions. Flight delays and conflict did not. Influenza taught a different lesson. When the main transmitter is also the worst hit, both rules can point to the same place. The analysis needed that extra condition.",
+    "id": "arrows12",
+    "source": "Fig. 4 · No independent prior timestamp for these five forecasts"
+  },
+  {
+    "start": 286.7667,
+    "name": "The Difference Between Finding and Helping",
+    "text": "You'll also see five successes in seven networks. That's a retrospective check of whether the estimated transmitter matched a proposed historical origin. It's separate from the five written predictions, which lack independent timestamps from before analysis. Neither count can tell us what would have happened if someone had actually intervened.",
+    "id": "arrows13",
+    "source": "Results · Six tests including the separate held-out COVID case"
+  },
+  {
+    "start": 307.1,
+    "name": "What If the Source Moves?",
+    "text": "What happens if the source moves? In the COVID data, eight different states led at least once. In 18 of the 25 time windows, the leader differed from the one picked over the full period. In a separate simulation with a changing network, updating the target roughly tripled the reduction in losses.",
+    "id": "arrows14",
+    "source": "Fig. 6 · Separate time-varying model"
+  },
+  {
+    "start": 326.4,
+    "name": "Reconstruct a Decision",
+    "text": "The repository includes the weekly equity data and a script that takes them through the headline comparison. Try tracing the United States from its row and column to the two policy results. Before using the same argument elsewhere, check whether a distinct sender exists, whether the estimate holds up over time, and what your intervention is meant to achieve.",
+    "id": "arrows15",
+    "source": "Compare policies only under the same intervention and budget."
   }
 ]

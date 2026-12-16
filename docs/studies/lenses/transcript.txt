@@ -1,0 +1,51 @@
+What Holds a Gene Set Together? Four Views of 410 Genes
+Which Data Modality Recognizes a Gene Set? A Domain-Agnostic Consilience Engine
+Patrick Iben
+
+00:00  A Problem with the Obvious Winner
+Imagine trying to tell why a set of genes belongs together. Where would you look first? In this study, a database of protein associations gave the clearest signal for 38 out of 49 groups. But keep only that winning score, and you lose a clue to what makes one group different from another.
+
+00:18  Three Reasons to Belong Together
+Take three lists from the study. The first helps identify a kind of immune cell in the brain, called microglia. The second lists genes for a family of receptors. The third brings together the machinery that releases chemical signals between nerve cells. Cell identity, family resemblance, and a shared job. Could you tell which was which from the data alone?
+
+00:41  What the Project Built
+That's the idea behind the Consilience Engine. Give this Python tool a collection of genes and the groups you want to study. It builds four maps of the same collection, changing what counts as a link each time. Instead of blending the maps together, it keeps a separate score for each one. Now we can ask where the evidence came from.
+
+01:01  Where a Gene Is Active
+Start with expression. For each gene, picture a row of measurements across different cell types. If two rows rise and fall in similar places, that pair gets a strong link. The paper uses profiles from the Human Protein Atlas and compares their directions after compressing the range of values.
+
+01:20  What Proteins Have in Common
+Now change what a link means. Two genes can produce proteins that share annotated parts called domains. Count the parts in common and divide by the number of distinct parts across both proteins. That's what structure means in this study. It doesn't require a picture of the protein folded in three dimensions.
+
+01:39  Two More Kinds of Evidence
+The third map uses the STRING database to measure how strongly two proteins are associated. A strong link can come from several kinds of evidence, even without direct physical contact. The fourth map looks at the biological processes assigned to each gene and asks how many of those descriptions overlap.
+
+01:59  How a Tighter Group Loses
+Before trusting the strongest links, try this small example. In one map the group averages 0.8 inside and 0.2 against outsiders. In the other, the inside average rises to 0.9. But almost everyone outside looks just as similar. Subtract the outside average, and the first map wins by a wide margin.
+
+02:21  What Would a Random List Score?
+How unusual is a gap that big? Draw 2,000 random lists with the same number of genes, and measure the gap for each list. Now you can see how far the original group stands above the average, in standard deviations. As a check, the 5% test flagged 18 out of 400 random lists. That's close to what chance predicts.
+
+02:42  Return to the Three Lists
+Here's what came out of the study of 410 genes. Look at the top row, the markers for microglia. Expression gives a strong signal. Shift down to the glutamate receptors, and it's shared protein domains that stand out. In the bottom row, the genes that help release chemical signals score close to zero on both measures.
+
+03:04  What Does the Winning Score Miss?
+Did the method miss that last group? Look at protein associations, and the signal is strong. That column wins for most of the 49 groups. It can tell you that a group stands out. But to distinguish a cell type from a family of related proteins, expression and protein structure tell you something the winner can't.
+
+03:24  An Exception Worth Keeping
+Even that pattern has exceptions. For spinal motor neurons, expression barely separated the group at all. For neurons in the cerebellum, the signal was stronger than you'd expect by chance, yet it fell just short of the study's cutoff of four standard deviations. Those are two different questions. Is the pattern unusual? And how big is it?
+
+03:46  Can the Profiles Recover the Classes?
+Try a harder test. Give a clustering algorithm the four scores for each group. Hide which groups are cell types, molecular families, or functional modules. Can it sort the groups back into those classes? The gene lists themselves are still supplied. What we're testing is whether the score profiles carry information about the labels.
+
+04:06  How Much Came Back?
+On a scale where chance agreement centers on zero and perfect agreement is one, the nervous system result was a quarter. The immune map scored just over half. Both beat shuffled labels. Neither reconstructs the classes perfectly, and the weaker result is a reason to look at the individual groups before relying on a rule.
+
+04:27  A Different Atlas, a Different Panel
+When the study moved from brain tissue to blood, the code stayed the same. The immune panel had 18 groups. Only 12 were cell types or molecular families, the two categories a simple rule was designed to tell apart. The rule got 11 of those 12 right. That result describes groups of genes. It tells us nothing about diagnosing an individual patient.
+
+04:50  When the Categories Blur
+A third example applied the same tool to the heart. Here, what a muscle cell does and what identifies it can be hard to pull apart. Database coverage matters too. In this implementation a missing pair contributes zero, so sparse annotations can look like weak evidence. Check what's measured before interpreting a low score.
+
+05:11  How to Check a Group Yourself
+Try this with a group you know well. The project includes the original scores for the nervous system and examples you can run for blood and heart tissue. Follow a row across all four columns. Where is the signal strongest? Then ask what you'd have missed if that column were the only one you kept.

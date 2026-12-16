@@ -1,0 +1,51 @@
+Better Estimates, More False Alarms? A Study of Spatial Trials
+Comparing Design and Analysis Strategies for Contamination Control in Spatial Cluster Randomized Trials: A Simulation Study Using Archived Ugandan Survey Coordinates
+Patrick Iben
+
+00:00  The Design That Looked Better
+Imagine testing a treatment that does absolutely nothing. You plan for about five false alarms in a hundred trials. Instead you get thirteen. Here's the strange part. In this simulation, one of the best ways to improve the estimate also made it much easier to fool yourself about its precision.
+
+00:18  What Came from Uganda?
+The starting point was a collection of malaria surveys at 57 locations in Uganda. The geography was observed. The treatment assignments and outcomes were simulated. That distinction is what makes the experiment possible. We can return to exactly the same map, change the trial design, and check the answer against a known effect.
+
+00:40  What Effect Are We After?
+Take one site and hold its starting risk fixed. What would change if we gave it the intervention instead of the comparison condition, with no exposure from the other arm? The study averages that contrast across sites on a log-odds scale. Every design is trying to estimate the same thing.
+
+00:58  Two Ways Neighbors Get Tied Together
+Two nearby communities can influence a trial in different ways. A program in one can reach people in the other, blurring the contrast you wanted to measure. Or both places can share a risk factor, even before the trial begins. Then their outcomes tend to move together. The simulation turns those two effects up and down separately.
+
+01:20  Why the Map Matters
+The main exposure model gives much more weight to nearby sites. Double the distance and the distance contribution falls to a quarter. On this map just five pairs account for nearly all the weight between sites. A design that cuts those links can look excellent on a total flow measure while barely changing exposure for the typical site.
+
+01:41  Randomize Sites or Whole Groups?
+One option is to randomize individual sites, allowing assignments that balance important starting characteristics. Another is to build geographic groups and assign each whole group together. Keeping neighbors in the same arm can reduce contamination. The cost is fewer independently assigned units. You can't recover those independent assignments by measuring more people at each site.
+
+02:05  Compare the Entire Strategy
+Each design comes with its own analysis. For example, when whole groups are assigned together, the study compares outcomes at the group level. How far does the estimate miss the true effect? Square the error so opposite mistakes can't cancel, average over many trials and take the square root. A lower score means smaller errors overall.
+
+02:27  Where the Ordering Changes
+Without contamination, the original site strategies won on that measure. At the moderate setting the order reversed. All nine cluster pools had lower bias and lower error than the original site strategies. The strength setting is a knob in the simulation. It doesn't mean that 35% of people received the wrong treatment.
+
+02:48  When Does Grouping Win?
+Where does the advantage switch sides? Picture turning up spillover until the two strategies make equally large errors. Across the original comparisons, that crossing falls between about a tenth and a quarter on the simulation scale. Those locations are estimates between tested settings. They depend on how strongly the underlying risks of neighboring sites move together.
+
+03:11  The Strongest Challenge to Grouping
+Could we keep the individual sites and choose better assignments? An exploratory search swapped sites within groups to reduce exposure while keeping the trial balanced. Look at what happened to the crossings. On the original set of candidates, they now ranged from about a third to just over a half. It now took much more spillover for grouping to win.
+
+03:33  How Often Did the Search Win?
+Set spillover back to the moderate level. With risk shared on a scale of 10 kilometers, the new site design edged out all nine ways of grouping sites in six of eight searches. At 50 kilometers, it did so in all eight. Same geography each time. Before declaring a winner, look at what happened to the closest neighbors.
+
+03:53  The Hidden Groups
+Take the 16 pairs within 5 kilometers. On average, the two members received the same arm about 95% of the time. So a design described as assigning individual sites has quietly created groups. When those sites also share underlying risk, an ordinary calculation can treat the trial as if it contained more independent information than it does.
+
+04:18  Turn the Effect Off
+This is the test that exposes the problem. Run 100,000 trials in the simulation. This time, the treatment changes nobody's outcome. When each site's risk is independent, about 5% of trials raise a false alarm. Let nearby sites share risk over 10 kilometers, and that rate nearly doubles. At 50 kilometers, more than 13,000 trials report an effect that isn't there.
+
+04:44  How to Recover the Five Percent Test
+Keep the same design. This time, compare the result with what you would see under the other assignments that the design actually allows. The false alarm rate comes back to about 5%. That solves one problem. Can we also put a reliable range around the size of an effect when the treatment does work?
+
+05:03  Can the Interval Be Trusted?
+Turn the treatment effect back on. A 95% interval should capture the true effect about nineteen times out of twenty. With shared risk, the usual intervals caught it only about three times out of four. The exact test from the previous example can't repair those intervals. And changing how exposure fades with distance can even reverse which design estimates the effect better.
+
+05:28  What to Check Before Randomizing
+This study makes a case for testing the design and analysis together. Before drawing an assignment, compare plausible ways exposure travels, simulate a world where nothing changes, and then check coverage when something does. The project's calibration files let you trace that 13% back to the assignments. That's where the apparent bargain in precision starts to unravel.

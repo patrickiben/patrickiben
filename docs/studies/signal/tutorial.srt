@@ -1,361 +1,462 @@
 1
-00:00:00,099 --> 00:00:02,651
-Imagine watching the same shot twice.
+00:00:00,419 --> 00:00:04,302
+20 people watched the same
+romantic comedy in a brain scanner.
 
 2
-00:00:02,760 --> 00:00:06,562
-A face turns toward the camera,
-and the expression changes.
+00:00:04,441 --> 00:00:08,080
+A neural network trained to recognize
+emotion could predict part
 
 3
-00:00:06,646 --> 00:00:10,498
-A model that predicts your brain
-response could be using the face,
+00:00:08,105 --> 00:00:10,639
+of the response in the left amygdala.
 
 4
-00:00:10,606 --> 00:00:12,887
-its motion, or its expression.
+00:00:10,815 --> 00:00:15,181
+That sounds like a win for the idea
+that this region represents emotion.
 
 5
-00:00:12,983 --> 00:00:15,894
-How could we tell which
-explanation is doing the work?
+00:00:15,370 --> 00:00:18,958
+So why did a separate experiment
+with individual neurons favor
 
 6
-00:00:16,002 --> 00:00:17,924
-Start by keeping the movie fixed.
+00:00:18,983 --> 00:00:22,169
+a network trained to recognize objects?
 
 7
-00:00:18,787 --> 00:00:22,676
-Bring in a second model
-trained to recognize objects.
+00:00:22,903 --> 00:00:25,796
+Think about the last time you
+recognized a friend's smile.
 
 8
-00:00:22,797 --> 00:00:25,993
-Both models have seen a
-lot of visual structure.
+00:00:25,984 --> 00:00:27,182
+You saw an expression.
 
 9
-00:00:26,101 --> 00:00:30,386
-If they make equally good predictions,
-the success of the first model
+00:00:27,346 --> 00:00:29,447
+You also recognized a person,
 
 10
-00:00:30,396 --> 00:00:35,275
-alone gives us little reason to single
-out emotion as the explanation.
+00:00:29,673 --> 00:00:32,331
+in a particular light,
+from a particular angle.
 
 11
-00:00:35,383 --> 00:00:37,589
-We need to measure what that model adds.
+00:00:32,494 --> 00:00:37,492
+A computer trained to label that face
+as happy can use any of those clues.
 
 12
-00:00:38,478 --> 00:00:40,449
-The study asks for two things.
+00:00:37,668 --> 00:00:41,002
+So which clue connects its prediction
+to what the brain is doing?
 
 13
-00:00:40,582 --> 00:00:46,080
-First, can a model trained on emotion
-improve on the matched visual comparison?
+00:00:41,487 --> 00:00:43,254
+The study sets two tests.
 
 14
-00:00:46,176 --> 00:00:48,975
-Second, does the pattern
-hold up when we use a
+00:00:43,467 --> 00:00:47,514
+First, can a network trained
+to recognize emotion explain
 
 15
-00:00:48,985 --> 00:00:51,959
-different model trained
-to recognize emotion?
+00:00:47,539 --> 00:00:51,707
+more of the brain signal than one
+trained to recognize objects?
 
 16
-00:00:52,067 --> 00:00:53,468
-The point of that second check
+00:00:51,895 --> 00:00:54,516
+Then change how the network
+learns about emotion.
 
 17
-00:00:53,478 --> 00:00:56,266
-is to find out how much depends
-on our choice of model.
+00:00:54,692 --> 00:00:57,548
+One learned from whole scenes,
+the other from faces.
 
 18
-00:00:57,099 --> 00:00:58,822
-Start with the movie experiment.
+00:00:57,712 --> 00:01:00,923
+Do the two help explain the same
+people's brain responses?
 
 19
-00:00:58,906 --> 00:01:02,658
-In the left amygdala, the
-first model added a small but
+00:01:01,666 --> 00:01:04,116
+The strongest test came from recordings
 
 20
-00:01:02,668 --> 00:01:05,963
-statistically significant
-amount of explained variation.
+00:01:04,141 --> 00:01:07,480
+of individual neurons
+in patients with epilepsy.
 
 21
-00:01:06,072 --> 00:01:07,721
-That's a result worth keeping.
+00:01:07,668 --> 00:01:12,950
+The study reanalyzed responses
+from 442 neurons in the amygdala,
 
 22
-00:01:07,817 --> 00:01:11,656
-The question now is whether we can
-safely carry the interpretation from
+00:01:13,126 --> 00:01:15,722
+across 22 recording sessions.
 
 23
-00:01:11,666 --> 00:01:16,434
-this particular model over to the broader
-idea it was trained to recognize.
+00:01:15,898 --> 00:01:19,497
+People were judging faces
+that ranged from fearful to happy,
 
 24
-00:01:17,299 --> 00:01:22,067
-Place that gain next to the one in a
-visual region called the fusiform cortex.
+00:01:19,661 --> 00:01:21,844
+with seven stops along the way.
 
 25
-00:01:22,163 --> 00:01:26,312
-Using the same scale for both bars
-makes the difference easy to see.
+00:01:22,332 --> 00:01:25,067
+Imagine arranging
+those seven expressions
 
 26
-00:01:26,408 --> 00:01:29,876
-The visual region has
-roughly ten times the gain.
+00:01:25,092 --> 00:01:27,429
+along both edges of a square.
 
 27
-00:01:29,985 --> 00:01:32,822
-A result can be detectable
-in a statistical test
+00:01:27,629 --> 00:01:28,719
+Pick any two.
 
 28
-00:01:32,930 --> 00:01:35,693
-and still be small on the
-scale of the comparison.
+00:01:28,768 --> 00:01:32,763
+How different were the patterns
+of firing they produced across neurons?
 
 29
-00:01:36,566 --> 00:01:39,019
-Maybe the first comparison was too easy.
+00:01:32,964 --> 00:01:35,201
+Fill in the square, pair by pair,
 
 30
-00:01:39,115 --> 00:01:42,967
-Replace the object model with
-another general visual model.
+00:01:35,451 --> 00:01:38,617
+and you've drawn a map of the
+distinctions this population makes.
 
 31
-00:01:43,076 --> 00:01:46,791
-The small advantage for the scene
-model survives that change.
+00:01:38,793 --> 00:01:42,783
+Seven expressions give us
+21 distinct comparisons.
 
 32
-00:01:46,900 --> 00:01:51,210
-Now keep the original comparison and
-change the emotion model instead.
+00:01:43,266 --> 00:01:45,429
+Now show those faces to a computer.
 
 33
-00:01:51,331 --> 00:01:55,814
-The second model, trained on faces,
-doesn't reproduce the advantage.
+00:01:45,605 --> 00:01:49,389
+Rank all 21 pairs from the most
+alike to the most different,
 
 34
-00:01:56,653 --> 00:01:59,738
-Now switch to the second
-check. For each person,
+00:01:49,615 --> 00:01:53,857
+first using the computer's features,
+then using the firing patterns.
 
 35
-00:01:59,871 --> 00:02:04,342
-ask how much each of the two emotion
-models contributes beyond the comparison.
+00:01:54,033 --> 00:01:55,181
+Do the rankings agree?
 
 36
-00:02:04,438 --> 00:02:07,349
-Do the people with a larger
-contribution from one model
+00:01:55,370 --> 00:01:56,778
+Score each model that way.
 
 37
-00:02:07,359 --> 00:02:10,666
-also tend to show a larger
-contribution from the other?
+00:01:56,954 --> 00:01:59,748
+Subtract the score
+for object recognition.
 
 38
-00:02:10,787 --> 00:02:14,404
-That's an agreement question, and
-it uses a different statistic.
+00:01:59,912 --> 00:02:04,063
+Anything above zero now
+favors the emotion model.
 
 39
-00:02:15,287 --> 00:02:17,158
-Start with the positive control.
+00:02:04,799 --> 00:02:08,670
+Several neurons recorded together
+can share the same conditions.
 
 40
-00:02:17,254 --> 00:02:21,874
-The dot gives the estimated correlation,
-and the line shows its uncertainty.
+00:02:08,858 --> 00:02:13,064
+Counting each as a fresh experiment
+would exaggerate the evidence.
 
 41
-00:02:21,945 --> 00:02:26,218
-In the visual region, that entire
-line falls to the right of zero.
+00:02:13,252 --> 00:02:17,247
+So the paper makes its main
+comparisons across recording sessions,
 
 42
-00:02:26,289 --> 00:02:30,710
-This tells us that the comparison can
-detect agreement somewhere in these data.
+00:02:17,423 --> 00:02:20,291
+requiring at least three
+units in the region.
 
 43
-00:02:30,806 --> 00:02:33,866
-It doesn't promise the
-same precision everywhere.
+00:02:20,443 --> 00:02:24,631
+On the left, that leaves fourteen
+sessions contributing to the test.
 
 44
-00:02:34,732 --> 00:02:36,629
-Select the left amygdala.
+00:02:25,145 --> 00:02:27,654
+Here's the result for the left amygdala.
 
 45
-00:02:36,725 --> 00:02:41,517
-The dot has moved to the negative side,
-but the interval reaches across zero.
+00:02:27,843 --> 00:02:30,946
+The object network won both comparisons.
 
 46
-00:02:41,626 --> 00:02:44,785
-If you covered up the line
-and reported only the dot,
+00:02:31,135 --> 00:02:35,278
+It led the face model
+by about 0.09 of a correlation unit,
 
 47
-00:02:44,980 --> 00:02:48,448
-you might tell a story about
-models that reliably disagree.
+00:02:35,442 --> 00:02:37,667
+and the scene model by 0.07.
 
 48
-00:02:48,557 --> 00:02:52,792
-The uncertainty here gives us
-good reason to resist that story.
+00:02:37,843 --> 00:02:40,823
+On the right,
+both differences were close to zero.
 
 49
-00:02:53,653 --> 00:02:57,394
-Try the right side as well.
-The estimate is close to zero,
+00:02:41,011 --> 00:02:43,719
+The clearest evidence
+in the study comes from the left,
 
 50
-00:02:57,515 --> 00:03:01,429
-and the interval includes a wide
-range of possibilities on both sides.
+00:02:43,957 --> 00:02:46,313
+where both emotion models lost.
 
 51
-00:03:01,562 --> 00:03:04,794
-Failure to establish
-reliable agreement leaves
+00:02:46,766 --> 00:02:49,040
+Could we still be missing
+a large advantage?
 
 52
-00:03:04,804 --> 00:03:08,087
-uncertainty about the
-underlying relationship.
+00:02:49,229 --> 00:02:51,184
+Pool the two sides and compare
 
 53
-00:03:08,195 --> 00:03:12,654
-It doesn't mean we measured an exact
-absence of agreement in the population.
+00:02:51,209 --> 00:02:54,065
+the best emotion model
+with the best object model.
 
 54
-00:03:13,499 --> 00:03:16,819
-Try hiding the uncertainty
-intervals for a moment.
+00:02:54,229 --> 00:02:57,496
+In a separate area,
+the medial frontal cortex,
 
 55
-00:03:16,902 --> 00:03:19,776
-A negative dot on the left
-and a positive one in the
+00:02:57,521 --> 00:03:01,181
+the estimated advantage
+was 0.1 of a correlation unit.
 
 56
-00:03:19,786 --> 00:03:22,908
-visual region look like
-two opposite stories.
+00:03:01,382 --> 00:03:03,137
+That's an uncertain benchmark.
 
 57
-00:03:23,029 --> 00:03:26,199
-Bring the lines back. Only
-one of those estimates stays
+00:03:03,300 --> 00:03:07,934
+In the amygdala, even the upper
+limit across sessions was below 0.01.
 
 58
-00:03:26,209 --> 00:03:29,826
-on the same side of zero
-across its entire interval.
+00:03:08,653 --> 00:03:12,871
+Now come back to those 20 people
+watching (500) Days of Summer.
 
 59
-00:03:30,666 --> 00:03:32,575
-Put the two checks side by side.
+00:03:13,084 --> 00:03:16,237
+Here the scanner tracked
+changes in blood oxygenation.
 
 60
-00:03:32,671 --> 00:03:35,768
-The small improvement from the
-first model is still there.
+00:03:16,401 --> 00:03:18,641
+The analysis fit a prediction model
 
 61
-00:03:35,876 --> 00:03:39,950
-What's missing is the evidence that
-this improvement reflects a signal
+00:03:18,666 --> 00:03:22,388
+for each person and tested
+it on held-out parts of the movie.
 
 62
-00:03:39,960 --> 00:03:43,478
-shared reliably across the
-different models of emotion.
+00:03:22,564 --> 00:03:27,446
+One detail in processing those movie
+frames actually changed the answer.
 
 63
-00:03:43,586 --> 00:03:45,730
-Those statements fit together because they
+00:03:27,945 --> 00:03:32,397
+The scene network expected
+pixel values running up to 255.
 
 64
-00:03:45,740 --> 00:03:48,528
-answer different questions
-about the same experiment.
+00:03:32,561 --> 00:03:34,996
+An earlier pass scaled them down to one.
 
 65
-00:03:49,366 --> 00:03:53,663
-The paper also looks at faces,
-individual neurons, and sound.
+00:03:35,185 --> 00:03:38,932
+With the expected input restored,
+the scene network had a small,
 
 66
-00:03:53,747 --> 00:03:58,044
-Each analysis has its own measurement and
-comparison, so we shouldn't turn this
+00:03:39,021 --> 00:03:42,744
+statistically detectable edge
+over the object model on the left.
 
 67
-00:03:58,054 --> 00:04:02,314
-one correlation into a claim about
-everything the amygdala does.
+00:03:42,932 --> 00:03:46,601
+It even kept an edge against
+a stronger general vision model.
 
 68
-00:04:02,398 --> 00:04:05,222
-Our question here concerns
-the evidence from
+00:03:47,099 --> 00:03:51,948
+Switch to the model trained on faces
+and that small advantage disappears.
 
 69
-00:04:05,232 --> 00:04:08,564
-images and the particular
-models the researchers tested.
+00:03:52,136 --> 00:03:54,695
+Now pair up the results,
+viewer by viewer.
 
 70
-00:04:09,453 --> 00:04:13,045
-There's a useful next experiment
-hiding in that mismatch.
+00:03:54,884 --> 00:03:58,359
+When the scene model helps predict
+one person's brain activity,
 
 71
-00:04:13,166 --> 00:04:17,031
-The first model learned from scenes.
-The other learned from faces.
+00:03:58,510 --> 00:04:00,054
+does the face model help too?
 
 72
-00:04:17,139 --> 00:04:19,901
-A second independent model
-trained on scenes could ask
+00:04:00,205 --> 00:04:05,215
+In a visual area called the fusiform
+cortex, the answer is a clear yes.
 
 73
-00:04:19,911 --> 00:04:22,785
-whether the result survives
-a change of model without
+00:04:05,416 --> 00:04:07,550
+The two gains track each other closely.
 
 74
-00:04:22,795 --> 00:04:25,545
-also changing the kind of
-image it learned from.
+00:04:08,274 --> 00:04:11,848
+In the left amygdala the estimate
+points the other way.
 
 75
-00:04:25,654 --> 00:04:28,342
-That's a narrower question
-we can actually test.
+00:04:12,012 --> 00:04:15,935
+But the uncertainty stretches
+across zero, so these data don't
+
+76
+00:04:15,960 --> 00:04:19,695
+establish that the two models
+disagree systematically either.
+
+77
+00:04:19,883 --> 00:04:21,242
+The distinction matters.
+
+78
+00:04:21,430 --> 00:04:23,804
+There's a detectable gain for one model
+
+79
+00:04:23,943 --> 00:04:28,082
+and too little evidence to call
+that gain a shared code for emotion.
+
+80
+00:04:28,566 --> 00:04:30,951
+Two more checks help locate the limits.
+
+81
+00:04:31,128 --> 00:04:35,333
+In a separate scan of 19 people
+viewing changing expressions,
+
+82
+00:04:35,509 --> 00:04:38,922
+none of the models reliably
+matched the amygdala's pattern.
+
+83
+00:04:39,098 --> 00:04:43,120
+On the movie soundtrack,
+a speech emotion model added information
+
+84
+00:04:43,145 --> 00:04:45,456
+in auditory association cortex.
+
+85
+00:04:45,632 --> 00:04:47,796
+Only one audio model was tested,
+
+86
+00:04:47,947 --> 00:04:52,135
+so that comparison can't establish
+agreement across models.
+
+87
+00:04:52,620 --> 00:04:54,065
+Go back to the faces.
+
+88
+00:04:54,254 --> 00:04:57,112
+Across neurons, firing tended to be
+
+89
+00:04:57,137 --> 00:05:01,677
+a little stronger at both emotional
+extremes than in the ambiguous middle.
+
+90
+00:05:01,853 --> 00:05:05,021
+Some cells on the left also
+fired more when people were
+
+91
+00:05:05,046 --> 00:05:07,073
+less confident in their decisions.
+
+92
+00:05:07,249 --> 00:05:11,516
+Intensity and uncertainty
+offer clues about the response,
+
+93
+00:05:11,667 --> 00:05:15,534
+without requiring a separate
+category for every emotion.
+
+94
+00:05:16,232 --> 00:05:20,970
+The movie result survived a stronger
+test against a general vision model.
+
+95
+00:05:21,133 --> 00:05:25,264
+Using a different way of recognizing
+emotion didn't reproduce that gain.
+
+96
+00:05:25,453 --> 00:05:28,247
+You can see both comparisons
+in the project files.
+
+97
+00:05:28,435 --> 00:05:30,908
+The lesson is about interpreting
+a prediction.
+
+98
+00:05:31,096 --> 00:05:34,994
+Before naming a brain signal
+after the task a network learned,
+
+99
+00:05:35,019 --> 00:05:36,547
+try changing the network.
+

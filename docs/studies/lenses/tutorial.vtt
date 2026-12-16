@@ -1,329 +1,485 @@
 WEBVTT
 
-00:00:00.099 --> 00:00:01.748
-Which measurement would you trust?
+1
+00:00:00.407 --> 00:00:03.634
+Imagine trying to tell why
+a set of genes belongs together.
+
+2
+00:00:03.822 --> 00:00:04.958
+Where would you look first?
+
+3
+00:00:05.134 --> 00:00:09.255
+In this study, a database of protein
+associations gave the clearest
+
+4
+00:00:09.280 --> 00:00:12.347
+signal for 38 out of 49 groups.
+
+5
+00:00:12.535 --> 00:00:14.228
+But keep only that winning score,
+
+6
+00:00:14.454 --> 00:00:17.862
+and you lose a clue to what makes
+one group different from another.
+
+7
+00:00:18.566 --> 00:00:20.407
+Take three lists from the study.
+
+8
+00:00:20.608 --> 00:00:24.580
+The first helps identify a kind
+of immune cell in the brain,
+
+9
+00:00:24.605 --> 00:00:26.001
+called microglia.
+
+10
+00:00:26.177 --> 00:00:29.417
+The second lists genes
+for a family of receptors.
+
+11
+00:00:29.605 --> 00:00:32.340
+The third brings together
+the machinery that releases
+
+12
+00:00:32.365 --> 00:00:34.912
+chemical signals between nerve cells.
+
+13
+00:00:35.088 --> 00:00:39.070
+Cell identity, family resemblance,
+and a shared job.
+
+14
+00:00:39.259 --> 00:00:41.380
+Could you tell which
+was which from the data alone?
+
+15
+00:00:41.878 --> 00:00:44.351
+That's the idea behind
+the Consilience Engine.
+
+16
+00:00:44.527 --> 00:00:49.264
+Give this Python tool a collection of
+genes and the groups you want to study.
+
+17
+00:00:49.452 --> 00:00:51.888
+It builds four maps
+of the same collection,
+
+18
+00:00:52.088 --> 00:00:54.264
+changing what counts
+as a link each time.
+
+19
+00:00:54.440 --> 00:00:58.979
+Instead of blending the maps together,
+it keeps a separate score for each one.
+
+20
+00:00:59.168 --> 00:01:01.141
+Now we can ask where
+the evidence came from.
+
+21
+00:01:01.853 --> 00:01:03.150
+Start with expression.
+
+22
+00:01:03.376 --> 00:01:04.474
+For each gene,
+
+23
+00:01:04.700 --> 00:01:07.828
+picture a row of measurements
+across different cell types.
+
+24
+00:01:08.004 --> 00:01:13.385
+If two rows rise and fall in similar
+places, that pair gets a strong link.
+
+25
+00:01:13.586 --> 00:01:16.494
+The paper uses profiles
+from the Human Protein Atlas
+
+26
+00:01:16.519 --> 00:01:20.188
+and compares their directions after
+compressing the range of values.
+
+27
+00:01:20.653 --> 00:01:22.297
+Now change what a link means.
+
+28
+00:01:22.473 --> 00:01:27.408
+Two genes can produce proteins that
+share annotated parts called domains.
+
+29
+00:01:27.572 --> 00:01:29.428
+Count the parts in common and divide
+
+30
+00:01:29.453 --> 00:01:32.643
+by the number of distinct
+parts across both proteins.
+
+31
+00:01:32.831 --> 00:01:34.858
+That's what structure
+means in this study.
+
+32
+00:01:35.047 --> 00:01:39.248
+It doesn't require a picture of the
+protein folded in three dimensions.
+
+33
+00:01:39.699 --> 00:01:42.087
+The third map uses the STRING database
+
+34
+00:01:42.112 --> 00:01:45.773
+to measure how strongly two
+proteins are associated.
+
+35
+00:01:45.961 --> 00:01:49.337
+A strong link can come
+from several kinds of evidence,
+
+36
+00:01:49.513 --> 00:01:52.023
+even without direct physical contact.
+
+37
+00:01:52.224 --> 00:01:56.295
+The fourth map looks at the biological
+processes assigned to each gene and asks
+
+38
+00:01:56.320 --> 00:01:58.875
+how many of those descriptions overlap.
+
+39
+00:01:59.599 --> 00:02:03.123
+Before trusting the strongest links,
+try this small example.
+
+40
+00:02:03.287 --> 00:02:05.552
+In one map the group averages
+
+41
+00:02:05.577 --> 00:02:09.299
+0.8 inside and 0.2 against outsiders.
+
+42
+00:02:09.450 --> 00:02:13.247
+In the other, the inside
+average rises to 0.9.
+
+43
+00:02:13.448 --> 00:02:16.477
+But almost everyone outside
+looks just as similar.
+
+44
+00:02:16.666 --> 00:02:21.015
+Subtract the outside average,
+and the first map wins by a wide margin.
+
+45
+00:02:21.511 --> 00:02:23.427
+How unusual is a gap that big?
+
+46
+00:02:23.615 --> 00:02:26.855
+Draw 2,000 random lists
+with the same number of genes,
+
+47
+00:02:27.006 --> 00:02:29.268
+and measure the gap for each list.
+
+48
+00:02:29.457 --> 00:02:33.355
+Now you can see how far the original
+group stands above the average,
+
+49
+00:02:33.380 --> 00:02:35.110
+in standard deviations.
+
+50
+00:02:35.286 --> 00:02:40.234
+As a check, the 5% test flagged
+18 out of 400 random lists.
+
+51
+00:02:40.422 --> 00:02:42.222
+That's close to what chance predicts.
+
+52
+00:02:42.745 --> 00:02:46.306
+Here's what came
+out of the study of 410 genes.
+
+53
+00:02:46.470 --> 00:02:49.512
+Look at the top row,
+the markers for microglia.
+
+54
+00:02:49.688 --> 00:02:52.036
+Expression gives a strong signal.
+
+55
+00:02:52.213 --> 00:02:54.710
+Shift down to the glutamate receptors,
+
+56
+00:02:54.737 --> 00:02:57.296
+and it's shared protein
+domains that stand out.
+
+57
+00:02:57.472 --> 00:03:00.900
+In the bottom row, the genes
+that help release chemical signals
+
+58
+00:03:00.925 --> 00:03:04.000
+score close to zero on both measures.
+
+59
+00:03:04.687 --> 00:03:06.738
+Did the method miss that last group?
+
+60
+00:03:06.902 --> 00:03:10.439
+Look at protein associations,
+and the signal is strong.
+
+61
+00:03:10.627 --> 00:03:13.879
+That column wins for most
+of the 49 groups.
+
+62
+00:03:14.055 --> 00:03:15.983
+It can tell you that a group stands out.
+
+63
+00:03:16.172 --> 00:03:19.956
+But to distinguish a cell type
+from a family of related proteins,
+
+64
+00:03:20.095 --> 00:03:23.949
+expression and protein structure
+tell you something the winner can't.
+
+65
+00:03:24.420 --> 00:03:26.472
+Even that pattern has exceptions.
+
+66
+00:03:26.722 --> 00:03:31.620
+For spinal motor neurons, expression
+barely separated the group at all.
+
+67
+00:03:31.846 --> 00:03:33.736
+For neurons in the cerebellum,
+
+68
+00:03:33.900 --> 00:03:36.645
+the signal was stronger
+than you'd expect by chance,
+
+69
+00:03:36.809 --> 00:03:41.212
+yet it fell just short of the study's
+cutoff of four standard deviations.
+
+70
+00:03:41.388 --> 00:03:43.019
+Those are two different questions.
+
+71
+00:03:43.195 --> 00:03:44.566
+Is the pattern unusual?
+
+72
+00:03:44.754 --> 00:03:45.886
+And how big is it?
+
+73
+00:03:46.366 --> 00:03:47.588
+Try a harder test.
+
+74
+00:03:47.752 --> 00:03:51.252
+Give a clustering algorithm
+the four scores for each group.
+
+75
+00:03:51.440 --> 00:03:53.383
+Hide which groups are cell types,
+
+76
+00:03:53.408 --> 00:03:56.165
+molecular families,
+or functional modules.
+
+77
+00:03:56.329 --> 00:03:58.789
+Can it sort the groups
+back into those classes?
+
+78
+00:03:58.977 --> 00:04:01.338
+The gene lists themselves
+are still supplied.
+
+79
+00:04:01.514 --> 00:04:04.224
+What we're testing is whether
+the score profiles carry
+
+80
+00:04:04.249 --> 00:04:06.099
+information about the labels.
+
+81
+00:04:06.820 --> 00:04:10.248
+On a scale where chance agreement
+centers on zero and perfect
+
+82
+00:04:10.273 --> 00:04:14.045
+agreement is one, the nervous
+system result was a quarter.
+
+83
+00:04:14.233 --> 00:04:16.632
+The immune map scored just over half.
+
+84
+00:04:16.820 --> 00:04:18.636
+Both beat shuffled labels.
+
+85
+00:04:18.800 --> 00:04:22.946
+Neither reconstructs the classes
+perfectly, and the weaker result
+
+86
+00:04:22.971 --> 00:04:26.838
+is a reason to look at the individual
+groups before relying on a rule.
+
+87
+00:04:27.320 --> 00:04:31.525
+When the study moved from brain tissue
+to blood, the code stayed the same.
+
+88
+00:04:31.689 --> 00:04:34.013
+The immune panel had 18 groups.
+
+89
+00:04:34.189 --> 00:04:37.602
+Only 12 were cell types
+or molecular families,
+
+90
+00:04:37.629 --> 00:04:41.228
+the two categories a simple
+rule was designed to tell apart.
+
+91
+00:04:41.416 --> 00:04:43.716
+The rule got 11 of those 12 right.
+
+92
+00:04:43.904 --> 00:04:46.426
+That result describes groups of genes.
+
+93
+00:04:46.590 --> 00:04:50.444
+It tells us nothing about diagnosing
+an individual patient.
+
+94
+00:04:50.920 --> 00:04:54.358
+A third example applied
+the same tool to the heart.
+
+95
+00:04:54.546 --> 00:04:59.222
+Here, what a muscle cell does and what
+identifies it can be hard to pull apart.
+
+96
+00:04:59.410 --> 00:05:01.301
+Database coverage matters too.
+
+97
+00:05:01.477 --> 00:05:05.249
+In this implementation
+a missing pair contributes zero,
+
+98
+00:05:05.413 --> 00:05:08.306
+so sparse annotations
+can look like weak evidence.
+
+99
+00:05:08.494 --> 00:05:11.457
+Check what's measured before
+interpreting a low score.
+
+100
+00:05:12.187 --> 00:05:14.040
+Try this with a group you know well.
+
+101
+00:05:14.229 --> 00:05:18.313
+The project includes the original scores
+for the nervous system and examples
+
+102
+00:05:18.338 --> 00:05:20.476
+you can run for blood and heart tissue.
+
+103
+00:05:20.689 --> 00:05:23.434
+Follow a row across all four columns.
+
+104
+00:05:23.622 --> 00:05:25.253
+Where is the signal strongest?
+
+105
+00:05:25.429 --> 00:05:28.603
+Then ask what you'd have missed if
+that column were the only one you kept.
 
-00:00:01.844 --> 00:00:05.708
-One gives a group an average
-similarity of eight tenths.
-
-00:00:05.804 --> 00:00:07.577
-The other gives it nine tenths.
-
-00:00:07.673 --> 00:00:10.114
-It sounds as though the second
-measurement should win.
-
-00:00:10.186 --> 00:00:14.112
-In the example we're about to
-build, it loses by a wide margin.
-
-00:00:14.220 --> 00:00:16.983
-The reason is in the
-items outside the group.
-
-00:00:17.866 --> 00:00:22.522
-Suppose a colleague hands you six items
-and says three of them belong together.
-
-00:00:22.631 --> 00:00:25.220
-You have several ways
-to compare those items.
-
-00:00:25.316 --> 00:00:28.945
-One describes their shapes,
-another records where they appear,
-
-00:00:29.103 --> 00:00:31.705
-and a third says which items interact.
-
-00:00:31.826 --> 00:00:34.836
-How would you decide which
-measurement best picks out the group?
-
-00:00:35.699 --> 00:00:38.053
-Start inside the highlighted group.
-
-00:00:38.150 --> 00:00:41.147
-We have three different pairs,
-since we count each pair
-
-00:00:41.157 --> 00:00:44.229
-once and never compare
-an item with itself.
-
-00:00:44.350 --> 00:00:47.336
-Here the average similarity
-is eight tenths.
-
-00:00:47.444 --> 00:00:50.764
-It sounds impressive, but there's
-something we can't tell from that number.
-
-00:00:50.872 --> 00:00:53.586
-Maybe everything in the
-catalogue looks alike.
-
-00:00:54.420 --> 00:00:56.700
-Now bring back the rest of the catalogue.
-
-00:00:56.796 --> 00:01:00.871
-Each of the three members has three
-possible partners outside the group,
-
-00:01:00.942 --> 00:01:03.767
-so we have nine comparisons
-across the boundary.
-
-00:01:03.875 --> 00:01:07.901
-Take the average of those nine and
-subtract it from the internal average.
-
-00:01:08.021 --> 00:01:12.616
-The difference measures how much the group
-stands out against its surroundings.
-
-00:01:13.499 --> 00:01:15.272
-Select the first measurement.
-
-00:01:15.355 --> 00:01:17.759
-Links inside the group are strong,
-
-00:01:17.855 --> 00:01:20.792
-while links across the
-boundary are much weaker.
-
-00:01:20.900 --> 00:01:25.965
-Subtracting two tenths from eight tenths
-leaves a separation of six tenths.
-
-00:01:26.073 --> 00:01:29.207
-This is the kind of pattern
-we'd expect if this measurement
-
-00:01:29.217 --> 00:01:33.131
-were particularly good at recovering
-the group we started with.
-
-00:01:33.987 --> 00:01:37.566
-Now try a measurement that makes
-nearly everything look alike.
-
-00:01:37.662 --> 00:01:42.146
-The internal score actually went up,
-and yet the separation almost vanished.
-
-00:01:42.229 --> 00:01:45.747
-If we'd ranked the measurements
-using only the first average,
-
-00:01:45.818 --> 00:01:47.999
-we'd have picked the less informative one.
-
-00:01:48.096 --> 00:01:51.811
-This is why the second term in
-the calculation earns its place.
-
-00:01:52.629 --> 00:01:55.614
-Leave the three members
-exactly where they are.
-
-00:01:55.710 --> 00:02:00.107
-Now raise the background similarity
-until it matches the internal average.
-
-00:02:00.215 --> 00:02:02.310
-The separation falls to zero,
-
-00:02:02.492 --> 00:02:06.035
-even though the members still look
-just as similar to one another.
-
-00:02:06.143 --> 00:02:10.540
-So the list of possible outsiders belongs
-in the description of the measurement.
-
-00:02:11.387 --> 00:02:15.585
-Raw differences can also have
-different scales across measurements.
-
-00:02:15.656 --> 00:02:18.815
-In the study, the researchers
-drew two thousand
-
-00:02:18.825 --> 00:02:22.429
-random groups of matching size
-from the same collection.
-
-00:02:22.525 --> 00:02:27.020
-They could then ask how far the observed
-separation stood above a typical
-
-00:02:27.030 --> 00:02:31.872
-random result, measured in units of the
-variation among those random groups.
-
-00:02:32.766 --> 00:02:36.073
-The paper applies that
-idea to groups of genes.
-
-00:02:36.169 --> 00:02:39.613
-The four views describe
-shared protein domains,
-
-00:02:39.696 --> 00:02:42.805
-expression across cell
-types, interactions,
-
-00:02:42.815 --> 00:02:45.727
-and annotations about
-biological processes.
-
-00:02:45.835 --> 00:02:49.179
-Keeping them separate lets us
-ask a question that gets lost
-
-00:02:49.189 --> 00:02:51.977
-if we blend everything immediately.
-
-00:02:52.073 --> 00:02:56.110
-Which view carries the strongest
-evidence for a particular grouping?
-
-00:02:56.966 --> 00:02:58.330
-Take the word structure.
-
-00:02:58.438 --> 00:03:02.092
-Here it means overlap in the
-annotated parts of proteins.
-
-00:03:02.188 --> 00:03:05.781
-It doesn't mean that anyone
-measured a three dimensional fold.
-
-00:03:05.889 --> 00:03:10.743
-And an interaction score can summarize
-several kinds of evidence for association.
-
-00:03:10.839 --> 00:03:14.246
-That distinction matters if we want
-to decide what to measure next.
-
-00:03:15.087 --> 00:03:17.243
-Look at the broad pattern in the paper.
-
-00:03:17.339 --> 00:03:20.200
-Expression often picked out cell types,
-
-00:03:20.210 --> 00:03:22.960
-shared structure picked
-out molecular families,
-
-00:03:22.970 --> 00:03:26.302
-and interactions helped
-identify functional groups.
-
-00:03:26.411 --> 00:03:30.040
-That's an empirical summary
-of these curated collections.
-
-00:03:30.148 --> 00:03:32.453
-It doesn't tell us in
-advance which view will win
-
-00:03:32.463 --> 00:03:35.288
-for every group a reader
-might bring along.
-
-00:03:36.108 --> 00:03:39.675
-Open the exceptions before
-trying to summarize the result.
-
-00:03:39.746 --> 00:03:42.620
-One group of nerve cells
-favored interaction where a
-
-00:03:42.630 --> 00:03:45.640
-simple rule might have
-predicted expression.
-
-00:03:45.749 --> 00:03:48.400
-Another had a signal in
-expression but fell just
-
-00:03:48.410 --> 00:03:51.185
-short of the study's
-stronger pattern threshold.
-
-00:03:51.281 --> 00:03:56.445
-A result can pass a statistical test and
-still miss a separate descriptive cutoff.
-
-00:03:57.345 --> 00:03:58.635
-Here's a second question.
-
-00:03:58.731 --> 00:04:01.827
-If we hide the class labels
-and group similar score
-
-00:04:01.837 --> 00:04:05.157
-profiles together, do we get
-the original classes back?
-
-00:04:05.241 --> 00:04:07.014
-Notice exactly what's hidden.
-
-00:04:07.097 --> 00:04:10.887
-The analysis still starts from
-supplied groups of genes.
-
-00:04:10.996 --> 00:04:13.585
-What's withheld from the
-clustering step is the description
-
-00:04:13.595 --> 00:04:15.900
-of what kind of group each one is.
-
-00:04:16.766 --> 00:04:20.085
-The adjusted Rand index
-compares two ways of grouping
-
-00:04:20.095 --> 00:04:24.417
-the same items and accounts for
-agreement expected by chance.
-
-00:04:24.526 --> 00:04:26.360
-Perfect agreement scores one.
-
-00:04:26.444 --> 00:04:28.823
-The nervous system result
-is about a quarter,
-
-00:04:28.956 --> 00:04:31.707
-while the immune result is just over half.
-
-00:04:31.803 --> 00:04:35.989
-Both are above chance in the paper,
-and neither gives perfect recovery.
-
-00:04:36.866 --> 00:04:38.676
-Let's go back to our two measurements.
-
-00:04:38.772 --> 00:04:42.376
-Keep the higher internal score
-fixed and lower its background.
-
-00:04:42.472 --> 00:04:47.896
-The second measurement ties the first when
-its outside average reaches three tenths.
-
-00:04:48.004 --> 00:04:49.505
-Below that, it wins.
-
-00:04:49.576 --> 00:04:52.462
-A useful report gives the
-comparison group and the reference
-
-00:04:52.472 --> 00:04:55.755
-calculation alongside
-the winning measurement.

@@ -1,0 +1,51 @@
+Why 76 Passing Tests Missed a Learning Failure
+Adaptive Decision Support Under Frozen Rules: Guarantees, Failure Modes, and Component Admission
+Patrick Iben
+
+00:00  How Did 76 Passing Tests Miss a Bug?
+76 software tests passed. One even checked that feedback made the system learn. Then the system got 1,500 successful reports in a row, and the audit found no change in its decisions. How do you test for a failure when every assertion in the test suite is true?
+
+00:18  The Promise of a Frozen Rule
+Think of a system that recommends what to do next. It can ask you a question, rank the choices, or stop. Some rules have to stay fixed, even when feedback pours in. So how much freedom should the software have to change its mind? The study asks what that freedom buys, and what it costs.
+
+00:36  What Feedback Is Allowed to Move
+First, fixed rules decide which options qualify. A second set of rules assigns the starting scores, before any learning comes into play. Feedback can move each score up or down by at most 0.05. Multiply everything by a hundred to make it easier to see. Now each score can move by five points either way.
+
+00:57  How a 12-Point Lead Shrinks to Two
+Suppose one choice starts 12 points ahead. Give its rival every possible advantage. Take five points away from the leader and give five to the other choice. Ten points of the gap are gone, but the leader still wins by two. If the original gap were exactly ten, the best the rival could do is tie.
+
+01:16  The Same Guarantee Protects a Mistake
+Suppose the rule starts with the wrong option on top. The same calculation still holds. Even a lifetime of accurate feedback can't repair a gap larger than twice the allowance. This is a property of the ranking rule. A cleverer way to learn inside those limits can't get around it.
+
+01:35  A Controlled Attempt to Fool the System
+To test the prediction, the study gives a bad option a flood of fake success reports. It starts 12 points behind the leader. With the five-point limit in place, it never comes first. An alternative without that limit picks that option more than half the time. For a much narrower starting gap, even a limited update can change the winner.
+
+01:56  A Separate Failure in the Code
+Go back to those 76 passing tests. One checked two things after a run of successes. Had a stored value risen above zero? Was it still within its limit? Yes to both. But after 1,500 successes, the value had barely moved. Looking inside the code revealed a second step that kept shrinking the update.
+
+02:16  What a Stronger Test Asks
+What should a correct update look like? With the extra step removed, 100 successes take the value more than a quarter of the way to its limit. It reaches that limit after 280 successes. That gives us a much stronger test. Check the size of the response at each milestone, and the faulty version fails.
+
+02:36  Did the Full System Earn Its Complexity?
+Fixing the code gives us a fairer contest. Does the full system beat a simpler learner with exactly the same limits in fresh simulations? Give each one credit for its chance of success, or the value of stopping. Subtract a small cost every time it asks a question. A better prediction has to be worth the price of getting it.
+
+02:57  What the First Comparison Revealed
+The first comparison favored a simple moving average. It keeps a running estimate from previous outcomes for each situation and choice. The gap was largest when the best choice depended on the situation. To understand why the full system struggled, look at what happened just before the scores reached the ranking rule.
+
+03:16  Where the Differences Disappeared
+Watch these three values. They have different heights, but a shared downward shift pushes them all below the lower limit. After clipping, they're identical. In the original full system, every correction hit the lower limit in over 70% of episodes with several eligible actions. Subtracting the average before clipping can preserve the differences.
+
+03:39  Why the Benchmark Changes the Verdict
+Look at the top line first. The repaired system beats the original, and its entire confidence interval sits above zero. But change the opponent to a simple learner that gives less weight to older information. Now the entire interval falls below zero. The repair helped. The simpler approach still made better decisions on this test.
+
+04:02  When Pooling Is a Serious Rival
+Now make the same action best in every context. A simple learner that pools information across contexts can use far more feedback for each choice. In this third comparison, the interval for the difference crosses zero. The full system hasn't established a win, and we haven't established that the two systems are equivalent.
+
+04:22  Can a Useful Component Fail Admission?
+There's one more test before adding a component. Measure how much the combined system loses when you leave it out. In a controlled simulation, a useful component passed this admission rule about 83% of the time. Put a near copy beside it, and the chance of admitting even one of them fell to 2%.
+
+04:41  The Problem with Removing One at a Time
+Each component can cover for the other. Removing either one makes almost no difference, even though the information they share is valuable. Try removing the pair together before calling them useless. The study measures this failure in generated data. It doesn't establish that an optional component should be deployed.
+
+05:01  Three Different Kinds of Evidence
+The project gives you a proof about score gaps, a software test that catches a silent failure, and an empirical comparison with simpler learners. The repository separates those checks. Start with the update trace, then read the two comparisons in the revision table. Ask what the system guarantees, what the code actually does, and which decisions got better.

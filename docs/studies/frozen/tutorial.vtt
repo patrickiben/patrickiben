@@ -1,294 +1,475 @@
 WEBVTT
 
-00:00:00.099 --> 00:00:02.082
-Seventy six tests passed.
+1
+00:00:00.419 --> 00:00:03.065
+76 software tests passed.
+
+2
+00:00:03.241 --> 00:00:06.344
+One even checked that feedback
+made the system learn.
+
+3
+00:00:06.533 --> 00:00:10.094
+Then the system got
+1,500 successful reports in a row,
+
+4
+00:00:10.283 --> 00:00:13.399
+and the audit found no
+change in its decisions.
+
+5
+00:00:13.587 --> 00:00:18.234
+How do you test for a failure when every
+assertion in the test suite is true?
+
+6
+00:00:18.966 --> 00:00:21.698
+Think of a system
+that recommends what to do next.
+
+7
+00:00:21.862 --> 00:00:25.250
+It can ask you a question,
+rank the choices, or stop.
+
+8
+00:00:25.401 --> 00:00:29.371
+Some rules have to stay fixed,
+even when feedback pours in.
+
+9
+00:00:29.560 --> 00:00:32.985
+So how much freedom should
+the software have to change its mind?
+
+10
+00:00:33.174 --> 00:00:36.323
+The study asks what that freedom buys,
+and what it costs.
+
+11
+00:00:36.848 --> 00:00:40.571
+First, fixed rules decide
+which options qualify.
+
+12
+00:00:40.747 --> 00:00:43.717
+A second set of rules
+assigns the starting scores,
+
+13
+00:00:43.742 --> 00:00:45.868
+before any learning comes into play.
+
+14
+00:00:46.118 --> 00:00:50.472
+Feedback can move each score
+up or down by at most 0.05.
+
+15
+00:00:50.636 --> 00:00:54.148
+Multiply everything by a hundred
+to make it easier to see.
+
+16
+00:00:54.311 --> 00:00:57.349
+Now each score can move
+by five points either way.
+
+17
+00:00:58.066 --> 00:01:00.637
+Suppose one choice
+starts 12 points ahead.
+
+18
+00:01:00.826 --> 00:01:03.632
+Give its rival every possible advantage.
+
+19
+00:01:03.821 --> 00:01:07.766
+Take five points away from the leader
+and give five to the other choice.
+
+20
+00:01:07.942 --> 00:01:11.664
+Ten points of the gap are gone,
+but the leader still wins by two.
+
+21
+00:01:11.840 --> 00:01:16.586
+If the original gap were exactly ten,
+the best the rival could do is tie.
+
+22
+00:01:17.066 --> 00:01:20.107
+Suppose the rule starts
+with the wrong option on top.
+
+23
+00:01:20.296 --> 00:01:22.607
+The same calculation still holds.
+
+24
+00:01:22.771 --> 00:01:25.556
+Even a lifetime of accurate
+feedback can't repair
+
+25
+00:01:25.581 --> 00:01:28.239
+a gap larger than twice the allowance.
+
+26
+00:01:28.415 --> 00:01:30.541
+This is a property of the ranking rule.
+
+27
+00:01:30.704 --> 00:01:34.819
+A cleverer way to learn inside
+those limits can't get around it.
+
+28
+00:01:35.299 --> 00:01:38.083
+To test the prediction,
+the study gives a bad option
+
+29
+00:01:38.108 --> 00:01:40.544
+a flood of fake success reports.
+
+30
+00:01:40.720 --> 00:01:42.870
+It starts 12 points behind the leader.
+
+31
+00:01:43.059 --> 00:01:46.509
+With the five-point limit in place,
+it never comes first.
+
+32
+00:01:46.636 --> 00:01:51.237
+An alternative without that limit picks
+that option more than half the time.
+
+33
+00:01:51.425 --> 00:01:56.022
+For a much narrower starting gap, even
+a limited update can change the winner.
+
+34
+00:01:56.732 --> 00:01:59.353
+Go back to those 76 passing tests.
+
+35
+00:01:59.542 --> 00:02:02.274
+One checked two things
+after a run of successes.
+
+36
+00:02:02.463 --> 00:02:04.712
+Had a stored value risen above zero?
+
+37
+00:02:04.901 --> 00:02:06.321
+Was it still within its limit?
+
+38
+00:02:06.497 --> 00:02:07.512
+Yes to both.
+
+39
+00:02:07.537 --> 00:02:11.408
+But after 1,500 successes,
+the value had barely moved.
+
+40
+00:02:11.584 --> 00:02:14.306
+Looking inside the code
+revealed a second step
+
+41
+00:02:14.331 --> 00:02:16.131
+that kept shrinking the update.
+
+42
+00:02:16.599 --> 00:02:18.304
+What should a correct update look like?
+
+43
+00:02:18.493 --> 00:02:21.970
+With the extra step removed,
+100 successes take
+
+44
+00:02:21.995 --> 00:02:24.925
+the value more than a quarter
+of the way to its limit.
+
+45
+00:02:25.114 --> 00:02:28.527
+It reaches that limit
+after 280 successes.
+
+46
+00:02:28.715 --> 00:02:30.767
+That gives us a much stronger test.
+
+47
+00:02:30.955 --> 00:02:34.071
+Check the size of the response
+at each milestone,
+
+48
+00:02:34.223 --> 00:02:35.961
+and the faulty version fails.
+
+49
+00:02:36.494 --> 00:02:39.165
+Fixing the code gives
+us a fairer contest.
+
+50
+00:02:39.341 --> 00:02:42.930
+Does the full system beat
+a simpler learner with exactly
+
+51
+00:02:42.955 --> 00:02:45.514
+the same limits in fresh simulations?
+
+52
+00:02:45.677 --> 00:02:49.895
+Give each one credit for its chance
+of success, or the value of stopping.
+
+53
+00:02:50.096 --> 00:02:53.323
+Subtract a small cost
+every time it asks a question.
+
+54
+00:02:53.499 --> 00:02:56.784
+A better prediction has to be
+worth the price of getting it.
+
+55
+00:02:57.532 --> 00:03:00.846
+The first comparison favored
+a simple moving average.
+
+56
+00:03:01.022 --> 00:03:03.485
+It keeps a running estimate
+from previous outcomes
+
+57
+00:03:03.510 --> 00:03:05.760
+for each situation and choice.
+
+58
+00:03:05.948 --> 00:03:09.547
+The gap was largest when the best
+choice depended on the situation.
+
+59
+00:03:09.723 --> 00:03:12.740
+To understand why
+the full system struggled,
+
+60
+00:03:12.953 --> 00:03:16.374
+look at what happened just before
+the scores reached the ranking rule.
+
+61
+00:03:16.832 --> 00:03:18.537
+Watch these three values.
+
+62
+00:03:18.726 --> 00:03:22.250
+They have different heights,
+but a shared downward shift
+
+63
+00:03:22.278 --> 00:03:24.775
+pushes them all below the lower limit.
+
+64
+00:03:24.951 --> 00:03:26.904
+After clipping, they're identical.
+
+65
+00:03:27.080 --> 00:03:30.656
+In the original full system,
+every correction hit the lower
+
+66
+00:03:30.681 --> 00:03:35.419
+limit in over 70% of episodes
+with several eligible actions.
+
+67
+00:03:35.607 --> 00:03:39.647
+Subtracting the average before
+clipping can preserve the differences.
+
+68
+00:03:40.120 --> 00:03:41.714
+Look at the top line first.
+
+69
+00:03:41.890 --> 00:03:44.511
+The repaired system beats the original,
+
+70
+00:03:44.712 --> 00:03:48.125
+and its entire confidence
+interval sits above zero.
+
+71
+00:03:48.313 --> 00:03:51.221
+But change the opponent
+to a simple learner that gives
+
+72
+00:03:51.246 --> 00:03:53.459
+less weight to older information.
+
+73
+00:03:53.647 --> 00:03:56.639
+Now the entire interval
+falls below zero.
+
+74
+00:03:56.828 --> 00:03:57.918
+The repair helped.
+
+75
+00:03:58.103 --> 00:04:01.858
+The simpler approach still made
+better decisions on this test.
+
+76
+00:04:02.599 --> 00:04:05.814
+Now make the same action
+best in every context.
+
+77
+00:04:06.002 --> 00:04:09.418
+A simple learner that pools
+information across contexts can use
+
+78
+00:04:09.443 --> 00:04:11.767
+far more feedback for each choice.
+
+79
+00:04:11.931 --> 00:04:16.136
+In this third comparison, the interval
+for the difference crosses zero.
+
+80
+00:04:16.324 --> 00:04:19.118
+The full system hasn't
+established a win,
+
+81
+00:04:19.332 --> 00:04:22.703
+and we haven't established
+that the two systems are equivalent.
+
+82
+00:04:23.199 --> 00:04:25.597
+There's one more test
+before adding a component.
+
+83
+00:04:25.773 --> 00:04:29.248
+Measure how much the combined
+system loses when you leave it out.
+
+84
+00:04:29.412 --> 00:04:33.372
+In a controlled simulation,
+a useful component passed this admission
+
+85
+00:04:33.397 --> 00:04:35.845
+rule about 83% of the time.
+
+86
+00:04:36.033 --> 00:04:37.788
+Put a near copy beside it,
+
+87
+00:04:38.001 --> 00:04:41.558
+and the chance of admitting
+even one of them fell to 2%.
+
+88
+00:04:42.020 --> 00:04:43.985
+Each component can cover for the other.
+
+89
+00:04:44.161 --> 00:04:47.512
+Removing either one makes
+almost no difference,
+
+90
+00:04:47.688 --> 00:04:50.520
+even though the information
+they share is valuable.
+
+91
+00:04:50.696 --> 00:04:54.332
+Try removing the pair together
+before calling them useless.
+
+92
+00:04:54.495 --> 00:04:57.549
+The study measures
+this failure in generated data.
+
+93
+00:04:57.725 --> 00:05:01.109
+It doesn't establish that an optional
+component should be deployed.
+
+94
+00:05:01.866 --> 00:05:04.771
+The project gives you
+a proof about score gaps,
+
+95
+00:05:04.923 --> 00:05:08.026
+a software test that catches
+a silent failure,
+
+96
+00:05:08.264 --> 00:05:10.898
+and an empirical comparison
+with simpler learners.
+
+97
+00:05:11.061 --> 00:05:13.447
+The repository separates those checks.
+
+98
+00:05:13.623 --> 00:05:15.279
+Start with the update trace,
+
+99
+00:05:15.442 --> 00:05:18.299
+then read the two comparisons
+in the revision table.
+
+100
+00:05:18.487 --> 00:05:20.269
+Ask what the system guarantees,
+
+101
+00:05:20.294 --> 00:05:23.765
+what the code actually does,
+and which decisions got better.
 
-00:00:02.178 --> 00:00:06.265
-Then the system received fifteen
-hundred straight reports of success.
-
-00:00:06.374 --> 00:00:09.793
-How many decisions changed
-in the audit? Zero.
-
-00:00:09.913 --> 00:00:13.493
-The code was updating a number,
-just as the tests required.
-
-00:00:13.589 --> 00:00:18.221
-The change was so small that the learner
-barely used the room it had been given.
-
-00:00:19.078 --> 00:00:21.272
-Here's why the size of a change matters.
-
-00:00:21.355 --> 00:00:23.004
-Start with two options.
-
-00:00:23.100 --> 00:00:26.556
-A fixed rule gives the first
-a lead of twelve hundredths.
-
-00:00:26.640 --> 00:00:29.303
-Learning can lower the first
-score by five hundredths and
-
-00:00:29.313 --> 00:00:32.274
-raise the second by just as much.
-
-00:00:32.345 --> 00:00:36.049
-Now move both scores toward each
-other as far as the rule allows.
-
-00:00:36.945 --> 00:00:40.240
-The first option still
-leads by two hundredths.
-
-00:00:40.348 --> 00:00:43.148
-That remaining gap is
-a guarantee as long as
-
-00:00:43.158 --> 00:00:46.094
-the fixed scores themselves
-don't depend on learning.
-
-00:00:46.190 --> 00:00:49.472
-Now move the starting
-lead down to a tenth.
-
-00:00:49.568 --> 00:00:53.123
-At that exact boundary the
-adjustments can produce a tie.
-
-00:00:53.207 --> 00:00:55.747
-Move a little lower and
-the order can reverse.
-
-00:00:56.599 --> 00:01:01.020
-That sounds reassuring until we discover
-a mistake in the original rule.
-
-00:01:01.116 --> 00:01:05.216
-Put the better option in second
-place, and restore the larger gap.
-
-00:01:05.299 --> 00:01:08.223
-Even perfect feedback
-can't move it into first.
-
-00:01:08.319 --> 00:01:11.168
-The same limit that protects
-a good decision also
-
-00:01:11.178 --> 00:01:13.978
-locks in a sufficiently large error.
-
-00:01:14.832 --> 00:01:17.323
-We can see the distinction
-in the simulation.
-
-00:01:17.419 --> 00:01:19.798
-With the larger gap, the bounded learner
-
-00:01:19.808 --> 00:01:22.533
-never picked the target
-of the false reports.
-
-00:01:22.642 --> 00:01:26.209
-A different learner picked it
-more than eight hundred times.
-
-00:01:26.305 --> 00:01:30.095
-Move inside the protected range,
-and the target can win again.
-
-00:01:30.204 --> 00:01:33.462
-The bound tells us exactly
-where its promise ends.
-
-00:01:34.332 --> 00:01:36.216
-Now return to the silent update.
-
-00:01:36.300 --> 00:01:40.486
-The old check asked whether a value
-changed and stayed within bounds.
-
-00:01:40.595 --> 00:01:44.075
-It did both. Applying a
-retention factor twice held the
-
-00:01:44.085 --> 00:01:48.853
-value below one percent of its
-allowance after all those successes.
-
-00:01:48.949 --> 00:01:52.962
-A stronger test would check the amount
-of change against a predicted value.
-
-00:01:53.832 --> 00:01:57.536
-There's a second way for useful
-information to disappear.
-
-00:01:57.632 --> 00:01:59.850
-Start with three different corrections.
-
-00:01:59.934 --> 00:02:02.090
-Give them all the same downward shift.
-
-00:02:02.186 --> 00:02:03.996
-Their differences haven't changed.
-
-00:02:04.092 --> 00:02:07.164
-But once we trim each one
-to the allowed range,
-
-00:02:07.261 --> 00:02:10.085
-all three can land on
-the same lower limit.
-
-00:02:10.194 --> 00:02:11.471
-Watch the bars flatten.
-
-00:02:12.366 --> 00:02:15.983
-Take away the average correction
-before trimming the values.
-
-00:02:16.103 --> 00:02:20.537
-The common shift disappears, and
-the differences are visible again.
-
-00:02:20.633 --> 00:02:24.992
-That matters because the original
-system hit the lower limit on every
-
-00:02:25.002 --> 00:02:29.770
-option in more than seventy percent of
-simulated episodes with several choices.
-
-00:02:29.853 --> 00:02:34.448
-Does recovering the differences make
-it better than a simple alternative?
-
-00:02:35.299 --> 00:02:38.767
-Let's compare the full system
-with a simple moving average.
-
-00:02:38.876 --> 00:02:41.762
-The scores include the
-cost of asking questions.
-
-00:02:41.846 --> 00:02:45.958
-A point to the left of zero
-means the full system did worse.
-
-00:02:46.054 --> 00:02:49.980
-In the first experiment the
-entire interval is to the left.
-
-00:02:50.089 --> 00:02:52.554
-Now we have a baseline
-for judging the repair.
-
-00:02:53.399 --> 00:02:55.023
-Switch to the revised version.
-
-00:02:55.119 --> 00:03:00.246
-Against the old system, it gains just over
-two hundredths in expected net utility.
-
-00:03:00.330 --> 00:03:02.300
-Change only the comparison,
-
-00:03:02.397 --> 00:03:06.013
-this time to a simple learner
-that discounts older evidence.
-
-00:03:06.122 --> 00:03:09.120
-The interval moves to
-the other side of zero.
-
-00:03:09.228 --> 00:03:12.053
-Improving on the old code
-was the easier test.
-
-00:03:12.887 --> 00:03:17.308
-In the last experiment the
-simulated users share preferences.
-
-00:03:17.416 --> 00:03:19.969
-A simple learner can pool their reports.
-
-00:03:20.090 --> 00:03:22.865
-Here the interval for the
-difference crosses zero.
-
-00:03:22.961 --> 00:03:25.291
-The study leaves the ordering uncertain.
-
-00:03:25.399 --> 00:03:27.914
-That's a different outcome
-from the clear losses in the
-
-00:03:27.924 --> 00:03:30.922
-earlier comparisons, and
-worth keeping separate.
-
-00:03:31.799 --> 00:03:33.374
-There's one last surprise.
-
-00:03:33.482 --> 00:03:37.854
-Suppose we judge a component by how much
-the system gets worse when we remove it.
-
-00:03:37.950 --> 00:03:41.864
-On its own, a useful component
-often passes that test.
-
-00:03:41.972 --> 00:03:43.658
-Put a near copy beside it.
-
-00:03:43.754 --> 00:03:49.042
-Removing one now leaves almost the same
-information available from the other.
-
-00:03:49.899 --> 00:03:53.949
-The admission rate drops from more than
-eighty percent to just two percent.
-
-00:03:54.057 --> 00:03:58.380
-That drop tells us why removing components
-one at a time can be misleading.
-
-00:03:58.488 --> 00:04:01.053
-Two useful components can
-cover for each other.
-
-00:04:01.137 --> 00:04:03.664
-A natural follow up would
-remove them together and
-
-00:04:03.674 --> 00:04:05.818
-check how much the prediction changes.
-
-00:04:06.666 --> 00:04:09.589
-I'd take three checks back
-to the original test suite.
-
-00:04:09.685 --> 00:04:12.634
-Measure the size of an update
-after a known history.
-
-00:04:12.742 --> 00:04:16.768
-Try the ranking guarantee with
-the wrong option in first place.
-
-00:04:16.876 --> 00:04:20.778
-And compare the repaired system with
-a simple learner under the same cap.
-
-00:04:20.874 --> 00:04:23.661
-The evidence here comes from simulations,
-
-00:04:23.671 --> 00:04:27.139
-and no optional component earned
-admission for deployment.

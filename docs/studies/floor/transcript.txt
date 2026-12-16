@@ -1,0 +1,51 @@
+How 15 Methods Shared a Blind Spot in Mushroom Photos
+A False Floor: Refuting Our Own Information-Limit Claim in a Lethal Identification Task
+Patrick Iben
+
+00:00  Can the Data Set a Limit?
+How many methods have to fail before you'd call a problem impossible? In an earlier study of mushroom photographs, about fifteen approaches ran into trouble. The conclusion was that the photographs themselves lacked enough information. The next study asked a different question. What did all those methods have in common?
+
+00:18  What Was the Mistake?
+Every one of those methods had inherited a decision made much earlier. Before the classifier saw anything, the same image model had already turned pixels into a list of numbers. Imagine testing fifteen readers on the same blurry photocopy. Even if every reader misses the same word, what have you learned about the original page?
+
+00:41  One Error Matters More
+The task made one kind of error especially costly. Among images labeled as deadly specimens, how many did the system wrongly clear as edible? The easy way to get zero is to clear nothing. So we have to track a second number, the fraction of the edible class that the system lets through.
+
+01:00  An Old Count Becomes a Benchmark
+The old comparison involved field mushrooms and destroying angels. On the split behind the claim, the rule cleared 7 of 81 deadly specimens. That's nearly 9% on that split. The figure near 5% came from a broader summary. To challenge the claim fairly, the paper went back to the actual count.
+
+01:20  How Low Would Be Low Enough?
+Seven errors is a small count. Repeat the experiment and the rate could easily change. A one-sided, 95% confidence limit puts the low end at just over 4%. Here's the challenge for a new method. Get its upper limit below that line, while still clearing at least the same share of edible examples.
+
+01:41  Changing What the Classifier Sees
+This time, change the model that turns a photograph into numbers. That's the encoder. Each one sees the same split of the photographs, 70% for training and 30% for testing. Use only the training data to compress those numbers into 48 dimensions. Then train 12 small networks and combine their predictions.
+
+02:04  How to Compare at the Same Yield
+There's a catch when you compare error rates. A system can look safer just by refusing more cases. So for each test split, set the cutoff to clear 80% of the edible examples. The deadly examples play no role in choosing it. That beats the earlier rule on yield for this comparison, without promising the same yield on a fresh batch.
+
+02:26  The Counterexample Came from Another Pair
+The decisive test came from a different pair of species. Honey mushrooms on one side, deadly Galerina on the other. With the new encoder, each of ten test splits gave the same result. Zero false clearances in 150 deadly examples. That puts the upper limit for one split at about 2%, well below the earlier benchmark.
+
+02:48  Why Ten Zeros Still Mean Uncertainty
+Why count just one split? Because the same photograph can turn up in several of them. Ten perfect runs don't give you 1,500 independent examples. Suppose the system makes this mistake 2% of the time. Over 150 independent cases, there's still about a one in twenty chance of seeing no errors at all.
+
+03:08  How Many Chances Were There to Win?
+There's another way a perfect score can fool us. Try enough models and sooner or later one may get lucky. Adjust for six encoders and the upper limit still beats the benchmark. Count 15 comparisons and it just makes it. At 30 it crosses the line. The study hadn't settled in advance how many comparisons to count.
+
+03:28  Return to the Original Pair
+What about the very comparison that started this? On the original pair the worst split produced two errors. Both confidence limits round to 4.1%. Keep another digit and the challenger's upper limit is actually higher. The ten split result leaves the narrower claim about that pair unresolved.
+
+03:49  A Second Analysis, with a Different Status
+There was a second test on the original pair. This time each of 500 destroying angels got one prediction from a model trained without that example. None was cleared. Two reasons to keep this result separate. The test was added after seeing the first results, and the models shared much of their training data.
+
+04:08  Why Leave Out a Perfect Score?
+Two specialist models reached a perfect ranking score in the reported comparison. Why leave them out of the main argument? They had learned from species labels and a source that also supplied evaluation images. An audit found 95 matching identifiers among the recovered images on the original pair. That establishes overlap, without telling us whether a model memorized anything.
+
+04:33  How Much Did the Original Process Discard?
+Even the earlier encoder improved when the analysis kept more dimensions. On the honey mushroom comparison, its average error fell from 3.5% to under two. Across the wider study, the newer model had lower average error on all 21 pairs. Some species recur, and some samples are tiny. Those aren't independent refutations.
+
+04:56  What Changed in the Science?
+The useful correction is about where to put the limit. A stubborn error can tell you a great deal about the system you tested and very little about every possible use of the original data. The paper tests a claim on sampled photographs. No part of this analysis can establish that a mushroom is safe to eat.
+
+05:16  Read the Record in Both Directions
+To follow the argument, find the original count in the current preprint, then look at the species names beside each new count. Check the yield, the number of independent examples, and how many alternatives were tried. Before accepting an impossible result in your own field, ask what every unsuccessful attempt had in common.

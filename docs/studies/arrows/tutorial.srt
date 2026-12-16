@@ -1,418 +1,503 @@
 1
-00:00:00,087 --> 00:00:03,963
-Imagine you can support just one
-of three units in a network.
+00:00:00,407 --> 00:00:02,260
+In the summer of 2023,
 
 2
-00:00:04,059 --> 00:00:06,723
-The middle unit has the
-biggest problem right now.
+00:00:02,337 --> 00:00:06,146
+smoke from Canadian wildfires
+crossed national borders.
 
 3
-00:00:06,819 --> 00:00:10,424
-The one on the left looks
-quiet, but its problems travel.
+00:00:06,372 --> 00:00:08,473
+Flight delays can cross borders too.
 
 4
-00:00:10,532 --> 00:00:14,483
-If you want to limit the next wave of
-disruption, which one should you choose?
+00:00:08,649 --> 00:00:12,223
+Measure how closely linked
+the places in each network were,
 
 5
-00:00:14,579 --> 00:00:16,686
-Let's keep both possibilities in view.
+00:00:12,436 --> 00:00:14,946
+and the two scores look
+remarkably similar.
 
 6
-00:00:17,532 --> 00:00:18,884
-Select current burden.
+00:00:15,134 --> 00:00:18,696
+So why did the same strategy cut
+losses in the smoke simulation,
 
 7
-00:00:18,968 --> 00:00:21,508
-The middle unit stands out immediately.
+00:00:18,934 --> 00:00:21,637
+yet do almost nothing for flight delays?
 
 8
-00:00:21,604 --> 00:00:25,419
-A response based on current damage
-would give it the most attention,
+00:00:22,353 --> 00:00:26,435
+Imagine you have enough support
+to reinforce one part of a network.
 
 9
-00:00:25,540 --> 00:00:28,476
-and that can make perfect
-sense for immediate relief.
+00:00:26,611 --> 00:00:29,120
+You could put it where
+the damage is greatest today.
 
 10
-00:00:28,572 --> 00:00:30,765
-Our question asks for something different.
+00:00:29,309 --> 00:00:32,016
+Or you could look for the place
+sending trouble elsewhere.
 
 11
-00:00:30,886 --> 00:00:35,258
-How far could a change at each unit travel
-through the network in the next step?
+00:00:32,192 --> 00:00:33,724
+Those are different objectives.
 
 12
-00:00:36,161 --> 00:00:37,798
-Follow the arrows from the left.
+00:00:33,913 --> 00:00:37,883
+This paper asks about limiting
+the total cascade over time,
 
 13
-00:00:37,881 --> 00:00:41,040
-Eight units of influence
-go out, and two come back.
+00:00:38,083 --> 00:00:41,418
+which can pull resources away
+from the most visible loss.
 
 14
-00:00:41,136 --> 00:00:43,280
-That leaves a net export of six.
+00:00:41,887 --> 00:00:45,834
+To test the idea, the study
+draws on two financial crises,
 
 15
-00:00:43,376 --> 00:00:47,810
-The most affected unit and the largest
-net exporter are different here.
+00:00:45,859 --> 00:00:50,362
+two disease outbreaks, wildfire smoke,
+flight delays, and conflict.
 
 16
-00:00:47,894 --> 00:00:51,411
-We're using simple arrow
-weights to build intuition
+00:00:50,550 --> 00:00:53,319
+Each gives us a history
+of how trouble spread.
 
 17
-00:00:51,421 --> 00:00:54,741
-before looking at how the
-study estimated transmission.
+00:00:53,496 --> 00:00:55,649
+What we don't have is a second history
 
 18
-00:00:55,599 --> 00:00:59,191
-Try reversing every arrow
-without changing its weight.
+00:00:55,674 --> 00:00:58,233
+where someone spent
+the same budget differently.
 
 19
-00:00:59,287 --> 00:01:02,248
-The total amount of traffic
-is exactly the same,
+00:00:58,421 --> 00:01:00,902
+That's the question
+the simulations take on.
 
 20
-00:01:02,443 --> 00:01:05,218
-yet the left unit has
-become a net receiver.
+00:01:01,632 --> 00:01:04,847
+Take eight stock markets
+around the financial crisis.
 
 21
-00:01:05,314 --> 00:01:08,485
-A single number describing how
-much the network is connected
+00:01:05,048 --> 00:01:08,387
+For each week, keep the size
+of each market's loss.
 
 22
-00:01:08,495 --> 00:01:11,122
-couldn't have warned us
-about that reversal.
+00:01:08,551 --> 00:01:10,565
+If it gained, record a zero.
 
 23
-00:01:11,230 --> 00:01:13,448
-It lost the information about direction.
+00:01:10,741 --> 00:01:15,234
+Now ask how well last week's losses
+across all eight markets predict
 
 24
-00:01:14,287 --> 00:01:18,658
-Return to the original direction
-and move halfway toward symmetry.
+00:01:15,259 --> 00:01:17,545
+this week's loss in any one of them.
 
 25
-00:01:18,730 --> 00:01:21,616
-On each link, transfer half the distance
+00:01:17,721 --> 00:01:22,112
+The model allows a loss in one
+market to amplify trouble in another,
 
 26
-00:01:21,626 --> 00:01:24,364
-toward the average of the
-two opposing weights.
+00:01:22,276 --> 00:01:25,239
+but rules out a protective
+effect between markets.
 
 27
-00:01:24,460 --> 00:01:26,282
-The total stays fixed again.
+00:01:25,687 --> 00:01:28,171
+Even a good forecast leaves surprises.
 
 28
-00:01:26,378 --> 00:01:29,388
-Our left unit still exports
-more than it receives,
+00:01:28,360 --> 00:01:31,565
+The next step asks how much
+of the uncertainty in one
 
 29
-00:01:29,398 --> 00:01:31,889
-but its net advantage
-has been cut in half.
+00:01:31,590 --> 00:01:35,634
+market's forecast can be attributed
+to shocks in each of the others.
 
 30
-00:01:32,753 --> 00:01:37,942
-Go all the way. Every pair now sends
-the same amount in both directions.
+00:01:35,810 --> 00:01:38,580
+Read across a row to see
+what a market receives.
 
 31
-00:01:38,050 --> 00:01:42,137
-The network is still connected,
-and a disturbance can still move.
+00:01:38,756 --> 00:01:41,058
+Read down its column to see how much
 
 32
-00:01:42,233 --> 00:01:45,702
-But there's no unique net
-exporter left in this example.
+00:01:41,083 --> 00:01:44,776
+that market contributes
+to everyone else's uncertainty.
 
 33
-00:01:45,798 --> 00:01:48,251
-If a strategy relied on that distinction,
+00:01:45,253 --> 00:01:48,728
+Imagine folding this table
+across its diagonal.
 
 34
-00:01:48,335 --> 00:01:51,271
-we'd expect its special advantage to fade.
+00:01:48,904 --> 00:01:53,803
+Matching entries tell us how much goes
+each way between the same two markets.
 
 35
-00:01:52,132 --> 00:01:55,217
-In the paper, arrows aren't
-supplied with the data.
+00:01:53,991 --> 00:01:58,048
+If we only add up the entries away from
+the diagonal, both directions count.
 
 36
-00:01:55,325 --> 00:01:58,273
-The researchers fit a
-model of how changes at
+00:01:58,236 --> 00:02:02,493
+Subtract what a market receives
+from what it sends and we can finally
 
 37
-00:01:58,283 --> 00:02:01,294
-one unit predict later
-changes across the system.
+00:02:02,518 --> 00:02:04,875
+distinguish a source from a receiver.
 
 38
-00:02:01,402 --> 00:02:04,041
-Then they ask how much
-of each unit's forecast
+00:02:05,611 --> 00:02:08,381
+Here's the consequence
+in a small illustration.
 
 39
-00:02:04,051 --> 00:02:06,999
-uncertainty comes from shocks elsewhere.
+00:02:08,582 --> 00:02:11,846
+The place on the left sends
+eight units and gets two back.
 
 40
-00:02:07,095 --> 00:02:11,281
-That extra step matters when you compare
-the paper with our three node example.
+00:02:12,022 --> 00:02:13,492
+Reverse every link.
 
 41
-00:02:12,132 --> 00:02:15,266
-Now compare two policies
-using the fitted system.
+00:02:13,668 --> 00:02:16,772
+Same total weight, same current damage,
 
 42
-00:02:15,375 --> 00:02:17,927
-One directs support according to damage.
+00:02:16,923 --> 00:02:19,953
+and the former sender now
+receives more than it sends.
 
 43
-00:02:18,036 --> 00:02:20,997
-The other targets the
-estimated transmitter.
+00:02:20,141 --> 00:02:23,616
+The paper estimates direction
+from forecast errors.
 
 44
-00:02:21,080 --> 00:02:24,833
-You can have a highly connected system
-where those choices are similar
+00:02:23,792 --> 00:02:27,362
+The simple drawing explains why
+we need that extra information.
 
 45
-00:02:24,843 --> 00:02:28,051
-because the same unit stands
-out for both reasons.
+00:02:27,832 --> 00:02:30,726
+Now take the fitted
+system into a simulation.
 
 46
-00:02:28,160 --> 00:02:31,913
-In that case, learning the
-direction may buy you very little.
+00:02:30,914 --> 00:02:35,330
+Scale its tendency to grow
+so a shock can build into a cascade.
 
 47
-00:02:32,790 --> 00:02:35,973
-Here's the stronger test.
-Take the fitted dynamics
+00:02:35,518 --> 00:02:37,731
+Give the two policies the same budget
 
 48
-00:02:35,983 --> 00:02:39,551
-toward their symmetric version
-and run the comparisons again.
+00:02:37,770 --> 00:02:40,874
+at each step and compare
+both with doing nothing.
 
 49
-00:02:39,647 --> 00:02:42,397
-It's important to recalculate performance.
+00:02:41,038 --> 00:02:43,711
+A reduction of 10% means the modeled
 
 50
-00:02:42,493 --> 00:02:45,540
-Just making the diagram look
-balanced wouldn't tell us
+00:02:43,736 --> 00:02:47,367
+cascade was a tenth smaller
+than the one without intervention.
 
 51
-00:02:45,550 --> 00:02:48,672
-whether the original improvement
-depended on direction.
+00:02:47,832 --> 00:02:50,478
+Which markets sent more risk
+than they received?
 
 52
-00:02:48,756 --> 00:02:53,400
-Even with total weight held fixed, the
-paths through the network can change.
+00:02:50,642 --> 00:02:52,780
+In the equity model, there were four.
 
 53
-00:02:54,266 --> 00:02:56,694
-The paper gives us a useful pair of cases.
+00:02:52,956 --> 00:02:57,099
+The United States, Germany,
+the United Kingdom, and Brazil.
 
 54
-00:02:56,790 --> 00:02:59,702
-Look at wildfire smoke and flight delays.
+00:02:57,275 --> 00:02:59,750
+Sharing support among those four reduced
 
 55
-00:02:59,773 --> 00:03:02,473
-In both, a large share of forecast
+00:02:59,775 --> 00:03:02,867
+the simulated loss by about 42%.
 
 56
-00:03:02,483 --> 00:03:05,382
-uncertainty comes from
-elsewhere in the network.
+00:03:03,055 --> 00:03:08,164
+Prioritizing the hardest hit
+markets increased the loss by 7%.
 
 57
-00:03:05,466 --> 00:03:07,189
-The two percentages are close.
+00:03:08,352 --> 00:03:11,810
+That's a gap of 49 percentage points
+on the same budget.
 
 58
-00:03:07,298 --> 00:03:10,123
-If that single number could
-tell us when to act upstream,
+00:03:12,532 --> 00:03:14,955
+What would it take
+to erase that advantage?
 
 59
-00:03:10,219 --> 00:03:13,514
-we'd expect much the same
-result in both cases.
+00:03:15,144 --> 00:03:17,876
+Take the two links
+between each pair of markets.
 
 60
-00:03:14,366 --> 00:03:15,854
-Start with the smoke model.
+00:03:18,065 --> 00:03:21,787
+Bring their strengths closer
+together, a little at a time,
 
 61
-00:03:15,937 --> 00:03:19,319
-Directing support toward the
-estimated transmitter reduced
+00:03:22,000 --> 00:03:25,166
+while holding the network's
+overall growth rate fixed.
 
 62
-00:03:19,329 --> 00:03:22,289
-the simulated cascade
-by about ten percent.
+00:03:25,354 --> 00:03:29,126
+By the time every pair sends
+equally in both directions,
 
 63
-00:03:22,385 --> 00:03:25,062
-Responding to damage
-reduced it by about four.
+00:03:29,253 --> 00:03:30,673
+the result has flipped.
 
 64
-00:03:25,158 --> 00:03:28,775
-The uncertainty interval for
-the advantage includes zero.
+00:03:30,849 --> 00:03:35,978
+The rule that started 49 points
+ahead now trails by 23.
 
 65
-00:03:28,871 --> 00:03:32,970
-And in the flight model, both policies
-stayed close to the baseline.
+00:03:36,466 --> 00:03:38,876
+Now compare smoke with flight delays.
 
 66
-00:03:33,832 --> 00:03:35,518
-Before looking at the outcomes,
+00:03:39,015 --> 00:03:42,257
+In the smoke network,
+other places accounted for roughly
 
 67
-00:03:35,528 --> 00:03:38,984
-the study committed to
-predictions about new settings.
+00:03:42,282 --> 00:03:45,300
+82% of forecast uncertainty.
 
 68
-00:03:39,080 --> 00:03:42,177
-Look at the full scorecard
-for the five outside tests.
+00:03:45,537 --> 00:03:47,676
+For flights it was 77.
 
 69
-00:03:42,273 --> 00:03:46,434
-Two predictions held up, one
-needed refinement, and two failed.
+00:03:47,864 --> 00:03:49,260
+The difference was direction.
 
 70
-00:03:46,530 --> 00:03:49,627
-Keeping the misses visible
-tells us how hard it is
+00:03:49,411 --> 00:03:54,099
+In the smoke simulation, supporting
+net senders cut losses by about 10%,
 
 71
-00:03:49,637 --> 00:03:53,551
-to guess the structure of an
-unfamiliar network in advance.
+00:03:54,164 --> 00:03:56,847
+compared with 4% for the reactive rule.
 
 72
-00:03:54,461 --> 00:03:56,481
-Flight delays are worth another look.
+00:03:57,047 --> 00:04:00,782
+Flight delays flowed
+both ways almost equally.
 
 73
-00:03:56,577 --> 00:03:59,860
-The prediction called for a
-source that would stand apart.
+00:04:00,946 --> 00:04:02,535
+Neither rule helped much.
 
 74
-00:03:59,968 --> 00:04:03,610
-Instead, the fitted network
-came out nearly symmetric.
+00:04:02,999 --> 00:04:04,902
+How much does the choice
+of dates matter?
 
 75
-00:04:03,731 --> 00:04:07,966
-That's a failed prediction, even if we
-can explain it after seeing the data.
+00:04:05,078 --> 00:04:07,801
+To find out, the study draws new samples
 
 76
-00:04:08,100 --> 00:04:12,583
-For influenza, the transmitter
-and the loudest unit coincided.
+00:04:07,826 --> 00:04:11,016
+in blocks, so neighboring
+observations stay together.
 
 77
-00:04:12,691 --> 00:04:14,823
-That changes the comparison itself.
+00:04:11,204 --> 00:04:13,197
+Only the equity and held-out COVID
 
 78
-00:04:15,699 --> 00:04:18,623
-You may also see five out
-of seven in the paper.
+00:04:13,222 --> 00:04:16,759
+results kept a clear advantage
+in the reported intervals.
 
 79
-00:04:18,731 --> 00:04:20,021
-That's a different question.
+00:04:16,984 --> 00:04:20,199
+For smoke, the interval
+allows either rule to win.
 
 80
-00:04:20,105 --> 00:04:22,607
-It asks how often the analysis recovered a
+00:04:20,388 --> 00:04:24,205
+A striking example can still
+leave the policy choice uncertain.
 
 81
-00:04:22,617 --> 00:04:25,863
-historical origin across
-the seven networks.
+00:04:24,932 --> 00:04:28,556
+The project records predictions
+for five new settings.
 
 82
-00:04:25,971 --> 00:04:29,909
-It would be a mistake to describe
-that fraction as the success rate
+00:04:28,744 --> 00:04:33,482
+The Asian currency crisis and wildfire
+smoke fit the predictions.
 
 83
-00:04:29,919 --> 00:04:34,328
-of the advance predictions, or as evidence
-that an intervention worked in practice.
+00:04:33,695 --> 00:04:35,957
+Flight delays and conflict did not.
 
 84
-00:04:35,187 --> 00:04:37,157
-Go back to the three units.
+00:04:36,133 --> 00:04:38,704
+Influenza taught a different lesson.
 
 85
-00:04:37,241 --> 00:04:40,251
-Imagine that our goal changes
-from limiting tomorrow's
+00:04:38,880 --> 00:04:41,328
+When the main transmitter
+is also the worst hit,
 
 86
-00:04:40,261 --> 00:04:42,987
-disruption to relieving today's burden.
+00:04:41,380 --> 00:04:43,791
+both rules can point to the same place.
 
 87
-00:04:43,070 --> 00:04:46,811
-We can change our decision
-without changing a single arrow.
+00:04:43,967 --> 00:04:46,596
+The analysis needed
+that extra condition.
 
 88
-00:04:46,907 --> 00:04:50,239
-Before acting on a network
-diagram, name the outcome,
+00:04:47,066 --> 00:04:50,095
+You'll also see five
+successes in seven networks.
 
 89
-00:04:50,422 --> 00:04:54,905
-hold the budget fixed, and find a case
-where the proposed policy could lose.
+00:04:50,271 --> 00:04:53,734
+That's a retrospective check
+of whether the estimated transmitter
+
+90
+00:04:53,774 --> 00:04:56,395
+matched a proposed historical origin.
+
+91
+00:04:56,571 --> 00:04:59,055
+It's separate from the five
+written predictions,
+
+92
+00:04:59,194 --> 00:05:02,508
+which lack independent
+timestamps from before analysis.
+
+93
+00:05:02,672 --> 00:05:05,073
+Neither count can tell us
+what would have happened
+
+94
+00:05:05,098 --> 00:05:06,935
+if someone had actually intervened.
+
+95
+00:05:07,387 --> 00:05:09,129
+What happens if the source moves?
+
+96
+00:05:09,268 --> 00:05:13,077
+In the COVID data, eight different
+states led at least once.
+
+97
+00:05:13,216 --> 00:05:15,579
+In 18 of the 25 time windows,
+
+98
+00:05:15,604 --> 00:05:18,956
+the leader differed from the one
+picked over the full period.
+
+99
+00:05:19,119 --> 00:05:21,765
+In a separate simulation
+with a changing network,
+
+100
+00:05:21,966 --> 00:05:25,993
+updating the target roughly
+tripled the reduction in losses.
+
+101
+00:05:26,699 --> 00:05:28,654
+The repository includes the weekly
+
+102
+00:05:28,679 --> 00:05:32,996
+equity data and a script that takes
+them through the headline comparison.
+
+103
+00:05:33,159 --> 00:05:35,585
+Try tracing the United
+States from its row
+
+104
+00:05:35,610 --> 00:05:38,293
+and column to the two policy results.
+
+105
+00:05:38,481 --> 00:05:40,496
+Before using the same
+argument elsewhere,
+
+106
+00:05:40,672 --> 00:05:43,085
+check whether a distinct sender exists,
+
+107
+00:05:43,110 --> 00:05:45,421
+whether the estimate holds up over time,
+
+108
+00:05:45,622 --> 00:05:48,313
+and what your intervention
+is meant to achieve.
+
