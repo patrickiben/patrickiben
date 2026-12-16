@@ -28,9 +28,15 @@ The [earlier construction at a = 1/250](https://github.com/patrickiben/joyce-g2-
 
 ## Clinical biostatistics
 
+**[Watch the Trial Biostatistics Toolkit tutorial · 44:59](https://youtu.be/I_MxxyBEbjA)** · [Search the transcript](https://patrickiben.github.io/patrickiben/biostatistics/) · [Open the toolkit](https://patrickiben.github.io/biometrics-ai-portfolio/) · [Guide and practice files](https://github.com/patrickiben/biometrics-ai-portfolio/releases/tag/phase-i-to-iv-tutorial)
+
+Three of four participants finished a cohort. How could a table show 100% completion? Check the denominator by hand, then follow worked examples from Phase I to IV, including repeated doses, treatment response, survival and postmarketing follow-up.
+
+<a href="https://youtu.be/I_MxxyBEbjA"><img src="https://raw.githubusercontent.com/patrickiben/patrickiben/main/docs/biostatistics/cover.png" alt="Watch Trial Biostatistics Toolkit, Phase I to IV, on YouTube with English captions" width="560"></a>
+
 I have 12 years of experience in mathematical and computational research and seven in clinical biostatistics, with a focus on early-phase pharmacology, pharmacokinetics and CDISC analysis datasets.
 
-[Follow a synthetic crossover study](https://patrickiben.github.io/biometrics-ai-portfolio/study/) from randomization to analysis and reporting. Then [see which errors the quality checks catch](https://patrickiben.github.io/biometrics-ai-portfolio/validation_harness/) or [browse the full toolkit](https://patrickiben.github.io/biometrics-ai-portfolio/). These examples are for teaching and evaluation.
+[Follow a synthetic crossover study](https://patrickiben.github.io/biometrics-ai-portfolio/study/) from randomization to analysis and reporting. Then [see which errors the quality checks catch](https://patrickiben.github.io/biometrics-ai-portfolio/validation_harness/). These examples are for teaching and evaluation.
 
 ## Video tutorials
 
@@ -39,6 +45,7 @@ Choose a project for the code, a video for the walkthrough, or a PDF for the pri
 | Project | Try it |
 | :--- | :--- |
 | **[G₂ geometry](https://github.com/patrickiben/joyce-g2-a300)** · How small is small enough on a Joyce manifold? | [Video](https://youtu.be/dUPDVfj7xZI) · [Demo](https://patrickiben.github.io/patrickiben/g2/) · [Lab](https://patrickiben.github.io/patrickiben/g2/tutorial/lab.html#sec-sandbox) · [PDF](https://github.com/patrickiben/joyce-g2-a300/blob/main/education/G2_A300_Companion.pdf) |
+| **[Trial Biostatistics Toolkit](https://github.com/patrickiben/biometrics-ai-portfolio)** · How can three of four become 100%? | [Video](https://youtu.be/I_MxxyBEbjA) · [App](https://patrickiben.github.io/biometrics-ai-portfolio/) · [Practice files](https://github.com/patrickiben/biometrics-ai-portfolio/releases/tag/phase-i-to-iv-tutorial) |
 | **[Stellarator](https://github.com/patrickiben/stellarator-mhd-cap)** · Do both ripples survive the error bounds? | [Video](https://youtu.be/GJ5-mfIPD3U) · [Demo](https://patrickiben.github.io/stellarator-mhd-cap/) · [PDF](https://github.com/patrickiben/stellarator-mhd-cap/blob/main/education/teaching/Stellarator_JMP_Companion.pdf) |
 | **[CellGemma](https://github.com/patrickiben/cellgemma-matching-bounds)** · Can wrong donor matches leave all decisions intact? | [Video](https://youtu.be/mqsvwC9OHnc) · [Demo](https://patrickiben.github.io/cellgemma-matching-bounds/education/CellGemma_Interactive_Lab.html) · [PDF](https://github.com/patrickiben/cellgemma-matching-bounds/blob/main/education/CellGemma_Companion.pdf) |
 | **[Clinical trials](https://github.com/patrickiben/crt-design-demo)** · Can spillover reverse a result? | [Video](https://youtu.be/4LwNf_aYYk8) · [Demo](https://patrickiben.github.io/patrickiben/studies/trials/) · [PDF](https://github.com/patrickiben/crt-design-demo/blob/main/education/COMPANION.pdf) |

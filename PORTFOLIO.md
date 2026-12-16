@@ -46,7 +46,10 @@ Tools, packages, and methodological studies grounded in early-phase clinical pha
   [Download submitted PDF (43 pp)](https://github.com/patrickiben/crt-design-demo/releases/download/hsorm-submission-2026-12-08/crt-hsorm-submission-2026-12-08.pdf) · [Online Resources 1-4](https://github.com/patrickiben/crt-design-demo/tree/main/online_resources) · [v2 Interactive Lab](https://patrickiben.github.io/crt-design-demo/education/CRT_HSORM_Interactive_Lab.html) · [v1 Live Demo](https://patrickiben.github.io/crt-design-demo/) · [Study Guide](https://github.com/patrickiben/crt-design-demo/blob/main/education/STUDY_GUIDE.pdf) · [Companion (98 pp)](https://github.com/patrickiben/crt-design-demo/blob/main/education/COMPANION.pdf)
 
 - **[`biometrics-ai-portfolio`](https://github.com/patrickiben/biometrics-ai-portfolio)** · [Trial Biostatistics Toolkit (23 Modules, Live Browser Catalog)](https://patrickiben.github.io/biometrics-ai-portfolio/)
-  Open-source early-phase clinical pharmacology toolkit covering study planning, programming, safety review, operations, and reporting. Core study setup and browser apps require no local R, Python, or account; every page states what was executed, example data are synthetic, and nothing is validated or regulatory.
+  Plan, analyze and review studies from Phase I to IV, including adaptive and cluster-randomized designs. The core browser tools require no local R or Python installation or account. Examples use synthetic data for teaching and evaluation. The toolkit is not validated for regulatory use.
+
+  **[Watch the 44:59 tutorial on YouTube](https://youtu.be/I_MxxyBEbjA)** · [Search the transcript](https://patrickiben.github.io/patrickiben/biostatistics/) · [Download the offline guide and practice files](https://github.com/patrickiben/biometrics-ai-portfolio/releases/tag/phase-i-to-iv-tutorial)
+
   <details>
   <summary>Expand full module breakdown (flagship 2x2 BE study, 221 R & SAS TLFs, 6 browser Shiny/web apps, eCRF suite, QC harness)</summary>
 
