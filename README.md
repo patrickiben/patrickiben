@@ -28,13 +28,13 @@ The [earlier construction at a = 1/250](https://github.com/patrickiben/joyce-g2-
 
 ## Clinical biostatistics
 
-**[Watch the Trial Biostatistics Toolkit tutorial · 44:59](https://youtu.be/I_MxxyBEbjA)** · [Search the transcript](https://patrickiben.github.io/patrickiben/biostatistics/) · [Open the toolkit](https://patrickiben.github.io/biometrics-ai-portfolio/)
+**[Watch the Trial Biostatistics Toolkit tutorial · 44:59](https://youtu.be/yfhggtwq2B0)** · [Search the transcript](https://patrickiben.github.io/patrickiben/biostatistics/) · [Open the toolkit](https://patrickiben.github.io/biometrics-ai-portfolio/)
 
 Three of four participants finished a cohort. How could a table show 100% completion? Check the denominator by hand, then follow worked examples from Phase I to IV, including repeated doses, treatment response, survival and postmarketing follow-up.
 
 [User’s Guide (PDF)](https://patrickiben.github.io/patrickiben/biostatistics/practice/pdf/Trial_Biostatistics_Users_Guide.pdf) · [Interactive workbook](https://patrickiben.github.io/patrickiben/biostatistics/practice/) · [Printable workbook (PDF)](https://patrickiben.github.io/patrickiben/biostatistics/practice/pdf/Trial_Biostatistics_Practice_Workbook.pdf) · [Download the learning kit](https://github.com/patrickiben/biometrics-ai-portfolio/releases/download/phase-i-to-iv-tutorial/Trial_Biostatistics_Learning_Kit.zip)
 
-<a href="https://youtu.be/I_MxxyBEbjA"><img src="https://raw.githubusercontent.com/patrickiben/patrickiben/main/docs/biostatistics/cover.png" alt="Watch Trial Biostatistics Toolkit, Phase I to IV, on YouTube with English captions" width="560"></a>
+<a href="https://youtu.be/yfhggtwq2B0"><img src="https://raw.githubusercontent.com/patrickiben/patrickiben/main/docs/biostatistics/cover.png" alt="Watch Trial Biostatistics Toolkit, Phase I to IV, on YouTube with English captions" width="560"></a>
 
 I have 12 years of experience in mathematical and computational research and seven in clinical biostatistics, with a focus on early-phase pharmacology, pharmacokinetics and CDISC analysis datasets.
 
@@ -47,7 +47,7 @@ Choose a project for the code, a video for the walkthrough, or a PDF for the pri
 | Project | Try it |
 | :--- | :--- |
 | **[G₂ geometry](https://github.com/patrickiben/joyce-g2-a300)** · How small is small enough on a Joyce manifold? | [Video](https://youtu.be/dUPDVfj7xZI) · [Demo](https://patrickiben.github.io/patrickiben/g2/) · [Lab](https://patrickiben.github.io/patrickiben/g2/tutorial/lab.html#sec-sandbox) · [PDF](https://github.com/patrickiben/joyce-g2-a300/blob/main/education/G2_A300_Companion.pdf) |
-| **[Trial Biostatistics Toolkit](https://github.com/patrickiben/biometrics-ai-portfolio)** · How can three of four become 100%? | [Video](https://youtu.be/I_MxxyBEbjA) · [App](https://patrickiben.github.io/biometrics-ai-portfolio/) · [Exercises](https://patrickiben.github.io/patrickiben/biostatistics/practice/) · [PDF](https://patrickiben.github.io/patrickiben/biostatistics/practice/pdf/Trial_Biostatistics_Users_Guide.pdf) |
+| **[Trial Biostatistics Toolkit](https://github.com/patrickiben/biometrics-ai-portfolio)** · How can three of four become 100%? | [Video](https://youtu.be/yfhggtwq2B0) · [App](https://patrickiben.github.io/biometrics-ai-portfolio/) · [Exercises](https://patrickiben.github.io/patrickiben/biostatistics/practice/) · [PDF](https://patrickiben.github.io/patrickiben/biostatistics/practice/pdf/Trial_Biostatistics_Users_Guide.pdf) |
 | **[Stellarator](https://github.com/patrickiben/stellarator-mhd-cap)** · Do both ripples survive the error bounds? | [Video](https://youtu.be/GJ5-mfIPD3U) · [Demo](https://patrickiben.github.io/stellarator-mhd-cap/) · [PDF](https://github.com/patrickiben/stellarator-mhd-cap/blob/main/education/teaching/Stellarator_JMP_Companion.pdf) |
 | **[CellGemma](https://github.com/patrickiben/cellgemma-matching-bounds)** · Can wrong donor matches leave all decisions intact? | [Video](https://youtu.be/mqsvwC9OHnc) · [Demo](https://patrickiben.github.io/cellgemma-matching-bounds/education/CellGemma_Interactive_Lab.html) · [PDF](https://github.com/patrickiben/cellgemma-matching-bounds/blob/main/education/CellGemma_Companion.pdf) |
 | **[Clinical trials](https://github.com/patrickiben/crt-design-demo)** · Better Estimates, More False Alarms? A Study of Spatial Trials | [Video](https://youtu.be/QWviWLJDFaE) · [Demo](https://patrickiben.github.io/patrickiben/studies/trials/) · [PDF](https://github.com/patrickiben/crt-design-demo/blob/main/education/COMPANION.pdf) |

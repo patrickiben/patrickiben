@@ -48,7 +48,7 @@ Tools, packages, and methodological studies grounded in early-phase clinical pha
 - **[`biometrics-ai-portfolio`](https://github.com/patrickiben/biometrics-ai-portfolio)** · [Trial Biostatistics Toolkit (23 Modules, Live Browser Catalog)](https://patrickiben.github.io/biometrics-ai-portfolio/)
   Plan, analyze and review studies from Phase I to IV, including adaptive and cluster-randomized designs. The core browser tools require no local R or Python installation or account. Examples use synthetic data for teaching and evaluation. The toolkit is not validated for regulatory use.
 
-  **[Watch the 44:59 tutorial on YouTube](https://youtu.be/I_MxxyBEbjA)** · [Search the transcript](https://patrickiben.github.io/patrickiben/biostatistics/) · [Tutorial downloads](https://github.com/patrickiben/biometrics-ai-portfolio/releases/tag/phase-i-to-iv-tutorial)
+  **[Watch the 44:59 tutorial on YouTube](https://youtu.be/yfhggtwq2B0)** · [Search the transcript](https://patrickiben.github.io/patrickiben/biostatistics/) · [Tutorial downloads](https://github.com/patrickiben/biometrics-ai-portfolio/releases/tag/phase-i-to-iv-tutorial)
 
   [User’s Guide (PDF)](https://patrickiben.github.io/patrickiben/biostatistics/practice/pdf/Trial_Biostatistics_Users_Guide.pdf) · [Interactive workbook](https://patrickiben.github.io/patrickiben/biostatistics/practice/) · [Printable workbook (PDF)](https://patrickiben.github.io/patrickiben/biostatistics/practice/pdf/Trial_Biostatistics_Practice_Workbook.pdf) · [Learning kit with 13 practice files](https://github.com/patrickiben/biometrics-ai-portfolio/releases/download/phase-i-to-iv-tutorial/Trial_Biostatistics_Learning_Kit.zip)
 
