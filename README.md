@@ -1,6 +1,6 @@
 # Patrick Iben, MS
 
-**Applied mathematician · Clinical biostatistician · Research software engineer**
+**Applied mathematician** · **Clinical biostatistician** · **Research software engineer**
 
 I build computer-assisted proofs, design clinical trials and turn research methods into software you can run. My **12 years in research** include **seven in clinical biostatistics**, where I served as lead biostatistician on **15+ early-phase clinical pharmacology studies**.
 
@@ -8,9 +8,14 @@ I build computer-assisted proofs, design clinical trials and turn research metho
 
 [CV](https://github.com/patrickiben/patrickiben/blob/main/careers/Patrick_Iben_CV.pdf) · [Résumé](https://github.com/patrickiben/patrickiben/blob/main/careers/Patrick_Iben_Resume.pdf) · [ORCID](https://orcid.org/0009-0005-2443-7973) · [LinkedIn](https://www.linkedin.com/in/patrickiben) · [Email](mailto:patrickiben@gmail.com) · St. Petersburg, Florida · Remote across the US
 
+## Explore the work
+
 - **Geometry** · [Explore a continuous family of G₂ metrics](https://patrickiben.github.io/joyce-g2-interval/education/Lesson.html) and see what happens when the scale triples.
 - **Clinical trials** · [Run a study from randomization to reporting](https://patrickiben.github.io/biometrics-ai-portfolio/study/) with the 23-module Trial Biostatistics Toolkit.
-- **Research software** · [Compare two libraries offline](https://patrickiben.github.io/callosum/research/), [explore coastal infrastructure](https://patrickiben.github.io/public-data-consoles/consoles/coastal-water-resilience/) or [play a visual instrument](https://patrickiben.github.io/generative-av-labs/nebula.html).
+- **AI and data quality** · [Reassign every donor in a CellGemma study](https://patrickiben.github.io/cellgemma-matching-bounds/education/CellGemma_Interactive_Lab.html) and see how all 65 decisions can stay the same.
+- **Plasma physics** · [Rotate three stellarator equilibria](https://patrickiben.github.io/stellarator-mhd-cap/) to see which ripples in a plasma boundary survive the numerical error bounds.
+- **Public data** · [Replay Hurricane Helene in St. Petersburg](https://patrickiben.github.io/public-data-consoles/consoles/coastal-water-resilience/) and compare water levels with the elevations of wastewater lift stations.
+- **Research software and creative tools** · [Find connections between two libraries in Callosum](https://patrickiben.github.io/callosum/research/) or [turn a drum hit into a spiral of particles](https://patrickiben.github.io/generative-av-labs/nebula.html).
 
 ## Full G₂ holonomy across a continuous interval
 
