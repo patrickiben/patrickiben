@@ -17,6 +17,8 @@ I build computer-assisted proofs and statistical tools. I want readers to be abl
 
 **[Read the 1/300 paper](https://github.com/patrickiben/joyce-g2-a300/blob/main/manuscript/paper_a300.pdf)** · [Plain-language companion](https://github.com/patrickiben/joyce-g2-a300/blob/main/education/G2_A300_Companion.pdf) · [Run the checks](https://github.com/patrickiben/joyce-g2-a300#one-command-end-to-end-verification) · [Archived kit](https://doi.org/10.5281/zenodo.25029991)
 
+In the [G₂ interval project](https://github.com/patrickiben/joyce-g2-interval), the scale varies from 1/300 to 1/100. [Watch the interval tutorial](https://youtu.be/aqZXUMOGEQg), [try the lesson](https://patrickiben.github.io/joyce-g2-interval/education/Lesson.html), or [read the paper and check the files](https://doi.org/10.5281/zenodo.25308285).
+
 The [earlier construction at a = 1/250](https://github.com/patrickiben/joyce-g2-a250) supplies the metric assumptions for the [M-theory paper](https://github.com/patrickiben/joyce-g2-mtheory). Its integral topology calculations stand separately.
 
 
@@ -42,26 +44,68 @@ I have 12 years of experience in mathematical and computational research and sev
 
 ## Video tutorials
 
-Choose a project for the code, a video for the walkthrough, or a PDF for the printable companion.
+[YouTube channel](https://www.youtube.com/@patrickiben) · [Interactive lessons](https://patrickiben.github.io/patrickiben/studies/) · [Download seven lessons](https://github.com/patrickiben/patrickiben/releases/download/research-tutorials-2026-12-15/SevenResearchTutorials.zip)
 
-| Project | Try it |
-| :--- | :--- |
-| **[G₂ geometry](https://github.com/patrickiben/joyce-g2-a300)** · How small is small enough on a Joyce manifold? | [Video](https://youtu.be/dUPDVfj7xZI) · [Demo](https://patrickiben.github.io/patrickiben/g2/) · [Lab](https://patrickiben.github.io/patrickiben/g2/tutorial/lab.html#sec-sandbox) · [PDF](https://github.com/patrickiben/joyce-g2-a300/blob/main/education/G2_A300_Companion.pdf) |
-| **[Trial Biostatistics Toolkit](https://github.com/patrickiben/biometrics-ai-portfolio)** · How can three of four become 100%? | [Video](https://youtu.be/yfhggtwq2B0) · [App](https://patrickiben.github.io/biometrics-ai-portfolio/) · [Exercises](https://patrickiben.github.io/patrickiben/biostatistics/practice/) · [PDF](https://patrickiben.github.io/patrickiben/biostatistics/practice/pdf/Trial_Biostatistics_Users_Guide.pdf) |
-| **[Stellarator](https://github.com/patrickiben/stellarator-mhd-cap)** · Do both ripples survive the error bounds? | [Video](https://youtu.be/GJ5-mfIPD3U) · [Demo](https://patrickiben.github.io/stellarator-mhd-cap/) · [PDF](https://github.com/patrickiben/stellarator-mhd-cap/blob/main/education/teaching/Stellarator_JMP_Companion.pdf) |
-| **[CellGemma](https://github.com/patrickiben/cellgemma-matching-bounds)** · Can wrong donor matches leave all decisions intact? | [Video](https://youtu.be/mqsvwC9OHnc) · [Demo](https://patrickiben.github.io/cellgemma-matching-bounds/education/CellGemma_Interactive_Lab.html) · [PDF](https://github.com/patrickiben/cellgemma-matching-bounds/blob/main/education/CellGemma_Companion.pdf) |
-| **[Clinical trials](https://github.com/patrickiben/crt-design-demo)** · Better Estimates, More False Alarms? A Study of Spatial Trials | [Video](https://youtu.be/QWviWLJDFaE) · [Demo](https://patrickiben.github.io/patrickiben/studies/trials/) · [PDF](https://github.com/patrickiben/crt-design-demo/blob/main/education/COMPANION.pdf) |
-| **[Chromatin maps](https://github.com/patrickiben/contact-map-anchor-audit)** · Can preprocessing change an allele ranking? | [Video](https://youtu.be/FLhaqN04uEo) · [Demo](https://patrickiben.github.io/patrickiben/studies/contact/) · [PDF](https://github.com/patrickiben/contact-map-anchor-audit/blob/main/education/COMPANION.pdf) |
-| **[Decision support](https://github.com/patrickiben/frozen-rules-decision-support)** · Why 76 Passing Tests Missed a Learning Failure | [Video](https://youtu.be/w6sFw_LR8KM) · [Demo](https://patrickiben.github.io/patrickiben/studies/frozen/) · [PDF](https://github.com/patrickiben/frozen-rules-decision-support/blob/main/education/FrozenRules_Companion.pdf) |
-| **[Error limits](https://github.com/patrickiben/false-floor)** · How 15 Methods Shared a Blind Spot in Mushroom Photos | [Video](https://youtu.be/sEHDuGSFsPM) · [Demo](https://patrickiben.github.io/patrickiben/studies/floor/) · [PDF](https://github.com/patrickiben/false-floor/blob/main/education/COMPANION.pdf) |
-| **[Networks](https://github.com/patrickiben/directed-asymmetry-contagion)** · Who Starts a Cascade? A Study of Seven Networks | [Video](https://youtu.be/VhPkQuYxkJI) · [Demo](https://patrickiben.github.io/patrickiben/studies/arrows/) · [PDF](https://github.com/patrickiben/directed-asymmetry-contagion/blob/main/education/COMPANION.pdf) |
-| **[Gene sets](https://github.com/patrickiben/consilience-engine)** · What Holds a Gene Set Together? Four Views of 410 Genes | [Video](https://youtu.be/RjR7vs8NzeQ) · [Demo](https://patrickiben.github.io/patrickiben/studies/lenses/) · [PDF](https://github.com/patrickiben/consilience-engine/blob/main/education/COMPANION.pdf) |
-| **[Neuroscience](https://github.com/patrickiben/amygdala-invariance)** · What Can 442 Neurons Tell Us About AI and Emotion? | [Video](https://youtu.be/PGsBdz6xVm0) · [Demo](https://patrickiben.github.io/patrickiben/studies/signal/) · [PDF](https://github.com/patrickiben/amygdala-invariance/blob/main/education/COMPANION.pdf) |
-| **[Human genetics](https://github.com/patrickiben/conjecture-152)** · Which Parent Made This Mutation? A Recount of 2,899 DNA Hotspots | [Video](https://youtu.be/Xs3vUGE08Y8) · [Demo](https://patrickiben.github.io/conjecture-152/) |
-| **[Callosum](https://github.com/patrickiben/callosum#personal-maps)** · Can two maps reveal a shared interest? | [Video](https://youtu.be/MnJPQFhY2jk) · [Demo](https://patrickiben.github.io/callosum/) · [PDF](https://github.com/patrickiben/callosum/blob/main/education/Callosum_Companion.pdf) |
-| **[Callosum Research](https://github.com/patrickiben/callosum#callosum-research)** · Does a link hold up in a blind test? | [Video](https://youtu.be/Dy8dLrSTCYA) · [Demo](https://patrickiben.github.io/callosum/research/) · [PDF](https://github.com/patrickiben/callosum/blob/main/education/Callosum_Research_Companion.pdf) |
+Select a project for its code and references, or a video title to watch on YouTube.
 
-[YouTube channel](https://www.youtube.com/@patrickiben) · [Seven interactive lessons with transcripts](https://patrickiben.github.io/patrickiben/studies/) · [Download those lessons](https://github.com/patrickiben/patrickiben/releases/download/research-tutorials-2026-12-15/SevenResearchTutorials.zip)
+### Geometry and physics
+
+- **[G₂ at 1/300](https://github.com/patrickiben/joyce-g2-a300)** · [How small is small enough?](https://youtu.be/dUPDVfj7xZI)  
+  [Interactive guide](https://patrickiben.github.io/patrickiben/g2/) · [Contraction lab](https://patrickiben.github.io/patrickiben/g2/tutorial/lab.html#sec-sandbox) · [Transcript](https://patrickiben.github.io/patrickiben/g2/tutorial/transcript.html) · [Companion PDF](https://github.com/patrickiben/joyce-g2-a300/blob/main/education/G2_A300_Companion.pdf)
+
+- **[G₂ intervals](https://github.com/patrickiben/joyce-g2-interval)** · [One smooth family, a ninefold range of periods](https://youtu.be/aqZXUMOGEQg)  
+  [Lesson](https://patrickiben.github.io/joyce-g2-interval/education/Lesson.html) · [Interactive lab](https://patrickiben.github.io/joyce-g2-interval/education/Marked_G2_Interactive_Lab.html) · [Companion PDF](https://github.com/patrickiben/joyce-g2-interval/blob/main/education/Marked_G2_Companion.pdf) · [Paper and verification files](https://doi.org/10.5281/zenodo.25308285)
+
+- **[Stellarator equilibria](https://github.com/patrickiben/stellarator-mhd-cap)** · [Can a plasma edge keep two ripples?](https://youtu.be/GJ5-mfIPD3U)  
+  [Explore the surfaces](https://patrickiben.github.io/stellarator-mhd-cap/) · [Transcript](https://patrickiben.github.io/stellarator-mhd-cap/tutorial/transcript.html) · [Companion PDF](https://github.com/patrickiben/stellarator-mhd-cap/blob/main/education/teaching/Stellarator_JMP_Companion.pdf)
+
+### Clinical studies and data analysis
+
+- **[Trial Biostatistics Toolkit](https://github.com/patrickiben/biometrics-ai-portfolio)** · [Phase I to IV](https://youtu.be/yfhggtwq2B0)  
+  [Open the toolkit](https://patrickiben.github.io/biometrics-ai-portfolio/) · [Transcript](https://patrickiben.github.io/patrickiben/biostatistics/) · [Exercises](https://patrickiben.github.io/patrickiben/biostatistics/practice/) · [Guide PDF](https://patrickiben.github.io/patrickiben/biostatistics/practice/pdf/Trial_Biostatistics_Users_Guide.pdf)
+
+- **[Spatial trials](https://github.com/patrickiben/crt-design-demo)** · [Better estimates, more false alarms?](https://youtu.be/QWviWLJDFaE)  
+  [Interactive lesson](https://patrickiben.github.io/patrickiben/studies/trials/) · [Transcript](https://patrickiben.github.io/patrickiben/studies/trials/transcript.html) · [Companion PDF](https://github.com/patrickiben/crt-design-demo/blob/main/education/COMPANION.pdf)
+
+- **[Decision support](https://github.com/patrickiben/frozen-rules-decision-support)** · [Why 76 passing tests missed a learning failure](https://youtu.be/w6sFw_LR8KM)  
+  [Interactive lesson](https://patrickiben.github.io/patrickiben/studies/frozen/) · [Transcript](https://patrickiben.github.io/patrickiben/studies/frozen/transcript.html) · [Companion PDF](https://github.com/patrickiben/frozen-rules-decision-support/blob/main/education/FrozenRules_Companion.pdf)
+
+- **[Networks](https://github.com/patrickiben/directed-asymmetry-contagion)** · [Who starts a cascade?](https://youtu.be/VhPkQuYxkJI)  
+  [Interactive lesson](https://patrickiben.github.io/patrickiben/studies/arrows/) · [Transcript](https://patrickiben.github.io/patrickiben/studies/arrows/transcript.html) · [Companion PDF](https://github.com/patrickiben/directed-asymmetry-contagion/blob/main/education/COMPANION.pdf)
+
+- **[Error limits](https://github.com/patrickiben/false-floor)** · [How 15 methods shared a blind spot in mushroom photos](https://youtu.be/sEHDuGSFsPM)  
+  [Interactive lesson](https://patrickiben.github.io/patrickiben/studies/floor/) · [Transcript](https://patrickiben.github.io/patrickiben/studies/floor/transcript.html) · [Companion PDF](https://github.com/patrickiben/false-floor/blob/main/education/COMPANION.pdf)
+
+- **[Neuroscience](https://github.com/patrickiben/amygdala-invariance)** · [What can 442 neurons tell us about AI and emotion?](https://youtu.be/PGsBdz6xVm0)  
+  [Interactive lesson](https://patrickiben.github.io/patrickiben/studies/signal/) · [Transcript](https://patrickiben.github.io/patrickiben/studies/signal/transcript.html) · [Companion PDF](https://github.com/patrickiben/amygdala-invariance/blob/main/education/COMPANION.pdf)
+
+### Genetics and donor matching
+
+- **[Chromatin maps](https://github.com/patrickiben/contact-map-anchor-audit)** · [Can preprocessing change an allele ranking?](https://youtu.be/FLhaqN04uEo)  
+  [Interactive lesson](https://patrickiben.github.io/patrickiben/studies/contact/) · [Transcript](https://patrickiben.github.io/patrickiben/studies/contact/transcript.html) · [Companion PDF](https://github.com/patrickiben/contact-map-anchor-audit/blob/main/education/COMPANION.pdf)
+
+- **[Gene sets](https://github.com/patrickiben/consilience-engine)** · [What holds a gene set together?](https://youtu.be/RjR7vs8NzeQ)  
+  [Interactive lesson](https://patrickiben.github.io/patrickiben/studies/lenses/) · [Transcript](https://patrickiben.github.io/patrickiben/studies/lenses/transcript.html) · [Companion PDF](https://github.com/patrickiben/consilience-engine/blob/main/education/COMPANION.pdf)
+
+- **[Human genetics](https://github.com/patrickiben/conjecture-152)** · [Which parent made this mutation?](https://youtu.be/Xs3vUGE08Y8)  
+  [Compare the counts](https://patrickiben.github.io/conjecture-152/) · [Methods](https://github.com/patrickiben/conjecture-152#how-it-counts)
+
+- **[CellGemma](https://github.com/patrickiben/cellgemma-matching-bounds)** · [Can wrong donor matches leave all decisions intact?](https://youtu.be/mqsvwC9OHnc)  
+  [Interactive lab](https://patrickiben.github.io/cellgemma-matching-bounds/education/CellGemma_Interactive_Lab.html) · [Transcript](https://github.com/patrickiben/cellgemma-matching-bounds/blob/main/education/CellGemma_Transcript.md) · [Companion PDF](https://github.com/patrickiben/cellgemma-matching-bounds/blob/main/education/CellGemma_Companion.pdf)
+
+### Interactive tools
+
+- **[Coastal Water Resilience](https://github.com/patrickiben/public-data-consoles)** · [St. Petersburg user’s guide](https://youtu.be/gxUPbaMbeeY)  
+  [Open the console](https://patrickiben.github.io/public-data-consoles/consoles/coastal-water-resilience/) · [Transcript](https://patrickiben.github.io/public-data-consoles/tutorials/coastal-water-resilience/transcript.html) · [Practice lab](https://patrickiben.github.io/public-data-consoles/tutorials/coastal-water-resilience/practice.html) · [Guide PDF](https://patrickiben.github.io/public-data-consoles/tutorials/coastal-water-resilience/Users_Guide.pdf)
+
+- **[Autonomic](https://github.com/patrickiben/body-signal-labs/tree/main/autonomic)** · [Biofeedback, work, rest and replay](https://youtu.be/dZqz1fkPHvA)  
+  [Open Autonomic](https://patrickiben.github.io/body-signal-labs/autonomic/Autonomic_Telemetry_Console.html) · [Field guide](https://patrickiben.github.io/body-signal-labs/field-guide.html#autonomic)
+
+- **[Callosum](https://github.com/patrickiben/callosum#personal-maps)** · [Find common ground between two maps](https://youtu.be/MnJPQFhY2jk)  
+  [Open Callosum](https://patrickiben.github.io/callosum/) · [Transcript](https://github.com/patrickiben/callosum/blob/main/education/Callosum_Transcript.md) · [Companion PDF](https://github.com/patrickiben/callosum/blob/main/education/Callosum_Companion.pdf)
+
+- **[Callosum Research](https://github.com/patrickiben/callosum#callosum-research)** · [Does a link hold up in a blind test?](https://youtu.be/Dy8dLrSTCYA)  
+  [Open Callosum Research](https://patrickiben.github.io/callosum/research/) · [Transcript](https://github.com/patrickiben/callosum/blob/main/education/Callosum_Research_Transcript.md) · [Companion PDF](https://github.com/patrickiben/callosum/blob/main/education/Callosum_Research_Companion.pdf)
 
 ## More to explore
 
