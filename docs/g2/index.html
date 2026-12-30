@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>G₂ geometry on a Joyce manifold | Patrick Iben</title>
-<meta name="description" content="Explore the seven terms of a G₂ three-form. Read Patrick Iben’s fixed-scale Joyce papers and inspect their verification kits.">
+<meta name="description" content="Trace the seven terms of a G₂ three-form, then explore the continuous interval and the two earlier fixed-scale constructions.">
 <link rel="canonical" href="https://patrickiben.github.io/patrickiben/g2/">
 <style>
 *{box-sizing:border-box}
@@ -52,6 +52,7 @@ button:focus-visible{outline-color:white;outline-offset:2px}
 .source{font-size:.95rem}
 #papers{padding:clamp(2.5rem,5vw,4rem) 0}
 article{display:grid;grid-template-columns:1fr 2fr;gap:.6rem 5%;padding:1.8rem 0;border-top:1px solid #c1cddd}
+article[id]{scroll-margin-top:1.5rem}
 article p:first-child{margin-top:0}
 article:last-child{padding-bottom:0}
 code{overflow-wrap:anywhere;font-size:.9em}
@@ -80,7 +81,7 @@ nav{padding:.5rem 0}
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
-<header><nav class="wrap" aria-label="Main"><a href="https://github.com/patrickiben">Patrick Iben</a><a href="https://youtu.be/dUPDVfj7xZI">Watch the tutorial</a><a href="#papers">Papers and kits</a></nav></header>
+<header><nav class="wrap" aria-label="Main"><a href="../">Patrick Iben</a><a href="#interval">Continuous interval</a><a href="https://youtu.be/dUPDVfj7xZI">1/300 video</a><a href="#papers">Papers and kits</a></nav></header>
 <main id="main" tabindex="-1">
 <section class="plate" aria-labelledby="heading">
 <div class="wrap study">
@@ -126,7 +127,7 @@ nav{padding:.5rem 0}
 </div>
 </section>
 <section class="film" aria-labelledby="film"><div class="wrap">
-<a href="https://youtu.be/dUPDVfj7xZI" aria-label="Watch G₂ Geometry on YouTube, 5 minutes 16 seconds"><img src="tutorial/cover.png" width="1280" height="720" alt=""></a>
+<a href="https://youtu.be/dUPDVfj7xZI" aria-label="Watch G₂ Geometry on YouTube, 5 minutes 16 seconds"><img loading="lazy" decoding="async" src="tutorial/cover.png" width="1280" height="720" alt=""></a>
 <div><h2 id="film">How small is small enough?</h2>
 <p>Carry an arrow around a globe to see holonomy in action. Then change two estimates in the lab to see what the proof at <i>a</i> = 1/300 has to control.</p>
 <div class="refs"><a href="https://youtu.be/dUPDVfj7xZI"><strong>Watch on YouTube · 5:16</strong></a><a href="tutorial/transcript.html">Video and transcript</a><a href="tutorial/lab.html#sec-sandbox">Try the lab</a></div></div>
@@ -134,11 +135,19 @@ nav{padding:.5rem 0}
 <section class="wrap" id="papers" aria-labelledby="public">
 <h2 id="public">From the formula to a metric</h2>
 <p>The diagram describes the flat starting point. The hard part comes after resolving the singularities of a quotient of the seven-dimensional torus. Can we correct the approximate geometry on that smooth space, and how large can the correction be?</p>
-<p>In these papers, <i>a</i> sets the size of the local resolution. Each verification kit belongs to a particular paper and scale.</p>
+<p>In these papers, <i>a</i> sets the size of the local resolution. The first construction used 1/250. A self-contained proof followed at 1/300. The interval paper covers a continuous family.</p>
+<article id="interval">
+<h3>One family from 1/300 through 1/100</h3>
+<div>
+<p>The <a href="https://github.com/patrickiben/joyce-g2-interval">continuous interval project</a> covers every real scale in this range on one marked Joyce resolution. The proof uses 70 closed subintervals and checks all 69 joins.</p>
+<p>Choose a period in the lab and recover the scale from <i>p</i> = π<i>a</i>². Tripling the scale multiplies the period by nine.</p>
+<div class="refs"><a href="https://patrickiben.github.io/joyce-g2-interval/education/Lesson.html">Explore the interval</a><a href="https://patrickiben.github.io/joyce-g2-interval/education/Marked_G2_Interactive_Lab.html">Choose a period</a><a href="https://youtu.be/aqZXUMOGEQg">Interval video · 15:27</a><a href="https://doi.org/10.5281/zenodo.25308285">Paper and verification files</a></div>
+</div>
+</article>
 <article>
 <h3>Full G₂ holonomy at <i>a</i> = 1/300</h3>
 <div>
-<p><strong>Start here.</strong> Joyce’s construction works at sufficiently small scales. This paper gives a specific scale and bounds how far the corrected three-form can be from the one we started with.</p>
+<p>Joyce’s construction works at sufficiently small scales. This paper gives a specific scale and bounds how far the corrected three-form can be from the one we started with.</p>
 <p>The geometric argument uses numerical bounds and selected Lean 4 proofs. The default replay checks one Step 7 job and uses stored results for the rest. For the full Step 7 calculation, follow the setup instructions and run <code>bash replay_all.sh --full-step07</code> in the repository.</p>
 <div class="refs"><a href="https://github.com/patrickiben/joyce-g2-a300/blob/main/manuscript/paper_a300.pdf">Read the 1/300 paper</a><a href="https://github.com/patrickiben/joyce-g2-a300#one-command-end-to-end-verification">Verification kit</a><a href="https://github.com/patrickiben/joyce-g2-a300/blob/main/education/G2_A300_Study_Guide.pdf">Study guide</a><a href="https://github.com/patrickiben/joyce-g2-a300/tree/main/education">Teaching materials</a></div>
 </div>

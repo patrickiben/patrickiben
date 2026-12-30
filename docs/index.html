@@ -1,1 +1,488 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><title>Research lessons | Patrick Iben</title><meta http-equiv="refresh" content="0;url=studies/"><main><a href="studies/">Explore seven research lessons</a></main></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Patrick Iben, MS · Research and software</title>
+<meta name="description" content="Explore Patrick Iben’s research in mathematics, clinical biostatistics and software. Find papers, interactive labs, code and video tutorials by subject.">
+<link rel="canonical" href="https://patrickiben.github.io/patrickiben/">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{color-scheme:light dark;--paper:#f8f8f4;--ink:#101c2e;--blue:#164e82;--muted:#44556b;--rule:#b5bfca;--surface:#fff;--film:#85401d}
+@media(prefers-color-scheme:dark){:root{--paper:#0d1828;--ink:#f0f6ff;--blue:#b9ddff;--muted:#c1cddd;--rule:#506783;--surface:#14243a;--film:#ffca93}}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.075rem/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+.wrap{width:min(90%,70rem);margin:auto}
+a{color:var(--blue);text-decoration-thickness:.07em;text-underline-offset:.23em;display:inline-flex;align-items:center;min-height:44px;padding-block:.25rem}
+a:hover{text-decoration-thickness:.16em}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.skip{position:absolute;top:-20rem;padding:.6rem;background:var(--paper);left:5%;z-index:1}
+.skip:focus{top:1rem}
+header,.feature{background:#101c2e;color:#f0f6ff;--blue:#b9ddff}
+nav,.actions,footer .wrap,.bar,.byline{display:flex;align-items:center;flex-wrap:wrap;gap:0 1.35rem}
+nav{border-bottom:1px solid #526a83;padding:.85rem 0}
+nav strong,footer strong,.bar h2{margin-right:auto}
+nav strong{font:1.55rem/1.35 Georgia,"Times New Roman",serif}
+h1,h2,h3,h4,p,figure{margin:0}
+h1,h2,h3,h4{font:normal 2.5rem/1.09 Georgia,"Times New Roman",serif;letter-spacing:-.028em;text-wrap:balance}
+h1{font-size:clamp(2.65rem,5.2vw,4.65rem)}
+.spread{display:grid;grid-template-columns:1.15fr 1fr;gap:6%;align-items:center;padding-block:clamp(2rem,5.2vw,4.25rem)}
+.byline{font-size:1rem;color:#bddfff;margin-bottom:.85rem;font-weight:600}
+.lead{margin:1rem 0;font-size:clamp(1.1rem,1.65vw,1.26rem);max-width:47ch}
+.primary{background:#b9ddff;color:#101c2e;padding:.6rem 1rem;border-radius:.35rem;font-weight:650;text-decoration:none}
+.primary:hover{background:#e2f2ff}
+.primary:focus-visible{outline-color:white}
+.feature .actions{gap:.45rem 1.25rem}
+figure{padding:1rem 0;min-width:0}
+svg{display:block;width:100%;height:auto}
+svg text{font:21px Georgia,"Times New Roman",serif;fill:#e5f3ff}
+svg .value{fill:#ffd196}
+figcaption{margin:1rem auto 0;color:#cddff6;text-align:center;max-width:36ch}
+.bar{padding:2rem 0 1.25rem;gap:0 1rem}
+.bar h2{font-size:clamp(2.25rem,4vw,3.15rem)}
+#projects{scroll-margin-top:1rem}
+form{display:grid;grid-template-columns:minmax(13rem,1fr) minmax(15rem,20rem) auto auto;gap:1.25rem;align-items:end}
+label{display:grid;gap:.3rem;font-weight:600;min-width:0}
+input,select,button{display:block;width:100%;min-width:0;color:var(--ink);background:var(--surface);border:1px solid var(--muted);border-radius:.35rem;padding:.55rem .7rem;min-height:48px;font:normal 1.04rem/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+input::placeholder{color:var(--muted);opacity:1}
+select,button,.toggle,input[type=checkbox]{cursor:pointer}
+button{background:transparent}
+button:hover{background:var(--ink);color:var(--paper);outline-color:var(--ink)}
+.toggle{display:flex;align-items:center;gap:.65rem;min-height:48px}
+input[type=checkbox]{width:1.35rem;height:1.35rem;min-height:0;accent-color:var(--blue);margin:0}
+#count{color:var(--muted);padding-top:1rem;min-height:2.5rem;font-variant-numeric:tabular-nums}
+.group{padding-top:2.4rem}
+h3{padding-bottom:1rem;border-bottom:2px solid var(--ink);font-size:clamp(1.95rem,3vw,2.45rem)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%}
+article{padding:1.7rem 0 1.2rem;border-bottom:1px solid var(--rule);scroll-margin-top:1rem}
+article:target h4{text-decoration:underline;text-underline-offset:.2em;text-decoration-color:var(--film)}
+h4{font-size:1.7rem;line-height:1.2}
+article p{max-width:60ch;margin:.75rem 0;color:var(--muted)}
+article .actions{gap:0 1.1rem;font-size:1rem}
+.film{flex-basis:100%;font-weight:600;color:var(--film)}
+footer{margin-top:4rem;border-top:1px solid var(--rule);padding:1.25rem 0 2.25rem}
+@media(max-width:65rem){form{grid-template-columns:1fr 1fr;gap:.75rem 1.5rem}button{width:auto;justify-self:start}}
+@media(max-width:52rem){.spread,.grid{grid-template-columns:1fr}.spread{gap:1.4rem}figure{max-width:30rem;margin:auto}.lead{max-width:54ch}nav strong{width:100%}nav{column-gap:1rem}.bar h2{width:100%}.bar{padding-top:1.5rem}}
+@media(max-width:38rem){form{grid-template-columns:minmax(0,1fr) auto;column-gap:1rem}label:not(.toggle){grid-column:1/-1}nav,footer .wrap,.actions,.bar{font-size:1rem;column-gap:1rem}footer strong{width:100%}figure{padding:0}.feature .actions{column-gap:1rem}.spread{padding-bottom:1.75rem}}
+@media(max-width:23rem){form{grid-template-columns:1fr}svg text{font-size:25px}}
+@media(forced-colors:active){.primary{border:1px solid}svg path,svg circle{stroke:CanvasText}svg text,svg .value{fill:CanvasText}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#projects">Skip to projects</a>
+<header><nav class="wrap" aria-label="Portfolio">
+<strong>Patrick Iben, MS</strong>
+<a href="#projects">Projects</a>
+<a href="studies/">Seven research lessons</a>
+<a href="https://github.com/patrickiben/patrickiben/blob/main/RESEARCH_MAP.md">Papers</a>
+<a href="https://github.com/patrickiben/patrickiben/blob/main/careers/Patrick_Iben_CV.pdf">CV</a>
+<a href="https://github.com/patrickiben">GitHub</a>
+</nav></header>
+<main>
+<section class="feature" aria-labelledby="headline"><div class="wrap spread">
+<div>
+<p class="byline">Geometry · Featured research</p>
+<h1 id="headline">One manifold, a continuous family of G₂ metrics</h1>
+<p class="lead">My computer-assisted proof covers every real scale from 1/300 through 1/100 on the same Joyce manifold. Each metric has full G₂ holonomy.</p>
+<div class="actions">
+<a class="primary" href="https://patrickiben.github.io/joyce-g2-interval/education/Lesson.html">Explore the interval</a>
+<a href="https://youtu.be/aqZXUMOGEQg">Watch the tutorial · 15:27</a>
+<a href="https://doi.org/10.5281/zenodo.25308285">Read the paper</a>
+<a href="g2/">All G₂ projects</a>
+</div></div>
+<figure>
+<svg viewBox="0 0 448 250" role="img" aria-labelledby="plot detail">
+<title id="plot">The marked period grows with the square of the scale</title>
+<desc id="detail">At scales 1/300, 1/150 and 1/100, the marked period is respectively one, four and nine times its initial value of π divided by 90,000.</desc>
+<path d="M40 24H400V204H40Z M40 124H400M40 184H400M220 24V204" fill="none" stroke="#536a85"/>
+<path d="M40.0 184.000L43.6 183.192L47.2 182.368L50.8 181.528L54.4 180.672L58.0 179.800L61.6 178.912L65.2 178.008L68.8 177.088L72.4 176.152L76.0 175.200L79.6 174.232L83.2 173.248L86.8 172.248L90.4 171.232L94.0 170.200L97.6 169.152L101.2 168.088L104.8 167.008L108.4 165.912L112.0 164.800L115.6 163.672L119.2 162.528L122.8 161.368L126.4 160.192L130.0 159.000L133.6 157.792L137.2 156.568L140.8 155.328L144.4 154.072L148.0 152.800L151.6 151.512L155.2 150.208L158.8 148.888L162.4 147.552L166.0 146.200L169.6 144.832L173.2 143.448L176.8 142.048L180.4 140.632L184.0 139.200L187.6 137.752L191.2 136.288L194.8 134.808L198.4 133.312L202.0 131.800L205.6 130.272L209.2 128.728L212.8 127.168L216.4 125.592L220.0 124.000L223.6 122.392L227.2 120.768L230.8 119.128L234.4 117.472L238.0 115.800L241.6 114.112L245.2 112.408L248.8 110.688L252.4 108.952L256.0 107.200L259.6 105.432L263.2 103.648L266.8 101.848L270.4 100.032L274.0 98.200L277.6 96.352L281.2 94.488L284.8 92.608L288.4 90.712L292.0 88.800L295.6 86.872L299.2 84.928L302.8 82.968L306.4 80.992L310.0 79.000L313.6 76.992L317.2 74.968L320.8 72.928L324.4 70.872L328.0 68.800L331.6 66.712L335.2 64.608L338.8 62.488L342.4 60.352L346.0 58.200L349.6 56.032L353.2 53.848L356.8 51.648L360.4 49.432L364.0 47.200L367.6 44.952L371.2 42.688L374.8 40.408L378.4 38.112L382.0 35.800L385.6 33.472L389.2 31.128L392.8 28.768L396.4 26.392L400.0 24.000" fill="none" stroke="#8fd5ff" stroke-width="4"/>
+<g fill="#ffd196" stroke="#101c2e" stroke-width="3"><circle cx="40" cy="184" r="8"/><circle cx="220" cy="124" r="8"/><circle cx="400" cy="24" r="8"/></g>
+<text x="55" y="57" font-style="italic">p = πa²</text>
+<g class="ratios"><text class="value" x="49" y="164">1×</text><text class="value" x="184" y="107">4×</text><text class="value" x="335" y="48">9×</text></g>
+<g text-anchor="middle"><text x="40" y="235">1/300</text><text x="220" y="235">1/150</text><text x="400" y="235">1/100</text></g>
+</svg>
+<figcaption>Double the scale and the marked period quadruples. Triple it and the period grows ninefold.</figcaption>
+</figure>
+</div></section>
+<div class="wrap" id="projects" tabindex="-1">
+<div class="bar"><h2>Research and software</h2>
+<a href="https://github.com/patrickiben/patrickiben/blob/main/PORTFOLIO.md">Project index</a>
+<a href="https://github.com/patrickiben/patrickiben#user-content-video-tutorials">17 tutorials</a>
+</div>
+<form hidden role="search" aria-label="Find a project">
+<label>Search projects<input type="search" name="q" placeholder="G₂, trials, sensors" autocomplete="off"></label>
+<label>Subject<select name="subject"><option value="">All subjects</option>
+<option value="field1">Geometry and physics</option>
+<option value="field2">Clinical trials and statistics</option>
+<option value="field3">Biology and perception</option>
+<option value="field4">Networks and public data</option>
+<option value="field5">AI and research software</option>
+<option value="field6">Sound, motion and sensors</option>
+</select></label>
+<label class="toggle"><input type="checkbox" name="videos">With video</label>
+<button type="reset">Clear filters</button>
+</form>
+<p id="count" role="status" aria-atomic="true">33 projects across six subjects</p>
+<section class="group" aria-labelledby="field1">
+<h3 id="field1">Geometry and physics</h3><div class="grid">
+<article id="project-joyce-g2-interval" data-video="true" aria-labelledby="t-joyce-g2-interval">
+<h4 id="t-joyce-g2-interval">The continuous G₂ interval</h4>
+<p>A computer-assisted proof constructs a smooth family of metrics with full G₂ holonomy on one Joyce manifold for every scale from 1/300 to 1/100.</p>
+<div class="actions">
+<a href="https://patrickiben.github.io/joyce-g2-interval/education/START_HERE.html" aria-label="Study guide · The continuous G₂ interval">Study guide</a>
+<a class="film" href="https://youtu.be/aqZXUMOGEQg" aria-label="Video · One smooth family, a ninefold range of periods · The continuous G₂ interval">Video · One smooth family, a ninefold range of periods</a>
+<a href="https://patrickiben.github.io/joyce-g2-interval/education/Lesson.html" aria-label="Lesson · The continuous G₂ interval">Lesson</a>
+<a href="https://patrickiben.github.io/joyce-g2-interval/education/Marked_G2_Interactive_Lab.html" aria-label="Interactive lab · The continuous G₂ interval">Interactive lab</a>
+<a href="https://github.com/patrickiben/joyce-g2-interval/blob/main/education/Marked_G2_Companion.pdf" aria-label="Companion PDF · The continuous G₂ interval">Companion PDF</a>
+<a href="https://doi.org/10.5281/zenodo.25308285" aria-label="Paper and verification files · The continuous G₂ interval">Paper and verification files</a>
+<a href="https://github.com/patrickiben/joyce-g2-interval" aria-label="GitHub · The continuous G₂ interval">GitHub</a>
+</div></article>
+<article id="project-joyce-g2-a250" data-video="false" aria-labelledby="t-joyce-g2-a250">
+<h4 id="t-joyce-g2-a250">The first G₂ construction at 1/250</h4>
+<p>How large a correction gives a Joyce manifold full G₂ holonomy at a = 1/250? Explore the bound, its four assumed certificates and its role in M-theory.</p>
+<div class="actions">
+<a href="https://doi.org/10.5281/zenodo.24940466" aria-label="Zenodo archive · The first G₂ construction at 1/250">Zenodo archive</a>
+<a href="https://github.com/patrickiben/joyce-g2-a250" aria-label="GitHub · The first G₂ construction at 1/250">GitHub</a>
+</div></article>
+<article id="project-joyce-g2-a300" data-video="true" aria-labelledby="t-joyce-g2-a300">
+<h4 id="t-joyce-g2-a300">The self-contained G₂ proof at 1/300</h4>
+<p>How small is “sufficiently small”? Follow a self-contained computer-assisted proof of full G₂ holonomy on a Joyce manifold at a = 1/300, then explore the interactive lab.</p>
+<div class="actions">
+<a href="https://doi.org/10.5281/zenodo.25029990" aria-label="Zenodo archive · The self-contained G₂ proof at 1/300">Zenodo archive</a>
+<a class="film" href="https://youtu.be/dUPDVfj7xZI" aria-label="Video · How small is small enough? · The self-contained G₂ proof at 1/300">Video · How small is small enough?</a>
+<a href="https://patrickiben.github.io/patrickiben/g2/" aria-label="Interactive guide · The self-contained G₂ proof at 1/300">Interactive guide</a>
+<a href="https://patrickiben.github.io/patrickiben/g2/tutorial/lab.html#sec-sandbox" aria-label="Contraction lab · The self-contained G₂ proof at 1/300">Contraction lab</a>
+<a href="https://patrickiben.github.io/patrickiben/g2/tutorial/transcript.html" aria-label="Transcript · The self-contained G₂ proof at 1/300">Transcript</a>
+<a href="https://github.com/patrickiben/joyce-g2-a300/blob/main/education/G2_A300_Companion.pdf" aria-label="Companion PDF · The self-contained G₂ proof at 1/300">Companion PDF</a>
+<a href="https://github.com/patrickiben/joyce-g2-a300" aria-label="GitHub · The self-contained G₂ proof at 1/300">GitHub</a>
+</div></article>
+<article id="project-joyce-g2-mtheory" data-video="false" aria-labelledby="t-joyce-g2-mtheory">
+<h4 id="t-joyce-g2-mtheory">Joyce geometry and M-theory</h4>
+<p>How do seven extra dimensions shape four-dimensional physics? Explore a Joyce manifold’s exact topology and a gap in vibration modes that depends on the 1/250 geometry.</p>
+<div class="actions">
+<a href="https://doi.org/10.5281/zenodo.24955849" aria-label="Zenodo archive · Joyce geometry and M-theory">Zenodo archive</a>
+<a href="https://github.com/patrickiben/joyce-g2-mtheory" aria-label="GitHub · Joyce geometry and M-theory">GitHub</a>
+</div></article>
+<article id="project-stellarator-mhd-cap" data-video="true" aria-labelledby="t-stellarator-mhd-cap">
+<h4 id="t-stellarator-mhd-cap">Stellarator equilibria</h4>
+<p>Where does the plasma end? Explore three stellarator equilibria and the rigorous error bounds that distinguish two independent ripples from numerical noise.</p>
+<div class="actions">
+<a href="https://patrickiben.github.io/stellarator-mhd-cap/" aria-label="Explore the surfaces · Stellarator equilibria">Explore the surfaces</a>
+<a class="film" href="https://youtu.be/GJ5-mfIPD3U" aria-label="Video · Can a plasma edge keep two ripples? · Stellarator equilibria">Video · Can a plasma edge keep two ripples?</a>
+<a href="https://patrickiben.github.io/stellarator-mhd-cap/tutorial/transcript.html" aria-label="Transcript · Stellarator equilibria">Transcript</a>
+<a href="https://github.com/patrickiben/stellarator-mhd-cap/blob/main/education/teaching/Stellarator_JMP_Companion.pdf" aria-label="Companion PDF · Stellarator equilibria">Companion PDF</a>
+<a href="https://github.com/patrickiben/stellarator-mhd-cap" aria-label="GitHub · Stellarator equilibria">GitHub</a>
+</div></article>
+<article id="project-E8_TIT_Submission_2026-12-14" data-video="false" aria-labelledby="t-E8_TIT_Submission_2026-12-14">
+<h4 id="t-E8_TIT_Submission_2026-12-14">E₈ lattice geometry</h4>
+<p>How does lattice geometry affect ciphertext length? Compare scalar and E₈ compression in a uniform-matrix model through the paper, study guide and interactive lab.</p>
+<div class="actions">
+<a href="https://github.com/patrickiben/E8_TIT_Submission_2026-12-14" aria-label="GitHub · E₈ lattice geometry">GitHub</a>
+</div></article>
+<article id="project-E8_MLKEM_Cert" data-video="false" aria-labelledby="t-E8_MLKEM_Cert">
+<h4 id="t-E8_MLKEM_Cert">E₈ certificates</h4>
+<p>E₈ lattice coding for experimental ML-KEM variants. The companion preprint pairs machine-checked geometry in Lean 4 with portable C and ARM64 benchmarks.</p>
+<div class="actions">
+<a href="https://github.com/patrickiben/E8_MLKEM_Cert" aria-label="GitHub · E₈ certificates">GitHub</a>
+</div></article>
+</div></section>
+<section class="group" aria-labelledby="field2">
+<h3 id="field2">Clinical trials and statistics</h3><div class="grid">
+<article id="project-biometrics-ai-portfolio" data-video="true" aria-labelledby="t-biometrics-ai-portfolio">
+<h4 id="t-biometrics-ai-portfolio">Trial Biostatistics Toolkit</h4>
+<p>The Trial Biostatistics Toolkit spans Phases I–IV in 23 browser modules. Follow a synthetic crossover study from randomization through analysis, quality checks and reporting.</p>
+<div class="actions">
+<a href="https://patrickiben.github.io/biometrics-ai-portfolio/" aria-label="Open the toolkit · Trial Biostatistics Toolkit">Open the toolkit</a>
+<a class="film" href="https://youtu.be/yfhggtwq2B0" aria-label="Video · Phase I to IV · Trial Biostatistics Toolkit">Video · Phase I to IV</a>
+<a href="https://patrickiben.github.io/patrickiben/biostatistics/" aria-label="Transcript · Trial Biostatistics Toolkit">Transcript</a>
+<a href="https://patrickiben.github.io/patrickiben/biostatistics/practice/" aria-label="Exercises · Trial Biostatistics Toolkit">Exercises</a>
+<a href="https://patrickiben.github.io/patrickiben/biostatistics/practice/pdf/Trial_Biostatistics_Users_Guide.pdf" aria-label="Guide PDF · Trial Biostatistics Toolkit">Guide PDF</a>
+<a href="https://github.com/patrickiben/biometrics-ai-portfolio" aria-label="GitHub · Trial Biostatistics Toolkit">GitHub</a>
+</div></article>
+<article id="project-crt-design-demo" data-video="true" aria-labelledby="t-crt-design-demo">
+<h4 id="t-crt-design-demo">Spatial cluster trials</h4>
+<p>In simulated cluster trials at 57 Ugandan survey sites, a design optimized to limit spillover raised false alarms. Explore how shared local risks change the tradeoff.</p>
+<div class="actions">
+<a href="https://patrickiben.github.io/crt-design-demo/education/CRT_HSORM_Interactive_Lab.html" aria-label="Trial lab · Spatial cluster trials">Trial lab</a>
+<a class="film" href="https://youtu.be/QWviWLJDFaE" aria-label="Video · Better estimates, more false alarms? · Spatial cluster trials">Video · Better estimates, more false alarms?</a>
+<a href="https://patrickiben.github.io/patrickiben/studies/trials/" aria-label="Interactive lesson · Spatial cluster trials">Interactive lesson</a>
+<a href="https://patrickiben.github.io/patrickiben/studies/trials/transcript.html" aria-label="Transcript · Spatial cluster trials">Transcript</a>
+<a href="https://github.com/patrickiben/crt-design-demo/blob/main/education/COMPANION.pdf" aria-label="Companion PDF · Spatial cluster trials">Companion PDF</a>
+<a href="https://github.com/patrickiben/crt-design-demo" aria-label="GitHub · Spatial cluster trials">GitHub</a>
+</div></article>
+<article id="project-catmech" data-video="false" aria-labelledby="t-catmech">
+<h4 id="t-catmech">catmech</h4>
+<p>How much can you learn from auditing a sample of records? This R package compares regression methods for error-prone data and shows when simple imputation wins.</p>
+<div class="actions">
+<a href="https://github.com/patrickiben/catmech/blob/main/education/README.md" aria-label="Teaching materials · catmech">Teaching materials</a>
+<a href="https://github.com/patrickiben/catmech" aria-label="GitHub · catmech">GitHub</a>
+</div></article>
+<article id="project-calibrated-clinical-ml" data-video="false" aria-labelledby="t-calibrated-clinical-ml">
+<h4 id="t-calibrated-clinical-ml">Clinical risk calibration</h4>
+<p>Two risk scores ranked 4,000 simulated participants identically. At a 50% cutoff, 363 treatment decisions changed. Explore what calibration reveals that AUC misses.</p>
+<div class="actions">
+<a href="https://github.com/patrickiben/patrickiben/blob/main/PORTFOLIO.md#clinical-biostatistics" aria-label="Clinical projects · Clinical risk calibration">Clinical projects</a>
+<a href="https://github.com/patrickiben/calibrated-clinical-ml" aria-label="GitHub · Clinical risk calibration">GitHub</a>
+</div></article>
+<article id="project-frozen-rules-decision-support" data-video="true" aria-labelledby="t-frozen-rules-decision-support">
+<h4 id="t-frozen-rules-decision-support">Decision support under fixed rules</h4>
+<p>A simulated decision system passed 76 tests yet made the same choices after 1,500 reports of success. Explore when learning can change a ranking under fixed rules.</p>
+<div class="actions">
+<a href="https://doi.org/10.5281/zenodo.24207064" aria-label="Zenodo archive · Decision support under fixed rules">Zenodo archive</a>
+<a class="film" href="https://youtu.be/w6sFw_LR8KM" aria-label="Video · Why 76 passing tests missed a learning failure · Decision support under fixed rules">Video · Why 76 passing tests missed a learning failure</a>
+<a href="https://patrickiben.github.io/patrickiben/studies/frozen/" aria-label="Interactive lesson · Decision support under fixed rules">Interactive lesson</a>
+<a href="https://patrickiben.github.io/patrickiben/studies/frozen/transcript.html" aria-label="Transcript · Decision support under fixed rules">Transcript</a>
+<a href="https://github.com/patrickiben/frozen-rules-decision-support/blob/main/education/FrozenRules_Companion.pdf" aria-label="Companion PDF · Decision support under fixed rules">Companion PDF</a>
+<a href="https://github.com/patrickiben/frozen-rules-decision-support" aria-label="GitHub · Decision support under fixed rules">GitHub</a>
+</div></article>
+<article id="project-ecrf-pipeline-apps" data-video="false" aria-labelledby="t-ecrf-pipeline-apps">
+<h4 id="t-ecrf-pipeline-apps">eCRF Pipeline Apps</h4>
+<p>Archived. Four apps now live in the Trial Biostatistics Toolkit. Review adverse event coding, flag identifiers, screen participant risk and track data drift.</p>
+<div class="actions">
+<a href="https://patrickiben.github.io/biometrics-ai-portfolio/ecrf_pipeline/docs/" aria-label="Current tools · eCRF Pipeline Apps">Current tools</a>
+<a href="https://github.com/patrickiben/ecrf-pipeline-apps" aria-label="Archived repository · eCRF Pipeline Apps">Archived repository</a>
+</div></article>
+</div></section>
+<section class="group" aria-labelledby="field3">
+<h3 id="field3">Biology and perception</h3><div class="grid">
+<article id="project-cellgemma-matching-bounds" data-video="true" aria-labelledby="t-cellgemma-matching-bounds">
+<h4 id="t-cellgemma-matching-bounds">CellGemma donor matching</h4>
+<p>A CellGemma audit shows how mismatching every donor can leave all 65 model decisions unchanged. Explore the exact bounds in an interactive lab.</p>
+<div class="actions">
+<a class="film" href="https://youtu.be/mqsvwC9OHnc" aria-label="Video · Can wrong donor matches leave all decisions intact? · CellGemma donor matching">Video · Can wrong donor matches leave all decisions intact?</a>
+<a href="https://patrickiben.github.io/cellgemma-matching-bounds/education/CellGemma_Interactive_Lab.html" aria-label="Interactive lab · CellGemma donor matching">Interactive lab</a>
+<a href="https://github.com/patrickiben/cellgemma-matching-bounds/blob/main/education/CellGemma_Transcript.md" aria-label="Transcript · CellGemma donor matching">Transcript</a>
+<a href="https://github.com/patrickiben/cellgemma-matching-bounds/blob/main/education/CellGemma_Companion.pdf" aria-label="Companion PDF · CellGemma donor matching">Companion PDF</a>
+<a href="https://github.com/patrickiben/cellgemma-matching-bounds" aria-label="GitHub · CellGemma donor matching">GitHub</a>
+</div></article>
+<article id="project-conjecture-152" data-video="true" aria-labelledby="t-conjecture-152">
+<h4 id="t-conjecture-152">The parent of origin of mutations</h4>
+<p>Do more short DNA duplications trace back to mothers? Compare Icelandic and US families at 2,899 reconstructed hotspots and test how uneven tracing affects the result.</p>
+<div class="actions">
+<a href="https://patrickiben.github.io/conjecture-152/" aria-label="Compare the counts · The parent of origin of mutations">Compare the counts</a>
+<a class="film" href="https://youtu.be/Xs3vUGE08Y8" aria-label="Video · Which parent made this mutation? · The parent of origin of mutations">Video · Which parent made this mutation?</a>
+<a href="https://github.com/patrickiben/conjecture-152#how-it-counts" aria-label="Methods · The parent of origin of mutations">Methods</a>
+<a href="https://github.com/patrickiben/conjecture-152" aria-label="GitHub · The parent of origin of mutations">GitHub</a>
+</div></article>
+<article id="project-alphagenome-allele-demo" data-video="false" aria-labelledby="t-alphagenome-allele-demo">
+<h4 id="t-alphagenome-allele-demo">AlphaGenome allele comparisons</h4>
+<p>Does the ClinVar variant stand out from the other two possible changes at the same DNA site? Compare 22 AlphaGenome scores across 120 sites in your browser.</p>
+<div class="actions">
+<a href="https://patrickiben.github.io/alphagenome-allele-demo/" aria-label="Compare alleles · AlphaGenome allele comparisons">Compare alleles</a>
+<a href="https://github.com/patrickiben/alphagenome-allele-demo" aria-label="GitHub · AlphaGenome allele comparisons">GitHub</a>
+</div></article>
+<article id="project-contact-map-anchor-audit" data-video="true" aria-labelledby="t-contact-map-anchor-audit">
+<h4 id="t-contact-map-anchor-audit">Chromatin map rankings</h4>
+<p>Centering predicted chromatin maps broke 138 of 141 ties in allele rankings across two cohorts. Use the Python toolkit to see why a clear winner can still mislead.</p>
+<div class="actions">
+<a href="https://patrickiben.github.io/contact-map-anchor-audit/" aria-label="Explore the maps · Chromatin map rankings">Explore the maps</a>
+<a class="film" href="https://youtu.be/FLhaqN04uEo" aria-label="Video · Can preprocessing change an allele ranking? · Chromatin map rankings">Video · Can preprocessing change an allele ranking?</a>
+<a href="https://patrickiben.github.io/patrickiben/studies/contact/" aria-label="Interactive lesson · Chromatin map rankings">Interactive lesson</a>
+<a href="https://patrickiben.github.io/patrickiben/studies/contact/transcript.html" aria-label="Transcript · Chromatin map rankings">Transcript</a>
+<a href="https://github.com/patrickiben/contact-map-anchor-audit/blob/main/education/COMPANION.pdf" aria-label="Companion PDF · Chromatin map rankings">Companion PDF</a>
+<a href="https://github.com/patrickiben/contact-map-anchor-audit" aria-label="GitHub · Chromatin map rankings">GitHub</a>
+</div></article>
+<article id="project-consilience-engine" data-video="true" aria-labelledby="t-consilience-engine">
+<h4 id="t-consilience-engine">Consilience Engine</h4>
+<p>What holds a gene set together? Compare how structure, expression, interactions and biological processes reveal different patterns in nervous and immune system genes.</p>
+<div class="actions">
+<a class="film" href="https://youtu.be/RjR7vs8NzeQ" aria-label="Video · What holds a gene set together? · Consilience Engine">Video · What holds a gene set together?</a>
+<a href="https://patrickiben.github.io/patrickiben/studies/lenses/" aria-label="Interactive lesson · Consilience Engine">Interactive lesson</a>
+<a href="https://patrickiben.github.io/patrickiben/studies/lenses/transcript.html" aria-label="Transcript · Consilience Engine">Transcript</a>
+<a href="https://github.com/patrickiben/consilience-engine/blob/main/education/COMPANION.pdf" aria-label="Companion PDF · Consilience Engine">Companion PDF</a>
+<a href="https://github.com/patrickiben/consilience-engine" aria-label="GitHub · Consilience Engine">GitHub</a>
+</div></article>
+<article id="project-amygdala-invariance" data-video="true" aria-labelledby="t-amygdala-invariance">
+<h4 id="t-amygdala-invariance">Emotion models and the brain</h4>
+<p>Two emotion models agreed on patterns in the fusiform cortex. Agreement in the amygdala was uncertain. Explore the corrected movie fMRI analysis and single-neuron evidence.</p>
+<div class="actions">
+<a class="film" href="https://youtu.be/PGsBdz6xVm0" aria-label="Video · What can 442 neurons tell us about AI and emotion? · Emotion models and the brain">Video · What can 442 neurons tell us about AI and emotion?</a>
+<a href="https://patrickiben.github.io/patrickiben/studies/signal/" aria-label="Interactive lesson · Emotion models and the brain">Interactive lesson</a>
+<a href="https://patrickiben.github.io/patrickiben/studies/signal/transcript.html" aria-label="Transcript · Emotion models and the brain">Transcript</a>
+<a href="https://github.com/patrickiben/amygdala-invariance/blob/main/education/COMPANION.pdf" aria-label="Companion PDF · Emotion models and the brain">Companion PDF</a>
+<a href="https://github.com/patrickiben/amygdala-invariance" aria-label="GitHub · Emotion models and the brain">GitHub</a>
+</div></article>
+<article id="project-false-floor" data-video="true" aria-labelledby="t-false-floor">
+<h4 id="t-false-floor">Error limits in mushroom recognition</h4>
+<p>Fifteen methods shared a blind spot in mushroom photos. A stronger baseline overturned the proposed information limit. Explore the earlier code and current paper.</p>
+<div class="actions">
+<a class="film" href="https://youtu.be/sEHDuGSFsPM" aria-label="Video · How 15 methods shared a blind spot in mushroom photos · Error limits in mushroom recognition">Video · How 15 methods shared a blind spot in mushroom photos</a>
+<a href="https://patrickiben.github.io/patrickiben/studies/floor/" aria-label="Interactive lesson · Error limits in mushroom recognition">Interactive lesson</a>
+<a href="https://patrickiben.github.io/patrickiben/studies/floor/transcript.html" aria-label="Transcript · Error limits in mushroom recognition">Transcript</a>
+<a href="https://github.com/patrickiben/false-floor/blob/main/education/COMPANION.pdf" aria-label="Companion PDF · Error limits in mushroom recognition">Companion PDF</a>
+<a href="https://github.com/patrickiben/false-floor" aria-label="GitHub · Error limits in mushroom recognition">GitHub</a>
+</div></article>
+<article id="project-myco-fusion" data-video="false" aria-labelledby="t-myco-fusion">
+<h4 id="t-myco-fusion">Myco-Fusion</h4>
+<p>Can three camera readings recover 27 bands of reflected light? Compare simulated cameras on 532 measured spectra. Never use this to judge mushroom edibility.</p>
+<div class="actions">
+<a href="https://patrickiben.github.io/myco-fusion/" aria-label="Read the findings · Myco-Fusion">Read the findings</a>
+<a href="https://github.com/patrickiben/myco-fusion" aria-label="GitHub · Myco-Fusion">GitHub</a>
+</div></article>
+</div></section>
+<section class="group" aria-labelledby="field4">
+<h3 id="field4">Networks and public data</h3><div class="grid">
+<article id="project-public-data-consoles" data-video="true" aria-labelledby="t-public-data-consoles">
+<h4 id="t-public-data-consoles">Public Data Consoles</h4>
+<p>Explore 36 dashboards for natural hazards, public health, access to care and markets. Trace coastal flood exposure in St. Petersburg from tide gauges to local infrastructure.</p>
+<div class="actions">
+<a href="https://patrickiben.github.io/public-data-consoles/" aria-label="All 36 consoles · Public Data Consoles">All 36 consoles</a>
+<a class="film" href="https://youtu.be/gxUPbaMbeeY" aria-label="Video · St. Petersburg user’s guide · Public Data Consoles">Video · St. Petersburg user’s guide</a>
+<a href="https://patrickiben.github.io/public-data-consoles/consoles/coastal-water-resilience/" aria-label="Open the console · Public Data Consoles">Open the console</a>
+<a href="https://patrickiben.github.io/public-data-consoles/tutorials/coastal-water-resilience/transcript.html" aria-label="Transcript · Public Data Consoles">Transcript</a>
+<a href="https://patrickiben.github.io/public-data-consoles/tutorials/coastal-water-resilience/practice.html" aria-label="Practice lab · Public Data Consoles">Practice lab</a>
+<a href="https://patrickiben.github.io/public-data-consoles/tutorials/coastal-water-resilience/Users_Guide.pdf" aria-label="Guide PDF · Public Data Consoles">Guide PDF</a>
+<a href="https://github.com/patrickiben/public-data-consoles" aria-label="GitHub · Public Data Consoles">GitHub</a>
+</div></article>
+<article id="project-directed-asymmetry-contagion" data-video="true" aria-labelledby="t-directed-asymmetry-contagion">
+<h4 id="t-directed-asymmetry-contagion">Network cascades</h4>
+<p>Protect the hardest-hit node or the one spreading the shock? Compare simulated interventions across seven networks, from equity markets to air travel.</p>
+<div class="actions">
+<a class="film" href="https://youtu.be/VhPkQuYxkJI" aria-label="Video · Who starts a cascade? · Network cascades">Video · Who starts a cascade?</a>
+<a href="https://patrickiben.github.io/patrickiben/studies/arrows/" aria-label="Interactive lesson · Network cascades">Interactive lesson</a>
+<a href="https://patrickiben.github.io/patrickiben/studies/arrows/transcript.html" aria-label="Transcript · Network cascades">Transcript</a>
+<a href="https://github.com/patrickiben/directed-asymmetry-contagion/blob/main/education/COMPANION.pdf" aria-label="Companion PDF · Network cascades">Companion PDF</a>
+<a href="https://github.com/patrickiben/directed-asymmetry-contagion" aria-label="GitHub · Network cascades">GitHub</a>
+</div></article>
+</div></section>
+<section class="group" aria-labelledby="field5">
+<h3 id="field5">AI and research software</h3><div class="grid">
+<article id="project-callosum" data-video="true" aria-labelledby="t-callosum">
+<h4 id="t-callosum">Callosum</h4>
+<p>Find connections that keywords miss across personal notes and research libraries. Compare knowledge graphs and judge suggested links before seeing their scores.</p>
+<div class="actions">
+<a href="https://patrickiben.github.io/callosum/" aria-label="Personal maps · Callosum">Personal maps</a>
+<a class="film" href="https://youtu.be/MnJPQFhY2jk" aria-label="Video · Find common ground between two maps · Callosum">Video · Find common ground between two maps</a>
+<a href="https://github.com/patrickiben/callosum/blob/main/education/Callosum_Transcript.md" aria-label="Personal maps transcript · Callosum">Personal maps transcript</a>
+<a href="https://github.com/patrickiben/callosum/blob/main/education/Callosum_Companion.pdf" aria-label="Personal maps PDF · Callosum">Personal maps PDF</a>
+<a class="film" href="https://youtu.be/Dy8dLrSTCYA" aria-label="Video · Does a link hold up in a blind test? · Callosum">Video · Does a link hold up in a blind test?</a>
+<a href="https://patrickiben.github.io/callosum/research/" aria-label="Open Callosum Research · Callosum">Open Callosum Research</a>
+<a href="https://github.com/patrickiben/callosum/blob/main/education/Callosum_Research_Transcript.md" aria-label="Research transcript · Callosum">Research transcript</a>
+<a href="https://github.com/patrickiben/callosum/blob/main/education/Callosum_Research_Companion.pdf" aria-label="Research PDF · Callosum">Research PDF</a>
+<a href="https://github.com/patrickiben/callosum" aria-label="GitHub · Callosum">GitHub</a>
+</div></article>
+<article id="project-numguard" data-video="false" aria-labelledby="t-numguard">
+<h4 id="t-numguard">numguard</h4>
+<p>Check numbers in AI drafts against supplied facts. A synthetic trial report shows how this Python library flags invented figures, missing values and banned phrases.</p>
+<div class="actions">
+<a href="https://github.com/patrickiben/patrickiben/blob/main/PORTFOLIO.md#ai-evaluation-and-signal-tools" aria-label="Related projects · numguard">Related projects</a>
+<a href="https://github.com/patrickiben/numguard" aria-label="GitHub · numguard">GitHub</a>
+</div></article>
+<article id="project-grounded-rag" data-video="false" aria-labelledby="t-grounded-rag">
+<h4 id="t-grounded-rag">Grounded retrieval</h4>
+<p>This Python demo checks answers against retrieved passages. See why it flags an invented percentage yet can miss a claim that reverses the direction of an effect.</p>
+<div class="actions">
+<a href="https://github.com/patrickiben/patrickiben/blob/main/PORTFOLIO.md#ai-evaluation-and-signal-tools" aria-label="Related projects · Grounded retrieval">Related projects</a>
+<a href="https://github.com/patrickiben/grounded-rag" aria-label="GitHub · Grounded retrieval">GitHub</a>
+</div></article>
+<article id="project-tool-grounded-agent" data-video="false" aria-labelledby="t-tool-grounded-agent">
+<h4 id="t-tool-grounded-agent">Tool-grounded agent</h4>
+<p>A correct number can still lack a source. This scripted demo checks a synthetic trial report against a tool call log and flags a real percentage the agent never fetched.</p>
+<div class="actions">
+<a href="https://github.com/patrickiben/patrickiben/blob/main/PORTFOLIO.md#ai-evaluation-and-signal-tools" aria-label="Related projects · Tool-grounded agent">Related projects</a>
+<a href="https://github.com/patrickiben/tool-grounded-agent" aria-label="GitHub · Tool-grounded agent">GitHub</a>
+</div></article>
+<article id="project-guarded-llm-service" data-video="false" aria-labelledby="t-guarded-llm-service">
+<h4 id="t-guarded-llm-service">Guarded LLM service</h4>
+<p>Check AI drafts against supplied facts with a FastAPI service. Get itemized reports on numbers and phrases, then monitor failures and latency with Prometheus metrics.</p>
+<div class="actions">
+<a href="https://github.com/patrickiben/patrickiben/blob/main/PORTFOLIO.md#ai-evaluation-and-signal-tools" aria-label="Related projects · Guarded LLM service">Related projects</a>
+<a href="https://github.com/patrickiben/guarded-llm-service" aria-label="GitHub · Guarded LLM service">GitHub</a>
+</div></article>
+<article id="project-patrickiben" data-video="false" aria-labelledby="t-patrickiben">
+<h4 id="t-patrickiben">Research and software portfolio</h4>
+<p>Patrick Iben’s research and software portfolio. Explore 15 manuscripts, 17 video tutorials and interactive tools spanning geometry, clinical trials, AI and data visualization.</p>
+<div class="actions">
+<a href="https://github.com/patrickiben/patrickiben/blob/main/PORTFOLIO.md" aria-label="Project index · Research and software portfolio">Project index</a>
+<a href="https://github.com/patrickiben/patrickiben" aria-label="GitHub · Research and software portfolio">GitHub</a>
+</div></article>
+</div></section>
+<section class="group" aria-labelledby="field6">
+<h3 id="field6">Sound, motion and sensors</h3><div class="grid">
+<article id="project-body-signal-labs" data-video="true" aria-labelledby="t-body-signal-labs">
+<h4 id="t-body-signal-labs">Body Signal Labs</h4>
+<p>Three browser experiences turn heart rate, brainwaves and cycling cadence into light, motion and weather. Try a demo or connect a wearable and ride through virtual landscapes.</p>
+<div class="actions">
+<a href="https://patrickiben.github.io/body-signal-labs/" aria-label="All three labs · Body Signal Labs">All three labs</a>
+<a class="film" href="https://youtu.be/dZqz1fkPHvA" aria-label="Video · Biofeedback, work, rest and replay · Body Signal Labs">Video · Biofeedback, work, rest and replay</a>
+<a href="https://patrickiben.github.io/body-signal-labs/autonomic/Autonomic_Telemetry_Console.html" aria-label="Open Autonomic · Body Signal Labs">Open Autonomic</a>
+<a href="https://patrickiben.github.io/body-signal-labs/field-guide.html#autonomic" aria-label="Field guide · Body Signal Labs">Field guide</a>
+<a href="https://github.com/patrickiben/body-signal-labs" aria-label="GitHub · Body Signal Labs">GitHub</a>
+</div></article>
+<article id="project-generative-av-labs" data-video="false" aria-labelledby="t-generative-av-labs">
+<h4 id="t-generative-av-labs">Generative AV Labs</h4>
+<p>Play six browser instruments for sound and light. Turn drum hits into a spiral of particles, walk through a photograph or blend sounds using optimal transport.</p>
+<div class="actions">
+<a href="https://patrickiben.github.io/generative-av-labs/" aria-label="Play the instruments · Generative AV Labs">Play the instruments</a>
+<a href="https://github.com/patrickiben/generative-av-labs" aria-label="GitHub · Generative AV Labs">GitHub</a>
+</div></article>
+<article id="project-petrand" data-video="false" aria-labelledby="t-petrand">
+<h4 id="t-petrand">PetRand</h4>
+<p>Could a bouncing cat toy produce unpredictable numbers? Explore a simulated arena and play the Zoomies! motion game. Physical randomness remains unmeasured.</p>
+<div class="actions">
+<a href="https://patrickiben.github.io/petrand/" aria-label="Play Zoomies! · PetRand">Play Zoomies!</a>
+<a href="https://github.com/patrickiben/petrand" aria-label="GitHub · PetRand">GitHub</a>
+</div></article>
+<article id="project-autonomic-telemetry" data-video="false" aria-labelledby="t-autonomic-telemetry">
+<h4 id="t-autonomic-telemetry">Autonomic Telemetry</h4>
+<p>Archived. Find the current version in Body Signal Labs. See how changes from your personal baseline shape a spiral galaxy in Work and a lattice of light in Rest.</p>
+<div class="actions">
+<a href="https://patrickiben.github.io/body-signal-labs/autonomic/Autonomic_Telemetry_Console.html" aria-label="Current version · Autonomic Telemetry">Current version</a>
+<a href="https://github.com/patrickiben/autonomic-telemetry" aria-label="Archived repository · Autonomic Telemetry">Archived repository</a>
+</div></article>
+</div></section>
+</div>
+</main>
+<footer><div class="wrap"><strong>Patrick Iben, MS</strong>
+<a href="#top">Back to top</a>
+<a href="https://orcid.org/0009-0005-2443-7973">ORCID</a>
+<a href="https://github.com/patrickiben/patrickiben/tree/main/careers">Résumé and CV</a>
+<a href="https://github.com/patrickiben/patrickiben">Page source</a></div></footer>
+<script>
+(() => {
+  const form = document.querySelector('form')
+  const {q, subject, videos} = form.elements
+  const count = document.querySelector('#count')
+  const normalize = value => value.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g, '').replace(/[-_]/g, ' ')
+  const groups = Array.from(document.querySelectorAll('.group'), section => {
+    const heading = section.querySelector('h3')
+    const items = Array.from(section.querySelectorAll('article'), node => ({
+      node, text: normalize([node.id.slice(8), heading.textContent, node.textContent].join(' '))
+    }))
+    return {section, items, key: heading.id}
+  })
+  function filter() {
+    const terms = normalize(q.value).trim().split(/\s+/)
+    let found = 0
+    for (const {section, items, key} of groups) {
+      const before = found
+      for (const {node, text} of items) {
+        node.hidden = !!((subject.value && key !== subject.value) ||
+          (videos.checked && node.dataset.video !== 'true') || !terms.every(term => text.includes(term)))
+        if (!node.hidden) found++
+      }
+      section.hidden = before === found
+    }
+    count.textContent = found ? found + (found === 1 ? ' project' : ' projects') :
+      'No projects match. Try a shorter search or clear the filters.'
+  }
+  form.addEventListener('submit', event => event.preventDefault())
+  form.addEventListener('input', filter)
+  form.addEventListener('reset', () => requestAnimationFrame(() => { filter(); q.focus() }))
+  function reveal() {
+    const target = document.getElementById(location.hash.slice(1))
+    if (target?.matches('article[hidden]')) {
+      q.value = subject.value = ''
+      videos.checked = false
+      filter()
+      target.scrollIntoView()
+    }
+  }
+  window.addEventListener('pageshow', () => { filter(); reveal() })
+  window.addEventListener('hashchange', reveal)
+  form.hidden = false
+  filter()
+})()
+</script>
+</body>
+</html>

@@ -10,6 +10,8 @@ I build computer-assisted proofs, design clinical trials and turn research metho
 
 ## Explore the work
 
+[Search all 33 projects](https://patrickiben.github.io/patrickiben/#projects) by subject or keyword, or show just the projects with video tutorials.
+
 - **Geometry** · [Explore a continuous family of G₂ metrics](https://patrickiben.github.io/joyce-g2-interval/education/Lesson.html) and see what happens when the scale triples.
 - **Clinical trials** · [Run a study from randomization to reporting](https://patrickiben.github.io/biometrics-ai-portfolio/study/) with the 23-module Trial Biostatistics Toolkit.
 - **AI and data quality** · [Reassign every donor in a CellGemma study](https://patrickiben.github.io/cellgemma-matching-bounds/education/CellGemma_Interactive_Lab.html) and see how all 65 decisions can stay the same.
