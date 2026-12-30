@@ -238,9 +238,22 @@
  #art svg{display:block;width:96%;margin:8px auto 10px}#src{color:var(--slate);font-size:14px;margin:16px 0 0}
  a{color:#1c4c77}footer{margin:140px auto 36px;max-width:1140px;padding:20px}
  @media(max-width:900px){header{position:static;padding:14px}main{padding:12px}.panel{padding:14px}.metric-grid{grid-template-columns:1fr}.grid-2>*{min-width:0}td,th{font-size:13px}}
+ :focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+ header :focus-visible{outline-color:var(--gold-light)}
+ .tab-btn,.preset-btn{min-height:44px;overflow-wrap:anywhere}
+ .grid-2>*,.metric-box{min-width:0;overflow-wrap:anywhere}
+ .control-row label{gap:.5em;flex-wrap:wrap}
+ input[type="range"]{margin:0;min-height:32px}
+ @media(min-width:901px){html{scroll-padding-top:14rem}}
+ @media(max-height:540px){header{position:static}html{scroll-padding-top:0}}
+ @media(max-width:540px){
+   .tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+   .tab-btn{padding:.5rem .35rem}
+   .tab-btn:last-child:nth-child(odd){grid-column:1/-1}
+ }
  </style><header><div class="head-inner"><div><div class="brand-kicker">Trial design  ·  Spatial spillover  ·  Patrick Iben</div><h1>When spillover changes the result of a randomized trial</h1></div><nav aria-label="Study resources" style="display:flex;gap:.55rem 1rem;flex-wrap:wrap;font-size:1rem"><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="transcript.html">Watch</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="summary.pdf">One page</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="slides.pdf">Slides</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="route.html">Sources</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="practice.html">Practice</a><a style="color:#fff;text-decoration:underline;text-underline-offset:4px" href="../index.html">All studies</a></nav></div>
- <div class="tabs" role="tablist" aria-label="Experiments"><button class="tab-btn" role="tab" id="t0">1. Mixing experiment</button><button class="tab-btn" role="tab" id="t1">2. Six clinics</button><button class="tab-btn" role="tab" id="t2">3. Survey sites</button><button class="tab-btn" role="tab" id="t3">4. Site search</button><button class="tab-btn" role="tab" id="t4">5. Test calibration</button></div></header>
- <main><div class="grid-2"><section class="panel"><h2 id="title"></h2><p id="copy"></p><div id="controls"><div class="control-row"><label for="cSlider">Mixing strength  c <span id="cVal"></span></label><input id="cSlider" type="range" min="0" max="1" step="any" value=".35"><input id="rhoSlider" type="hidden" value="1"><span hidden id="rhoVal"></span></div></div>
+ <div class="tabs" role="tablist" aria-label="Experiments"><button class="tab-btn" role="tab" aria-controls="experiment" id="t0">1. Mixing experiment</button><button class="tab-btn" role="tab" aria-controls="experiment" id="t1">2. Six clinics</button><button class="tab-btn" role="tab" aria-controls="experiment" id="t2">3. Survey sites</button><button class="tab-btn" role="tab" aria-controls="experiment" id="t3">4. Site search</button><button class="tab-btn" role="tab" aria-controls="experiment" id="t4">5. Test calibration</button></div></header>
+ <main><div class="grid-2" id="experiment" role="tabpanel" aria-labelledby="t0" tabindex="0"><section class="panel"><h2 id="title"></h2><p id="copy"></p><div id="controls"><div class="control-row"><label for="cSlider">Mixing strength  c <span id="cVal"></span></label><input id="cSlider" type="range" min="0" max="1" step="any" value=".35"><input id="rhoSlider" type="hidden" value="1"><span hidden id="rhoVal"></span></div></div>
  <div class="preset-bar" id="picker"></div><div class="metric-grid" id="numbers"></div><div id="regimeNote" role="status"></div><p id="src"></p></section>
  <section class="panel"><h2 id="rs"></h2><div id="headline"></div><div id="art"></div><table id="rows"></table></section></div></main>
  <footer>The slider uses Equation (3) at a fixed exposure ratio of 1. The other tabs use a six-site illustration and reported simulations on 57 archived locations. <a href="https://github.com/patrickiben/crt-design-demo">Study and code</a> · <a href="https://patrickiben.github.io/crt-design-demo/">Design engine</a> · <a href="https://github.com/patrickiben/crt-design-demo/tree/main/education">Guide and supplements</a></footer><script>const N=57,lat=[-0.0413, -0.04463, -0.07065, -0.14604, -0.15057, -0.16578, -0.17634, -0.2833, -0.33807, -0.75086, 0.00128, 0.00576, 0.03039, 0.05809, 0.09282, 0.10955, 0.13539, 0.14092, 0.1432, 0.17887, 0.17908, 0.31024, 0.31106, 0.333, 0.41518, 0.42778, 0.43551, 0.44256, 0.5644, 0.651, 0.69742, 0.76961, 0.7758, 0.78134, 0.79117, 0.96832, 1.00962, 1.01061, 1.04806, 1.1059, 1.11613, 1.15833, 1.30949, 1.73047, 1.73483, 1.7586, 1.8195, 1.835, 1.83872, 1.8417, 1.851, 1.9, 1.90007, 1.92406, 1.968, 1.984, 2.05549],lon=[32.23084, 33.61676, 32.18673, 33.8709, 33.71632, 33.91528, 33.94035, 30.6, 32.37603, 29.701, 33.65782, 32.20431, 33.64631, 33.60687, 33.86567, 33.6031, 33.80256, 33.55024, 33.82052, 33.69974, 33.76696, 33.49415, 33.4924, 33.616, 33.26598, 33.26641, 33.25517, 33.22564, 33.32982, 33.683, 34.00395, 34.02614, 34.0147, 33.2328, 33.15033, 33.22781, 33.55158, 33.53557, 33.7987, 33.93633, 33.55673, 33.77128, 33.27754, 31.31005, 31.44758, 31.4206, 31.32818, 31.382, 31.379, 31.3788, 33.333, 31.404, 31.4125, 33.50432, 32.484, 32.533, 32.41189];
@@ -391,8 +404,35 @@ function inference(){
  }
  for(let id of ['nulltest','cover','exact','kernel'])$('#'+id).onclick=()=>draw(id);draw('nulltest')
 }
-function change(j){document.querySelectorAll('.tab-btn').forEach((b,i)=>b.setAttribute('aria-selected',i===j));[intro,road,field,search,inference][j]()}
-document.querySelectorAll('.tab-btn').forEach((b,i)=>b.onclick=()=>change(i))
+const lessons=[intro,road,field,search,inference]
+const tabs=[...document.querySelectorAll('.tab-btn')]
+function change(j){
+ tabs.forEach((tab,i)=>{
+  tab.setAttribute('aria-selected',i===j)
+  tab.tabIndex=i===j?0:-1
+ })
+ document.getElementById('experiment').setAttribute('aria-labelledby',tabs[j].id)
+ lessons[j]()
+}
+tabs.forEach((tab,i)=>{
+ tab.onclick=()=>change(i)
+ tab.onkeydown=event=>{
+  if(event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return
+  let next
+  switch(event.key){
+   case 'ArrowRight': next=(i+1)%tabs.length;break
+   case 'ArrowLeft': next=(i+tabs.length-1)%tabs.length;break
+   case 'Home': next=0;break
+   case 'End': next=tabs.length-1;break
+   default: return
+  }
+  event.preventDefault()
+  if(next!==i){
+   change(next)
+   tabs[next].focus()
+  }
+ }
+})
 $('#cSlider').oninput=update
 change(0)
 </script></html>
