@@ -2,7 +2,7 @@
 
 Patrick Iben · Applied mathematics, computer-assisted proofs, clinical biostatistics, and research engineering
 
-Updated **29 December 2026**.
+Updated **31 December 2026**.
 
 | Document | PDF | Editable Word version |
 | --- | --- | --- |
