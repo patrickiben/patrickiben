@@ -1,6 +1,6 @@
 # Patrick Iben, MS
 
-**Applied mathematician** · **Clinical biostatistician** · **Research software engineer**
+**Applied mathematician** · **Clinical biostatistician** · **Research engineer**
 
 I build computer-assisted proofs, design clinical trials and turn research methods into software you can run. My **12 years in research** include **seven in clinical biostatistics**, where I served as lead biostatistician on **15+ early-phase clinical pharmacology studies**.
 
